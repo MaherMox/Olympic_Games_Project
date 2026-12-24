@@ -1,0 +1,251 @@
+country_name_rc,official_name_rc,iso2,iso3,ioc_code,region_rc,subregion_rc,capital_rc,flag
+Afghanistan,Islamic Republic of Afghanistan,AF,AFG,AFG,Asia,Southern Asia,Kabul,🇦🇫
+Albania,Republic of Albania,AL,ALB,ALB,Europe,Southeast Europe,Tirana,🇦🇱
+Algeria,People's Democratic Republic of Algeria,DZ,DZA,ALG,Africa,Northern Africa,Algiers,🇩🇿
+American Samoa,American Samoa,AS,ASM,ASA,Oceania,Polynesia,Pago Pago,🇦🇸
+Andorra,Principality of Andorra,AD,AND,AND,Europe,Southern Europe,Andorra la Vella,🇦🇩
+Angola,Republic of Angola,AO,AGO,ANG,Africa,Middle Africa,Luanda,🇦🇴
+Anguilla,Anguilla,AI,AIA,,Americas,Caribbean,The Valley,🇦🇮
+Antarctica,Antarctica,AQ,ATA,,Antarctic,,,🇦🇶
+Antigua and Barbuda,Antigua and Barbuda,AG,ATG,ANT,Americas,Caribbean,Saint John's,🇦🇬
+Argentina,Argentine Republic,AR,ARG,ARG,Americas,South America,Buenos Aires,🇦🇷
+Armenia,Republic of Armenia,AM,ARM,ARM,Asia,Western Asia,Yerevan,🇦🇲
+Aruba,Aruba,AW,ABW,ARU,Americas,Caribbean,Oranjestad,🇦🇼
+Australia,Commonwealth of Australia,AU,AUS,AUS,Oceania,Australia and New Zealand,Canberra,🇦🇺
+Austria,Republic of Austria,AT,AUT,AUT,Europe,Central Europe,Vienna,🇦🇹
+Azerbaijan,Republic of Azerbaijan,AZ,AZE,AZE,Asia,Western Asia,Baku,🇦🇿
+Bahamas,Commonwealth of the Bahamas,BS,BHS,BAH,Americas,Caribbean,Nassau,🇧🇸
+Bahrain,Kingdom of Bahrain,BH,BHR,BHR,Asia,Western Asia,Manama,🇧🇭
+Bangladesh,People's Republic of Bangladesh,BD,BGD,BAN,Asia,Southern Asia,Dhaka,🇧🇩
+Barbados,Barbados,BB,BRB,BAR,Americas,Caribbean,Bridgetown,🇧🇧
+Belarus,Republic of Belarus,BY,BLR,BLR,Europe,Eastern Europe,Minsk,🇧🇾
+Belgium,Kingdom of Belgium,BE,BEL,BEL,Europe,Western Europe,Brussels,🇧🇪
+Belize,Belize,BZ,BLZ,BIZ,Americas,Central America,Belmopan,🇧🇿
+Benin,Republic of Benin,BJ,BEN,BEN,Africa,Western Africa,Porto-Novo,🇧🇯
+Bermuda,Bermuda,BM,BMU,BER,Americas,North America,Hamilton,🇧🇲
+Bhutan,Kingdom of Bhutan,BT,BTN,BHU,Asia,Southern Asia,Thimphu,🇧🇹
+Bolivia,Plurinational State of Bolivia,BO,BOL,BOL,Americas,South America,Sucre,🇧🇴
+Bosnia and Herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,Southeast Europe,Sarajevo,🇧🇦
+Botswana,Republic of Botswana,BW,BWA,BOT,Africa,Southern Africa,Gaborone,🇧🇼
+Bouvet Island,Bouvet Island,BV,BVT,,Antarctic,,,🇧🇻
+Brazil,Federative Republic of Brazil,BR,BRA,BRA,Americas,South America,Brasília,🇧🇷
+British Indian Ocean Territory,British Indian Ocean Territory,IO,IOT,,Africa,Eastern Africa,Diego Garcia,🇮🇴
+British Virgin Islands,Virgin Islands,VG,VGB,IVB,Americas,Caribbean,Road Town,🇻🇬
+Brunei,"Nation of Brunei, the Abode of Peace",BN,BRN,BRU,Asia,South-Eastern Asia,Bandar Seri Begawan,🇧🇳
+Bulgaria,Republic of Bulgaria,BG,BGR,BUL,Europe,Southeast Europe,Sofia,🇧🇬
+Burkina Faso,Burkina Faso,BF,BFA,BUR,Africa,Western Africa,Ouagadougou,🇧🇫
+Burundi,Republic of Burundi,BI,BDI,BDI,Africa,Eastern Africa,Gitega,🇧🇮
+Cabo Verde,Republic of Cabo Verde,CV,CPV,CPV,Africa,Western Africa,Praia,🇨🇻
+Cambodia,Kingdom of Cambodia,KH,KHM,CAM,Asia,South-Eastern Asia,Phnom Penh,🇰🇭
+Cameroon,Republic of Cameroon,CM,CMR,CMR,Africa,Middle Africa,Yaoundé,🇨🇲
+Canada,Canada,CA,CAN,CAN,Americas,North America,Ottawa,🇨🇦
+Caribbean Netherlands,"Bonaire, Sint Eustatius and Saba",BQ,BES,,Americas,Caribbean,Kralendijk,🇧🇶
+Cayman Islands,Cayman Islands,KY,CYM,CAY,Americas,Caribbean,George Town,🇰🇾
+Central African Republic,Central African Republic,CF,CAF,CAF,Africa,Middle Africa,Bangui,🇨🇫
+Chad,Republic of Chad,TD,TCD,CHA,Africa,Middle Africa,N'Djamena,🇹🇩
+Chile,Republic of Chile,CL,CHL,CHI,Americas,South America,Santiago,🇨🇱
+China,People's Republic of China,CN,CHN,CHN,Asia,Eastern Asia,Beijing,🇨🇳
+Christmas Island,Territory of Christmas Island,CX,CXR,,Oceania,Australia and New Zealand,Flying Fish Cove,🇨🇽
+Cocos (Keeling) Islands,Territory of the Cocos (Keeling) Islands,CC,CCK,,Oceania,Australia and New Zealand,West Island,🇨🇨
+Colombia,Republic of Colombia,CO,COL,COL,Americas,South America,Bogotá,🇨🇴
+Comoros,Union of the Comoros,KM,COM,COM,Africa,Eastern Africa,Moroni,🇰🇲
+Congo,Republic of the Congo,CG,COG,CGO,Africa,Middle Africa,Brazzaville,🇨🇬
+Cook Islands,Cook Islands,CK,COK,COK,Oceania,Polynesia,Avarua,🇨🇰
+Costa Rica,Republic of Costa Rica,CR,CRI,CRC,Americas,Central America,San José,🇨🇷
+Croatia,Republic of Croatia,HR,HRV,CRO,Europe,Southeast Europe,Zagreb,🇭🇷
+Cuba,Republic of Cuba,CU,CUB,CUB,Americas,Caribbean,Havana,🇨🇺
+Curaçao,Country of Curaçao,CW,CUW,,Americas,Caribbean,Willemstad,🇨🇼
+Cyprus,Republic of Cyprus,CY,CYP,CYP,Europe,Southern Europe,Nicosia,🇨🇾
+Czechia,Czech Republic,CZ,CZE,CZE,Europe,Central Europe,Prague,🇨🇿
+DRC,Democratic Republic of the Congo,CD,COD,COD,Africa,Middle Africa,Kinshasa,🇨🇩
+Denmark,Kingdom of Denmark,DK,DNK,DEN,Europe,Northern Europe,Copenhagen,🇩🇰
+Djibouti,Republic of Djibouti,DJ,DJI,DJI,Africa,Eastern Africa,Djibouti,🇩🇯
+Dominica,Commonwealth of Dominica,DM,DMA,DMA,Americas,Caribbean,Roseau,🇩🇲
+Dominican Republic,Dominican Republic,DO,DOM,DOM,Americas,Caribbean,Santo Domingo,🇩🇴
+Ecuador,Republic of Ecuador,EC,ECU,ECU,Americas,South America,Quito,🇪🇨
+Egypt,Arab Republic of Egypt,EG,EGY,EGY,Africa,Northern Africa,Cairo,🇪🇬
+El Salvador,Republic of El Salvador,SV,SLV,ESA,Americas,Central America,San Salvador,🇸🇻
+Equatorial Guinea,Republic of Equatorial Guinea,GQ,GNQ,GEQ,Africa,Middle Africa,Malabo,🇬🇶
+Eritrea,State of Eritrea,ER,ERI,ERI,Africa,Eastern Africa,Asmara,🇪🇷
+Estonia,Republic of Estonia,EE,EST,EST,Europe,Northern Europe,Tallinn,🇪🇪
+Eswatini,Kingdom of Eswatini,SZ,SWZ,SWZ,Africa,Southern Africa,Mbabane,🇸🇿
+Ethiopia,Federal Democratic Republic of Ethiopia,ET,ETH,ETH,Africa,Eastern Africa,Addis Ababa,🇪🇹
+Falkland Islands,Falkland Islands,FK,FLK,,Americas,South America,Stanley,🇫🇰
+Faroe Islands,Faroe Islands,FO,FRO,,Europe,Northern Europe,Tórshavn,🇫🇴
+Fiji,Republic of Fiji,FJ,FJI,FIJ,Oceania,Melanesia,Suva,🇫🇯
+Finland,Republic of Finland,FI,FIN,FIN,Europe,Northern Europe,Helsinki,🇫🇮
+France,French Republic,FR,FRA,FRA,Europe,Western Europe,Paris,🇫🇷
+French Guiana,Guiana,GF,GUF,,Americas,South America,Cayenne,🇬🇫
+French Polynesia,French Polynesia,PF,PYF,,Oceania,Polynesia,Papeetē,🇵🇫
+French Southern and Antarctic Lands,Territory of the French Southern and Antarctic Lands,TF,ATF,,Antarctic,,Port-aux-Français,🇹🇫
+Gabon,Gabonese Republic,GA,GAB,GAB,Africa,Middle Africa,Libreville,🇬🇦
+Gambia,Republic of the Gambia,GM,GMB,GAM,Africa,Western Africa,Banjul,🇬🇲
+Georgia,Georgia,GE,GEO,GEO,Asia,Western Asia,Tbilisi,🇬🇪
+Germany,Federal Republic of Germany,DE,DEU,GER,Europe,Western Europe,Berlin,🇩🇪
+Ghana,Republic of Ghana,GH,GHA,GHA,Africa,Western Africa,Accra,🇬🇭
+Gibraltar,Gibraltar,GI,GIB,,Europe,Southern Europe,Gibraltar,🇬🇮
+Greece,Hellenic Republic,GR,GRC,GRE,Europe,Southern Europe,Athens,🇬🇷
+Greenland,Greenland,GL,GRL,,Americas,North America,Nuuk,🇬🇱
+Grenada,Grenada,GD,GRD,GRN,Americas,Caribbean,St. George's,🇬🇩
+Guadeloupe,Guadeloupe,GP,GLP,,Americas,Caribbean,Basse-Terre,🇬🇵
+Guam,Guam,GU,GUM,GUM,Oceania,Micronesia,Hagåtña,🇬🇺
+Guatemala,Republic of Guatemala,GT,GTM,GUA,Americas,Central America,Guatemala City,🇬🇹
+Guernsey,Bailiwick of Guernsey,GG,GGY,,Europe,Northern Europe,St. Peter Port,🇬🇬
+Guinea,Republic of Guinea,GN,GIN,GUI,Africa,Western Africa,Conakry,🇬🇳
+Guinea-Bissau,Republic of Guinea-Bissau,GW,GNB,GBS,Africa,Western Africa,Bissau,🇬🇼
+Guyana,Co-operative Republic of Guyana,GY,GUY,GUY,Americas,South America,Georgetown,🇬🇾
+Haiti,Republic of Haiti,HT,HTI,HAI,Americas,Caribbean,Port-au-Prince,🇭🇹
+Heard Island and McDonald Islands,Heard Island and McDonald Islands,HM,HMD,,Antarctic,,,🇭🇲
+Honduras,Republic of Honduras,HN,HND,HON,Americas,Central America,Tegucigalpa,🇭🇳
+Hong Kong,Hong Kong Special Administrative Region of the People's Republic of China,HK,HKG,HKG,Asia,Eastern Asia,City of Victoria,🇭🇰
+Hungary,Hungary,HU,HUN,HUN,Europe,Central Europe,Budapest,🇭🇺
+Iceland,Iceland,IS,ISL,ISL,Europe,Northern Europe,Reykjavik,🇮🇸
+India,Republic of India,IN,IND,IND,Asia,Southern Asia,New Delhi,🇮🇳
+Indonesia,Republic of Indonesia,ID,IDN,INA,Asia,South-Eastern Asia,Jakarta,🇮🇩
+Iran,Islamic Republic of Iran,IR,IRN,IRI,Asia,Southern Asia,Tehran,🇮🇷
+Iraq,Republic of Iraq,IQ,IRQ,IRQ,Asia,Western Asia,Baghdad,🇮🇶
+Ireland,Republic of Ireland,IE,IRL,IRL,Europe,Northern Europe,Dublin,🇮🇪
+Isle of Man,Isle of Man,IM,IMN,,Europe,Northern Europe,Douglas,🇮🇲
+Israel,State of Israel,IL,ISR,ISR,Asia,Western Asia,Jerusalem,🇮🇱
+Italy,Italian Republic,IT,ITA,ITA,Europe,Southern Europe,Rome,🇮🇹
+Ivory Coast,Republic of Côte d'Ivoire,CI,CIV,CIV,Africa,Western Africa,Yamoussoukro,🇨🇮
+Jamaica,Jamaica,JM,JAM,JAM,Americas,Caribbean,Kingston,🇯🇲
+Japan,Japan,JP,JPN,JPN,Asia,Eastern Asia,Tokyo,🇯🇵
+Jersey,Bailiwick of Jersey,JE,JEY,,Europe,Northern Europe,Saint Helier,🇯🇪
+Jordan,Hashemite Kingdom of Jordan,JO,JOR,JOR,Asia,Western Asia,Amman,🇯🇴
+Kazakhstan,Republic of Kazakhstan,KZ,KAZ,KAZ,Asia,Central Asia,Astana,🇰🇿
+Kenya,Republic of Kenya,KE,KEN,KEN,Africa,Eastern Africa,Nairobi,🇰🇪
+Kiribati,Independent and Sovereign Republic of Kiribati,KI,KIR,KIR,Oceania,Micronesia,South Tarawa,🇰🇮
+Kosovo,Republic of Kosovo,XK,XKX,KOS,Europe,Southeast Europe,Pristina,🇽🇰
+Kuwait,State of Kuwait,KW,KWT,KUW,Asia,Western Asia,Kuwait City,🇰🇼
+Kyrgyzstan,Kyrgyz Republic,KG,KGZ,KGZ,Asia,Central Asia,Bishkek,🇰🇬
+Laos,Lao People's Democratic Republic,LA,LAO,LAO,Asia,South-Eastern Asia,Vientiane,🇱🇦
+Latvia,Republic of Latvia,LV,LVA,LAT,Europe,Northern Europe,Riga,🇱🇻
+Lebanon,Lebanese Republic,LB,LBN,LBN,Asia,Western Asia,Beirut,🇱🇧
+Lesotho,Kingdom of Lesotho,LS,LSO,LES,Africa,Southern Africa,Maseru,🇱🇸
+Liberia,Republic of Liberia,LR,LBR,LBR,Africa,Western Africa,Monrovia,🇱🇷
+Libya,State of Libya,LY,LBY,LBA,Africa,Northern Africa,Tripoli,🇱🇾
+Liechtenstein,Principality of Liechtenstein,LI,LIE,LIE,Europe,Western Europe,Vaduz,🇱🇮
+Lithuania,Republic of Lithuania,LT,LTU,LTU,Europe,Northern Europe,Vilnius,🇱🇹
+Luxembourg,Grand Duchy of Luxembourg,LU,LUX,LUX,Europe,Western Europe,Luxembourg,🇱🇺
+Macau,Macao Special Administrative Region of the People's Republic of China,MO,MAC,,Asia,Eastern Asia,,🇲🇴
+Madagascar,Republic of Madagascar,MG,MDG,MAD,Africa,Eastern Africa,Antananarivo,🇲🇬
+Malawi,Republic of Malawi,MW,MWI,MAW,Africa,Eastern Africa,Lilongwe,🇲🇼
+Malaysia,Malaysia,MY,MYS,MAS,Asia,South-Eastern Asia,Kuala Lumpur,🇲🇾
+Maldives,Republic of Maldives,MV,MDV,MDV,Asia,Southern Asia,Malé,🇲🇻
+Mali,Republic of Mali,ML,MLI,MLI,Africa,Western Africa,Bamako,🇲🇱
+Malta,Republic of Malta,MT,MLT,MLT,Europe,Southern Europe,Valletta,🇲🇹
+Marshall Islands,Republic of the Marshall Islands,MH,MHL,MHL,Oceania,Micronesia,Majuro,🇲🇭
+Martinique,Martinique,MQ,MTQ,,Americas,Caribbean,Fort-de-France,🇲🇶
+Mauritania,Islamic Republic of Mauritania,MR,MRT,MTN,Africa,Western Africa,Nouakchott,🇲🇷
+Mauritius,Republic of Mauritius,MU,MUS,MRI,Africa,Eastern Africa,Port Louis,🇲🇺
+Mayotte,Department of Mayotte,YT,MYT,,Africa,Eastern Africa,Mamoudzou,🇾🇹
+Mexico,United Mexican States,MX,MEX,MEX,Americas,North America,Mexico City,🇲🇽
+Micronesia,Federated States of Micronesia,FM,FSM,FSM,Oceania,Micronesia,Palikir,🇫🇲
+Moldova,Republic of Moldova,MD,MDA,MDA,Europe,Eastern Europe,Chișinău,🇲🇩
+Monaco,Principality of Monaco,MC,MCO,MON,Europe,Western Europe,Monaco,🇲🇨
+Mongolia,Mongolia,MN,MNG,MGL,Asia,Eastern Asia,Ulan Bator,🇲🇳
+Montenegro,Montenegro,ME,MNE,MNE,Europe,Southeast Europe,Podgorica,🇲🇪
+Montserrat,Montserrat,MS,MSR,,Americas,Caribbean,Plymouth,🇲🇸
+Morocco,Kingdom of Morocco,MA,MAR,MAR,Africa,Northern Africa,Rabat,🇲🇦
+Mozambique,Republic of Mozambique,MZ,MOZ,MOZ,Africa,Eastern Africa,Maputo,🇲🇿
+Myanmar,Republic of the Union of Myanmar,MM,MMR,MYA,Asia,South-Eastern Asia,Naypyidaw,🇲🇲
+Namibia,Republic of Namibia,NA,NAM,NAM,Africa,Southern Africa,Windhoek,🇳🇦
+Naoero,Republic of Naoero,NR,NRU,NRU,Oceania,Micronesia,Yaren,🇳🇷
+Nepal,Federal Democratic Republic of Nepal,NP,NPL,NEP,Asia,Southern Asia,Kathmandu,🇳🇵
+Netherlands,Kingdom of the Netherlands,NL,NLD,NED,Europe,Western Europe,Amsterdam,🇳🇱
+New Caledonia,New Caledonia,NC,NCL,,Oceania,Melanesia,Nouméa,🇳🇨
+New Zealand,New Zealand,NZ,NZL,NZL,Oceania,Australia and New Zealand,Wellington,🇳🇿
+Nicaragua,Republic of Nicaragua,NI,NIC,NCA,Americas,Central America,Managua,🇳🇮
+Niger,Republic of Niger,NE,NER,NIG,Africa,Western Africa,Niamey,🇳🇪
+Nigeria,Federal Republic of Nigeria,NG,NGA,NGR,Africa,Western Africa,Abuja,🇳🇬
+Niue,Niue,NU,NIU,,Oceania,Polynesia,Alofi,🇳🇺
+Norfolk Island,Territory of Norfolk Island,NF,NFK,,Oceania,Australia and New Zealand,Kingston,🇳🇫
+North Korea,Democratic People's Republic of Korea,KP,PRK,PRK,Asia,Eastern Asia,Pyongyang,🇰🇵
+North Macedonia,Republic of North Macedonia,MK,MKD,MKD,Europe,Southeast Europe,Skopje,🇲🇰
+Northern Mariana Islands,Commonwealth of the Northern Mariana Islands,MP,MNP,,Oceania,Micronesia,Saipan,🇲🇵
+Norway,Kingdom of Norway,NO,NOR,NOR,Europe,Northern Europe,Oslo,🇳🇴
+Oman,Sultanate of Oman,OM,OMN,OMA,Asia,Western Asia,Muscat,🇴🇲
+Pakistan,Islamic Republic of Pakistan,PK,PAK,PAK,Asia,Southern Asia,Islamabad,🇵🇰
+Palau,Republic of Palau,PW,PLW,PLW,Oceania,Micronesia,Ngerulmud,🇵🇼
+Palestine,State of Palestine,PS,PSE,PLE,Asia,Western Asia,Ramallah,🇵🇸
+Panama,Republic of Panama,PA,PAN,PAN,Americas,Central America,Panama City,🇵🇦
+Papua New Guinea,Independent State of Papua New Guinea,PG,PNG,PNG,Oceania,Melanesia,Port Moresby,🇵🇬
+Paraguay,Republic of Paraguay,PY,PRY,PAR,Americas,South America,Asunción,🇵🇾
+Peru,Republic of Peru,PE,PER,PER,Americas,South America,Lima,🇵🇪
+Philippines,Republic of the Philippines,PH,PHL,PHI,Asia,South-Eastern Asia,Manila,🇵🇭
+Pitcairn Islands,Pitcairn Group of Islands,PN,PCN,,Oceania,Polynesia,Adamstown,🇵🇳
+Poland,Republic of Poland,PL,POL,POL,Europe,Central Europe,Warsaw,🇵🇱
+Portugal,Portuguese Republic,PT,PRT,POR,Europe,Southern Europe,Lisbon,🇵🇹
+Puerto Rico,Commonwealth of Puerto Rico,PR,PRI,PUR,Americas,Caribbean,San Juan,🇵🇷
+Qatar,State of Qatar,QA,QAT,QAT,Asia,Western Asia,Doha,🇶🇦
+Romania,Romania,RO,ROU,ROU,Europe,Southeast Europe,Bucharest,🇷🇴
+Russia,Russian Federation,RU,RUS,RUS,Europe,Eastern Europe,Moscow,🇷🇺
+Rwanda,Republic of Rwanda,RW,RWA,RWA,Africa,Eastern Africa,Kigali,🇷🇼
+Réunion,Réunion Island,RE,REU,,Africa,Eastern Africa,Saint-Denis,🇷🇪
+Saint Barthélemy,Collectivity of Saint Barthélemy,BL,BLM,,Americas,Caribbean,Gustavia,🇧🇱
+"Saint Helena, Ascension and Tristan da Cunha","Saint Helena, Ascension and Tristan da Cunha",SH,SHN,,Africa,Western Africa,Jamestown,🇸🇭
+Saint Kitts and Nevis,Federation of Saint Christopher and Nevis,KN,KNA,SKN,Americas,Caribbean,Basseterre,🇰🇳
+Saint Lucia,Saint Lucia,LC,LCA,LCA,Americas,Caribbean,Castries,🇱🇨
+Saint Martin,Saint Martin,MF,MAF,,Americas,Caribbean,Marigot,🇲🇫
+Saint Pierre and Miquelon,Saint Pierre and Miquelon,PM,SPM,,Americas,North America,Saint-Pierre,🇵🇲
+Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,VC,VCT,VIN,Americas,Caribbean,Kingstown,🇻🇨
+Samoa,Independent State of Samoa,WS,WSM,SAM,Oceania,Polynesia,Apia,🇼🇸
+San Marino,Republic of San Marino,SM,SMR,SMR,Europe,Southern Europe,City of San Marino,🇸🇲
+Saudi Arabia,Kingdom of Saudi Arabia,SA,SAU,KSA,Asia,Western Asia,Riyadh,🇸🇦
+Senegal,Republic of Senegal,SN,SEN,SEN,Africa,Western Africa,Dakar,🇸🇳
+Serbia,Republic of Serbia,RS,SRB,SRB,Europe,Southeast Europe,Belgrade,🇷🇸
+Seychelles,Republic of Seychelles,SC,SYC,SEY,Africa,Eastern Africa,Victoria,🇸🇨
+Sierra Leone,Republic of Sierra Leone,SL,SLE,SLE,Africa,Western Africa,Freetown,🇸🇱
+Singapore,Republic of Singapore,SG,SGP,SGP,Asia,South-Eastern Asia,Singapore,🇸🇬
+Sint Maarten,Sint Maarten,SX,SXM,,Americas,Caribbean,Philipsburg,🇸🇽
+Slovakia,Slovak Republic,SK,SVK,SVK,Europe,Central Europe,Bratislava,🇸🇰
+Slovenia,Republic of Slovenia,SI,SVN,SLO,Europe,Central Europe,Ljubljana,🇸🇮
+Solomon Islands,Solomon Islands,SB,SLB,SOL,Oceania,Melanesia,Honiara,🇸🇧
+Somalia,Federal Republic of Somalia,SO,SOM,SOM,Africa,Eastern Africa,Mogadishu,🇸🇴
+South Africa,Republic of South Africa,ZA,ZAF,RSA,Africa,Southern Africa,Pretoria,🇿🇦
+South Georgia,South Georgia and the South Sandwich Islands,GS,SGS,,Antarctic,,King Edward Point,🇬🇸
+South Korea,Republic of Korea,KR,KOR,KOR,Asia,Eastern Asia,Seoul,🇰🇷
+South Sudan,Republic of South Sudan,SS,SSD,SSD,Africa,Middle Africa,Juba,🇸🇸
+Spain,Kingdom of Spain,ES,ESP,ESP,Europe,Southern Europe,Madrid,🇪🇸
+Sri Lanka,Democratic Socialist Republic of Sri Lanka,LK,LKA,SRI,Asia,Southern Asia,Sri Jayawardenepura Kotte,🇱🇰
+Sudan,Republic of the Sudan,SD,SDN,SUD,Africa,Northern Africa,Khartoum,🇸🇩
+Suriname,Republic of Suriname,SR,SUR,SUR,Americas,South America,Paramaribo,🇸🇷
+Svalbard and Jan Mayen,Svalbard og Jan Mayen,SJ,SJM,,Europe,Northern Europe,Longyearbyen,🇸🇯
+Sweden,Kingdom of Sweden,SE,SWE,SWE,Europe,Northern Europe,Stockholm,🇸🇪
+Switzerland,Swiss Confederation,CH,CHE,SUI,Europe,Western Europe,Bern,🇨🇭
+Syria,Syrian Arab Republic,SY,SYR,SYR,Asia,Western Asia,Damascus,🇸🇾
+São Tomé and Príncipe,Democratic Republic of São Tomé and Príncipe,ST,STP,STP,Africa,Middle Africa,São Tomé,🇸🇹
+Taiwan,Republic of China (Taiwan),TW,TWN,TPE,Asia,Eastern Asia,Taipei,🇹🇼
+Tajikistan,Republic of Tajikistan,TJ,TJK,TJK,Asia,Central Asia,Dushanbe,🇹🇯
+Tanzania,United Republic of Tanzania,TZ,TZA,TAN,Africa,Eastern Africa,Dodoma,🇹🇿
+Thailand,Kingdom of Thailand,TH,THA,THA,Asia,South-Eastern Asia,Bangkok,🇹🇭
+Timor-Leste,Democratic Republic of Timor-Leste,TL,TLS,TLS,Asia,South-Eastern Asia,Dili,🇹🇱
+Togo,Togolese Republic,TG,TGO,TOG,Africa,Western Africa,Lomé,🇹🇬
+Tokelau,Tokelau,TK,TKL,,Oceania,Polynesia,Fakaofo,🇹🇰
+Tonga,Kingdom of Tonga,TO,TON,TGA,Oceania,Polynesia,Nuku'alofa,🇹🇴
+Trinidad and Tobago,Republic of Trinidad and Tobago,TT,TTO,TTO,Americas,Caribbean,Port of Spain,🇹🇹
+Tunisia,Republic of Tunisia,TN,TUN,TUN,Africa,Northern Africa,Tunis,🇹🇳
+Turkey,Republic of Türkiye,TR,TUR,TUR,Asia,Western Asia,Ankara,🇹🇷
+Turkmenistan,Turkmenistan,TM,TKM,TKM,Asia,Central Asia,Ashgabat,🇹🇲
+Turks and Caicos Islands,Turks and Caicos Islands,TC,TCA,,Americas,Caribbean,Cockburn Town,🇹🇨
+Tuvalu,Tuvalu,TV,TUV,TUV,Oceania,Polynesia,Funafuti,🇹🇻
+Uganda,Republic of Uganda,UG,UGA,UGA,Africa,Eastern Africa,Kampala,🇺🇬
+Ukraine,Ukraine,UA,UKR,UKR,Europe,Eastern Europe,Kyiv,🇺🇦
+United Arab Emirates,United Arab Emirates,AE,ARE,UAE,Asia,Western Asia,Abu Dhabi,🇦🇪
+United Kingdom,United Kingdom of Great Britain and Northern Ireland,GB,GBR,GBR,Europe,Northern Europe,London,🇬🇧
+United States,United States of America,US,USA,USA,Americas,North America,"Washington, D.C.",🇺🇸
+United States Minor Outlying Islands,United States Minor Outlying Islands,UM,UMI,,Americas,North America,,🇺🇲
+United States Virgin Islands,Virgin Islands of the United States,VI,VIR,ISV,Americas,Caribbean,Charlotte Amalie,🇻🇮
+Uruguay,Oriental Republic of Uruguay,UY,URY,URU,Americas,South America,Montevideo,🇺🇾
+Uzbekistan,Republic of Uzbekistan,UZ,UZB,UZB,Asia,Central Asia,Tashkent,🇺🇿
+Vanuatu,Republic of Vanuatu,VU,VUT,VAN,Oceania,Melanesia,Port Vila,🇻🇺
+Vatican City,Vatican City State,VA,VAT,,Europe,Southern Europe,Vatican City,🇻🇦
+Venezuela,Bolivarian Republic of Venezuela,VE,VEN,VEN,Americas,South America,Caracas,🇻🇪
+Vietnam,Socialist Republic of Vietnam,VN,VNM,VIE,Asia,South-Eastern Asia,Hanoi,🇻🇳
+Wallis and Futuna,Territory of the Wallis and Futuna Islands,WF,WLF,,Oceania,Polynesia,Mata-Utu,🇼🇫
+Western Sahara,Sahrawi Arab Democratic Republic,EH,ESH,,Africa,Northern Africa,El Aaiún,🇪🇭
+Yemen,Republic of Yemen,YE,YEM,YEM,Asia,Western Asia,Sana'a,🇾🇪
+Zambia,Republic of Zambia,ZM,ZMB,ZAM,Africa,Eastern Africa,Lusaka,🇿🇲
+Zimbabwe,Republic of Zimbabwe,ZW,ZWE,ZIM,Africa,Southern Africa,Harare,🇿🇼
+Åland Islands,Åland Islands,AX,ALA,,Europe,Northern Europe,Mariehamn,🇦🇽

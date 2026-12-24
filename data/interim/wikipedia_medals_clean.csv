@@ -1,0 +1,1432 @@
+games_year,rank_raw,source_team_col,team_raw,team_clean,is_host,has_footnote,footnote_tags,gold,silver,bronze,total,iso3,match_type
+1896,1,Nation,United States,United States,False,False,,11,7,2,20,USA,exact_name
+1896,2,Nation,Greece*,Greece,True,False,,10,18,19,47,GRC,exact_name
+1896,3,Nation,Germany,Germany,False,False,,6,5,2,13,DEU,exact_name
+1896,4,Nation,France,France,False,False,,5,4,2,11,FRA,exact_name
+1896,5,Nation,Great Britain,Great Britain,False,False,,2,3,2,7,GBR,manual_verified
+1896,6,Nation,Hungary,Hungary,False,False,,2,1,3,6,HUN,exact_name
+1896,7,Nation,Austria,Austria,False,False,,2,1,2,5,AUT,exact_name
+1896,8,Nation,Australia,Australia,False,False,,2,0,0,2,AUS,exact_name
+1896,9,Nation,Denmark,Denmark,False,False,,1,2,3,6,DNK,exact_name
+1896,10,Nation,Switzerland,Switzerland,False,False,,1,2,0,3,CHE,exact_name
+1896,11,Nation,Mixed team,Mixed team,False,False,,1,0,1,2,,unmapped_non_country_team
+1900,1,NOC,France*‡,France,True,True,,31,41,40,112,FRA,exact_name
+1900,2,NOC,United States,United States,False,False,,20,13,15,48,USA,exact_name
+1900,3,NOC,Great Britain‡,Great Britain,False,True,,20,8,9,37,GBR,manual_verified
+1900,4,NOC,Belgium,Belgium,False,False,,6,6,6,18,BEL,exact_name
+1900,5,NOC,Switzerland,Switzerland,False,False,,6,3,1,10,CHE,exact_name
+1900,6,NOC,Germany,Germany,False,False,,4,3,2,9,DEU,exact_name
+1900,7,NOC,Italy,Italy,False,False,,3,2,0,5,ITA,exact_name
+1900,8,NOC,Denmark,Denmark,False,False,,1,3,2,6,DNK,exact_name
+1900,9,NOC,Mixed team,Mixed team,False,False,,1,2,3,6,,unmapped_non_country_team
+1900,9,NOC,Netherlands,Netherlands,False,False,,1,2,3,6,NLD,exact_name
+1900,11,NOC,Hungary,Hungary,False,False,,1,2,2,5,HUN,exact_name
+1900,12,NOC,Cuba,Cuba,False,False,,1,1,0,2,CUB,exact_name
+1900,13,NOC,Spain,Spain,False,False,,1,0,0,1,ESP,exact_name
+1900,14,NOC,Austria,Austria,False,False,,0,3,3,6,AUT,exact_name
+1900,15,NOC,Norway,Norway,False,False,,0,2,3,5,NOR,exact_name
+1900,16,NOC,India,India,False,False,,0,2,0,2,IND,exact_name
+1900,17,NOC,Bohemia,Bohemia,False,False,,0,1,1,2,,unmapped_no_current_country
+1900,18,NOC,Australia,Australia,False,False,,0,0,3,3,AUS,exact_name
+1900,19,NOC,Sweden,Sweden,False,False,,0,0,1,1,SWE,exact_name
+1904,1,Nation,United States*,United States,True,False,,80,85,83,248,USA,exact_name
+1904,2,Nation,Germany,Germany,False,False,,5,4,5,14,DEU,exact_name
+1904,3,Nation,Canada,Canada,False,False,,4,1,1,6,CAN,exact_name
+1904,4,Nation,Cuba,Cuba,False,False,,3,0,0,3,CUB,exact_name
+1904,5,Nation,Hungary,Hungary,False,False,,2,1,1,4,HUN,exact_name
+1904,6,Nation,Great Britain,Great Britain,False,False,,1,1,0,2,GBR,manual_verified
+1904,7,Nation,Greece,Greece,False,False,,1,0,1,2,GRC,exact_name
+1904,8,Nation,Mixed team,Mixed team,False,False,,1,0,0,1,,unmapped_non_country_team
+1908,1,NOC,Great Britain*,Great Britain,True,False,,56,51,39,146,GBR,manual_verified
+1908,2,NOC,United States,United States,False,False,,23,12,12,47,USA,exact_name
+1908,3,NOC,Sweden,Sweden,False,False,,8,6,11,25,SWE,exact_name
+1908,4,NOC,France,France,False,False,,5,5,9,19,FRA,exact_name
+1908,5,NOC,Germany,Germany,False,False,,3,5,5,13,DEU,exact_name
+1908,6,NOC,Hungary,Hungary,False,False,,3,4,2,9,HUN,exact_name
+1908,7,NOC,Canada,Canada,False,False,,3,3,10,16,CAN,exact_name
+1908,8,NOC,Norway,Norway,False,False,,2,3,3,8,NOR,exact_name
+1908,9,NOC,Italy,Italy,False,False,,2,2,0,4,ITA,exact_name
+1908,10,NOC,Belgium,Belgium,False,False,,1,5,2,8,BEL,exact_name
+1908,11,NOC,Australasia,Australasia,False,False,,1,2,2,5,,unmapped_no_current_country
+1908,12,NOC,Russian Empire,Russian Empire,False,False,,1,2,0,3,,unmapped_no_current_country
+1908,13,NOC,Finland,Finland,False,False,,1,1,3,5,FIN,exact_name
+1908,14,NOC,South Africa,South Africa,False,False,,1,1,0,2,ZAF,exact_name
+1908,15,NOC,Greece[a],Greece,False,True,[a],0,3,1,4,GRC,exact_name
+1908,16,NOC,Denmark,Denmark,False,False,,0,2,3,5,DNK,exact_name
+1908,17,NOC,Bohemia,Bohemia,False,False,,0,0,2,2,,unmapped_no_current_country
+1908,17,NOC,Netherlands,Netherlands,False,False,,0,0,2,2,NLD,exact_name
+1908,19,NOC,Austria,Austria,False,False,,0,0,1,1,AUT,exact_name
+1912,1,NOC,United States,United States,False,False,,26,19,19,64,USA,exact_name
+1912,2,NOC,Sweden*,Sweden,True,False,,23,25,17,65,SWE,exact_name
+1912,3,NOC,Great Britain,Great Britain,False,False,,10,15,16,41,GBR,manual_verified
+1912,4,NOC,Finland,Finland,False,False,,9,8,9,26,FIN,exact_name
+1912,5,NOC,France,France,False,False,,7,5,3,15,FRA,exact_name
+1912,6,NOC,Germany,Germany,False,False,,6,13,7,26,DEU,exact_name
+1912,7,NOC,South Africa,South Africa,False,False,,4,2,0,6,ZAF,exact_name
+1912,8,NOC,Norway,Norway,False,False,,3,2,5,10,NOR,exact_name
+1912,9,NOC,Canada,Canada,False,False,,3,2,3,8,CAN,exact_name
+1912,9,NOC,Hungary,Hungary,False,False,,3,2,3,8,HUN,exact_name
+1912,11,NOC,Italy,Italy,False,False,,3,1,2,6,ITA,exact_name
+1912,12,NOC,Australasia,Australasia,False,False,,2,2,3,7,,unmapped_no_current_country
+1912,13,NOC,Belgium,Belgium,False,False,,2,1,3,6,BEL,exact_name
+1912,14,NOC,Denmark,Denmark,False,False,,1,6,5,12,DNK,exact_name
+1912,15,NOC,Greece,Greece,False,False,,1,0,1,2,GRC,exact_name
+1912,16,NOC,Switzerland,Switzerland,False,False,,1,0,0,1,CHE,exact_name
+1912,17,NOC,Russian Empire,Russian Empire,False,False,,0,2,3,5,,unmapped_no_current_country
+1912,18,NOC,Austria,Austria,False,False,,0,2,2,4,AUT,exact_name
+1912,19,NOC,Netherlands,Netherlands,False,False,,0,0,3,3,NLD,exact_name
+1920,1,Nation,United States,United States,False,False,,41,27,27,95,USA,exact_name
+1920,2,Nation,Sweden,Sweden,False,False,,19,20,25,64,SWE,exact_name
+1920,3,Nation,Finland,Finland,False,False,,15,10,9,34,FIN,exact_name
+1920,4,Nation,Great Britain,Great Britain,False,False,,14,15,13,42,GBR,manual_verified
+1920,5,Nation,Belgium*,Belgium,True,False,,14,11,11,36,BEL,exact_name
+1920,6,Nation,Norway,Norway,False,False,,13,9,9,31,NOR,exact_name
+1920,7,Nation,Italy,Italy,False,False,,13,5,5,23,ITA,exact_name
+1920,8,Nation,France,France,False,False,,9,19,13,41,FRA,exact_name
+1920,9,Nation,Netherlands,Netherlands,False,False,,4,2,5,11,NLD,exact_name
+1920,10,Nation,Denmark,Denmark,False,False,,3,9,1,13,DNK,exact_name
+1920,11,Nation,South Africa,South Africa,False,False,,3,4,3,10,ZAF,exact_name
+1920,12,Nation,Canada,Canada,False,False,,3,3,3,9,CAN,exact_name
+1920,13,Nation,Switzerland,Switzerland,False,False,,2,2,7,11,CHE,exact_name
+1920,14,Nation,Estonia,Estonia,False,False,,1,2,0,3,EST,exact_name
+1920,15,Nation,Brazil,Brazil,False,False,,1,1,1,3,BRA,exact_name
+1920,16,Nation,Australia,Australia,False,False,,0,2,1,3,AUS,exact_name
+1920,17,Nation,Japan,Japan,False,False,,0,2,0,2,JPN,exact_name
+1920,17,Nation,Spain,Spain,False,False,,0,2,0,2,ESP,exact_name
+1920,19,Nation,Greece,Greece,False,False,,0,1,0,1,GRC,exact_name
+1920,19,Nation,Luxembourg,Luxembourg,False,False,,0,1,0,1,LUX,exact_name
+1920,21,Nation,Czechoslovakia,Czechoslovakia,False,False,,0,0,2,2,,unmapped_no_current_country
+1920,22,Nation,New Zealand,New Zealand,False,False,,0,0,1,1,NZL,exact_name
+1924,1,Nation,United States,United States,False,False,,45,27,27,99,USA,exact_name
+1924,2,Nation,Finland,Finland,False,False,,14,13,10,37,FIN,exact_name
+1924,3,Nation,France*,France,True,False,,13,15,10,38,FRA,exact_name
+1924,4,Nation,Great Britain,Great Britain,False,False,,9,13,12,34,GBR,manual_verified
+1924,5,Nation,Italy,Italy,False,False,,8,3,5,16,ITA,exact_name
+1924,6,Nation,Switzerland,Switzerland,False,False,,7,8,10,25,CHE,exact_name
+1924,7,Nation,Norway,Norway,False,False,,5,2,3,10,NOR,exact_name
+1924,8,Nation,Sweden,Sweden,False,False,,4,13,12,29,SWE,exact_name
+1924,9,Nation,Netherlands,Netherlands,False,False,,4,1,5,10,NLD,exact_name
+1924,10,Nation,Belgium,Belgium,False,False,,3,7,3,13,BEL,exact_name
+1924,11,Nation,Australia,Australia,False,False,,3,1,2,6,AUS,exact_name
+1924,12,Nation,Denmark,Denmark,False,False,,2,5,2,9,DNK,exact_name
+1924,13,Nation,Hungary,Hungary,False,False,,2,3,4,9,HUN,exact_name
+1924,14,Nation,Yugoslavia,Yugoslavia,False,False,,2,0,0,2,,unmapped_no_current_country
+1924,15,Nation,Czechoslovakia,Czechoslovakia,False,False,,1,4,5,10,,unmapped_no_current_country
+1924,16,Nation,Argentina,Argentina,False,False,,1,3,2,6,ARG,exact_name
+1924,17,Nation,Estonia,Estonia,False,False,,1,1,4,6,EST,exact_name
+1924,18,Nation,South Africa,South Africa,False,False,,1,1,1,3,ZAF,exact_name
+1924,19,Nation,Uruguay,Uruguay,False,False,,1,0,0,1,URY,exact_name
+1924,20,Nation,Austria,Austria,False,False,,0,3,1,4,AUT,exact_name
+1924,20,Nation,Canada,Canada,False,False,,0,3,1,4,CAN,exact_name
+1924,22,Nation,Poland,Poland,False,False,,0,1,1,2,POL,exact_name
+1924,23,Nation,Haiti,Haiti,False,False,,0,0,1,1,HTI,exact_name
+1924,23,Nation,Japan,Japan,False,False,,0,0,1,1,JPN,exact_name
+1924,23,Nation,New Zealand,New Zealand,False,False,,0,0,1,1,NZL,exact_name
+1924,23,Nation,Portugal,Portugal,False,False,,0,0,1,1,PRT,exact_name
+1924,23,Nation,Romania,Romania,False,False,,0,0,1,1,ROU,exact_name
+1928,1,Nation,United States,United States,False,False,,22,18,16,56,USA,exact_name
+1928,2,Nation,Germany,Germany,False,False,,10,7,14,31,DEU,exact_name
+1928,3,Nation,Finland,Finland,False,False,,8,8,9,25,FIN,exact_name
+1928,4,Nation,Sweden,Sweden,False,False,,7,6,12,25,SWE,exact_name
+1928,5,Nation,Italy,Italy,False,False,,7,5,7,19,ITA,exact_name
+1928,6,Nation,Switzerland,Switzerland,False,False,,7,4,4,15,CHE,exact_name
+1928,7,Nation,France,France,False,False,,6,10,5,21,FRA,exact_name
+1928,8,Nation,Netherlands*,Netherlands,True,False,,6,9,4,19,NLD,exact_name
+1928,9,Nation,Hungary,Hungary,False,False,,4,5,0,9,HUN,exact_name
+1928,10,Nation,Canada,Canada,False,False,,4,4,7,15,CAN,exact_name
+1928,11,Nation,Great Britain,Great Britain,False,False,,3,10,7,20,GBR,manual_verified
+1928,12,Nation,Argentina,Argentina,False,False,,3,3,1,7,ARG,exact_name
+1928,13,Nation,Denmark,Denmark,False,False,,3,1,2,6,DNK,exact_name
+1928,14,Nation,Czechoslovakia,Czechoslovakia,False,False,,2,5,2,9,,unmapped_no_current_country
+1928,15,Nation,Japan,Japan,False,False,,2,2,1,5,JPN,exact_name
+1928,16,Nation,Estonia,Estonia,False,False,,2,1,2,5,EST,exact_name
+1928,17,Nation,Egypt,Egypt,False,False,,2,1,1,4,EGY,exact_name
+1928,18,Nation,Austria,Austria,False,False,,2,0,1,3,AUT,exact_name
+1928,19,Nation,Australia,Australia,False,False,,1,2,1,4,AUS,exact_name
+1928,19,Nation,Norway,Norway,False,False,,1,2,1,4,NOR,exact_name
+1928,21,Nation,Poland,Poland,False,False,,1,1,3,5,POL,exact_name
+1928,21,Nation,Yugoslavia,Yugoslavia,False,False,,1,1,3,5,,unmapped_no_current_country
+1928,23,Nation,South Africa,South Africa,False,False,,1,0,2,3,ZAF,exact_name
+1928,24,Nation,India,India,False,False,,1,0,0,1,IND,exact_name
+1928,24,Nation,Ireland,Ireland,False,False,,1,0,0,1,IRL,exact_name
+1928,24,Nation,New Zealand,New Zealand,False,False,,1,0,0,1,NZL,exact_name
+1928,24,Nation,Spain,Spain,False,False,,1,0,0,1,ESP,exact_name
+1928,24,Nation,Uruguay,Uruguay,False,False,,1,0,0,1,URY,exact_name
+1928,29,Nation,Belgium,Belgium,False,False,,0,1,2,3,BEL,exact_name
+1928,30,Nation,Chile,Chile,False,False,,0,1,0,1,CHL,exact_name
+1928,30,Nation,Haiti,Haiti,False,False,,0,1,0,1,HTI,exact_name
+1928,32,Nation,Philippines,Philippines,False,False,,0,0,1,1,PHL,exact_name
+1928,32,Nation,Portugal,Portugal,False,False,,0,0,1,1,PRT,exact_name
+1932,1,NOC,United States*,United States,True,False,,44,36,30,110,USA,exact_name
+1932,2,NOC,Italy,Italy,False,False,,12,12,12,36,ITA,exact_name
+1932,3,NOC,France,France,False,False,,11,5,4,20,FRA,exact_name
+1932,4,NOC,Sweden,Sweden,False,False,,10,5,9,24,SWE,exact_name
+1932,5,NOC,Japan,Japan,False,False,,7,7,4,18,JPN,exact_name
+1932,6,NOC,Hungary,Hungary,False,False,,6,5,5,16,HUN,exact_name
+1932,7,NOC,Germany,Germany,False,False,,5,12,7,24,DEU,exact_name
+1932,8,NOC,Finland,Finland,False,False,,5,8,12,25,FIN,exact_name
+1932,9,NOC,Great Britain,Great Britain,False,False,,5,7,5,17,GBR,manual_verified
+1932,10,NOC,Poland,Poland,False,False,,3,2,4,9,POL,exact_name
+1932,11,NOC,Australia,Australia,False,False,,3,1,1,5,AUS,exact_name
+1932,12,NOC,Argentina,Argentina,False,False,,3,1,0,4,ARG,exact_name
+1932,13,NOC,Canada,Canada,False,False,,2,5,9,16,CAN,exact_name
+1932,14,NOC,Netherlands,Netherlands,False,False,,2,5,1,8,NLD,exact_name
+1932,15,NOC,South Africa,South Africa,False,False,,2,0,3,5,ZAF,exact_name
+1932,16,NOC,Ireland,Ireland,False,False,,2,0,0,2,IRL,exact_name
+1932,17,NOC,Czechoslovakia,Czechoslovakia,False,False,,1,3,2,6,,unmapped_no_current_country
+1932,18,NOC,Austria,Austria,False,False,,1,1,3,5,AUT,exact_name
+1932,19,NOC,India,India,False,False,,1,0,0,1,IND,exact_name
+1932,20,NOC,Denmark,Denmark,False,False,,0,5,3,8,DNK,exact_name
+1932,21,NOC,Mexico,Mexico,False,False,,0,2,0,2,MEX,exact_name
+1932,22,NOC,Latvia,Latvia,False,False,,0,1,0,1,LVA,exact_name
+1932,22,NOC,New Zealand,New Zealand,False,False,,0,1,0,1,NZL,exact_name
+1932,22,NOC,Switzerland,Switzerland,False,False,,0,1,0,1,CHE,exact_name
+1932,25,NOC,Philippines,Philippines,False,False,,0,0,3,3,PHL,exact_name
+1932,26,NOC,Belgium,Belgium,False,False,,0,0,1,1,BEL,exact_name
+1932,26,NOC,Spain,Spain,False,False,,0,0,1,1,ESP,exact_name
+1932,26,NOC,Uruguay,Uruguay,False,False,,0,0,1,1,URY,exact_name
+1936,1,NOC,Germany*,Germany,True,False,,38,31,32,101,DEU,exact_name
+1936,2,NOC,United States,United States,False,False,,24,21,12,57,USA,exact_name
+1936,3,NOC,Hungary,Hungary,False,False,,10,1,5,16,HUN,exact_name
+1936,4,NOC,Italy,Italy,False,False,,9,13,5,27,ITA,exact_name
+1936,5,NOC,Finland,Finland,False,False,,8,6,6,20,FIN,exact_name
+1936,6,NOC,France,France,False,False,,7,6,6,19,FRA,exact_name
+1936,7,NOC,Sweden,Sweden,False,False,,6,5,10,21,SWE,exact_name
+1936,8,NOC,Japan,Japan,False,False,,6,4,10,20,JPN,exact_name
+1936,9,NOC,Netherlands,Netherlands,False,False,,6,4,7,17,NLD,exact_name
+1936,10,NOC,Austria,Austria,False,False,,5,7,5,17,AUT,exact_name
+1936,11,NOC,Switzerland,Switzerland,False,False,,4,9,5,18,CHE,exact_name
+1936,12,NOC,Great Britain,Great Britain,False,False,,4,7,3,14,GBR,manual_verified
+1936,13,NOC,Czechoslovakia,Czechoslovakia,False,False,,3,5,1,9,,unmapped_no_current_country
+1936,14,NOC,Argentina,Argentina,False,False,,2,2,3,7,ARG,exact_name
+1936,14,NOC,Estonia,Estonia,False,False,,2,2,3,7,EST,exact_name
+1936,16,NOC,Egypt,Egypt,False,False,,2,1,2,5,EGY,exact_name
+1936,17,NOC,Canada,Canada,False,False,,1,3,5,9,CAN,exact_name
+1936,18,NOC,Norway,Norway,False,False,,1,3,2,6,NOR,exact_name
+1936,19,NOC,Turkey,Turkey,False,False,,1,0,1,2,TUR,exact_name
+1936,20,NOC,India,India,False,False,,1,0,0,1,IND,exact_name
+1936,20,NOC,New Zealand,New Zealand,False,False,,1,0,0,1,NZL,exact_name
+1936,22,NOC,Poland,Poland,False,False,,0,4,5,9,POL,exact_name
+1936,23,NOC,Denmark,Denmark,False,False,,0,2,3,5,DNK,exact_name
+1936,24,NOC,Latvia,Latvia,False,False,,0,1,1,2,LVA,exact_name
+1936,25,NOC,Romania,Romania,False,False,,0,1,0,1,ROU,exact_name
+1936,25,NOC,South Africa,South Africa,False,False,,0,1,0,1,ZAF,exact_name
+1936,25,NOC,Yugoslavia,Yugoslavia,False,False,,0,1,0,1,,unmapped_no_current_country
+1936,28,NOC,Belgium,Belgium,False,False,,0,0,3,3,BEL,exact_name
+1936,28,NOC,Mexico,Mexico,False,False,,0,0,3,3,MEX,exact_name
+1936,30,NOC,Australia,Australia,False,False,,0,0,1,1,AUS,exact_name
+1936,30,NOC,Philippines,Philippines,False,False,,0,0,1,1,PHL,exact_name
+1936,30,NOC,Portugal,Portugal,False,False,,0,0,1,1,PRT,exact_name
+1948,1,Nation,United States,United States,False,False,,38,27,19,84,USA,exact_name
+1948,2,Nation,Sweden,Sweden,False,False,,17,11,18,46,SWE,exact_name
+1948,3,Nation,France,France,False,False,,11,6,15,32,FRA,exact_name
+1948,4,Nation,Finland,Finland,False,False,,10,8,6,24,FIN,exact_name
+1948,5,Nation,Hungary,Hungary,False,False,,10,5,13,28,HUN,exact_name
+1948,6,Nation,Italy,Italy,False,False,,9,12,10,31,ITA,exact_name
+1948,7,Nation,Turkey,Turkey,False,False,,6,4,2,12,TUR,exact_name
+1948,8,Nation,Czechoslovakia,Czechoslovakia,False,False,,6,2,3,11,,unmapped_no_current_country
+1948,9,Nation,Switzerland,Switzerland,False,False,,5,12,6,23,CHE,exact_name
+1948,10,Nation,Denmark,Denmark,False,False,,5,8,9,22,DNK,exact_name
+1948,11,Nation,Netherlands,Netherlands,False,False,,5,2,9,16,NLD,exact_name
+1948,12,Nation,Great Britain*,Great Britain,True,False,,4,16,7,27,GBR,manual_verified
+1948,13,Nation,Argentina,Argentina,False,False,,3,3,1,7,ARG,exact_name
+1948,14,Nation,Australia,Australia,False,False,,2,6,5,13,AUS,exact_name
+1948,15,Nation,Belgium,Belgium,False,False,,2,2,3,7,BEL,exact_name
+1948,16,Nation,South Africa,South Africa,False,False,,2,2,2,6,ZAF,exact_name
+1948,17,Nation,Egypt,Egypt,False,False,,2,2,1,5,EGY,exact_name
+1948,18,Nation,Mexico,Mexico,False,False,,2,1,2,5,MEX,exact_name
+1948,19,Nation,Norway,Norway,False,False,,1,3,3,7,NOR,exact_name
+1948,20,Nation,Jamaica,Jamaica,False,False,,1,2,0,3,JAM,exact_name
+1948,21,Nation,Austria,Austria,False,False,,1,0,3,4,AUT,exact_name
+1948,22,Nation,Poland,Poland,False,False,,1,0,1,2,POL,exact_name
+1948,23,Nation,India,India,False,False,,1,0,0,1,IND,exact_name
+1948,23,Nation,Peru,Peru,False,False,,1,0,0,1,PER,exact_name
+1948,25,Nation,Canada,Canada,False,False,,0,2,2,4,CAN,exact_name
+1948,26,Nation,Yugoslavia,Yugoslavia,False,False,,0,2,0,2,,unmapped_no_current_country
+1948,27,Nation,Portugal,Portugal,False,False,,0,1,1,2,PRT,exact_name
+1948,27,Nation,Uruguay,Uruguay,False,False,,0,1,1,2,URY,exact_name
+1948,29,Nation,Ceylon,Ceylon,False,False,,0,1,0,1,LKA,manual_verified
+1948,29,Nation,Cuba,Cuba,False,False,,0,1,0,1,CUB,exact_name
+1948,29,Nation,Spain,Spain,False,False,,0,1,0,1,ESP,exact_name
+1948,29,Nation,Trinidad and Tobago,Trinidad and Tobago,False,False,,0,1,0,1,TTO,exact_name
+1948,33,Nation,Panama,Panama,False,False,,0,0,2,2,PAN,exact_name
+1948,33,Nation,South Korea,South Korea,False,False,,0,0,2,2,KOR,exact_name
+1948,35,Nation,Brazil,Brazil,False,False,,0,0,1,1,BRA,exact_name
+1948,35,Nation,Iran,Iran,False,False,,0,0,1,1,IRN,exact_name
+1948,35,Nation,Ireland,Ireland,False,False,,0,0,1,1,IRL,exact_name
+1948,35,Nation,Puerto Rico,Puerto Rico,False,False,,0,0,1,1,PRI,exact_name
+1952,1,NOC,United States,United States,False,False,,40,19,17,76,USA,exact_name
+1952,2,NOC,Soviet Union,Soviet Union,False,False,,22,30,19,71,,unmapped_no_current_country
+1952,3,NOC,Hungary,Hungary,False,False,,16,10,16,42,HUN,exact_name
+1952,4,NOC,Sweden,Sweden,False,False,,12,13,10,35,SWE,exact_name
+1952,5,NOC,Italy,Italy,False,False,,8,9,4,21,ITA,exact_name
+1952,6,NOC,Czechoslovakia,Czechoslovakia,False,False,,7,3,3,13,,unmapped_no_current_country
+1952,7,NOC,France,France,False,False,,6,6,6,18,FRA,exact_name
+1952,8,NOC,Finland*,Finland,True,False,,6,3,13,22,FIN,exact_name
+1952,9,NOC,Australia,Australia,False,False,,6,2,3,11,AUS,exact_name
+1952,10,NOC,Norway,Norway,False,False,,3,2,0,5,NOR,exact_name
+1952,11,NOC,Switzerland,Switzerland,False,False,,2,6,6,14,CHE,exact_name
+1952,12,NOC,South Africa,South Africa,False,False,,2,4,4,10,ZAF,exact_name
+1952,13,NOC,Jamaica,Jamaica,False,False,,2,3,0,5,JAM,exact_name
+1952,14,NOC,Belgium,Belgium,False,False,,2,2,0,4,BEL,exact_name
+1952,15,NOC,Denmark,Denmark,False,False,,2,1,3,6,DNK,exact_name
+1952,16,NOC,Turkey,Turkey,False,False,,2,0,1,3,TUR,exact_name
+1952,17,NOC,Japan,Japan,False,False,,1,6,2,9,JPN,exact_name
+1952,18,NOC,Great Britain,Great Britain,False,False,,1,2,8,11,GBR,manual_verified
+1952,19,NOC,Argentina,Argentina,False,False,,1,2,2,5,ARG,exact_name
+1952,20,NOC,Poland,Poland,False,False,,1,2,1,4,POL,exact_name
+1952,21,NOC,Canada,Canada,False,False,,1,2,0,3,CAN,exact_name
+1952,21,NOC,Yugoslavia,Yugoslavia,False,False,,1,2,0,3,,unmapped_no_current_country
+1952,23,NOC,Romania,Romania,False,False,,1,1,2,4,ROU,exact_name
+1952,24,NOC,Brazil,Brazil,False,False,,1,0,2,3,BRA,exact_name
+1952,24,NOC,New Zealand,New Zealand,False,False,,1,0,2,3,NZL,exact_name
+1952,26,NOC,India,India,False,False,,1,0,1,2,IND,exact_name
+1952,27,NOC,Luxembourg,Luxembourg,False,False,,1,0,0,1,LUX,exact_name
+1952,28,NOC,Germany,Germany,False,False,,0,7,17,24,DEU,exact_name
+1952,29,NOC,Netherlands,Netherlands,False,False,,0,5,0,5,NLD,exact_name
+1952,30,NOC,Iran,Iran,False,False,,0,3,4,7,IRN,exact_name
+1952,31,NOC,Chile,Chile,False,False,,0,2,0,2,CHL,exact_name
+1952,32,NOC,Austria,Austria,False,False,,0,1,1,2,AUT,exact_name
+1952,32,NOC,Lebanon,Lebanon,False,False,,0,1,1,2,LBN,exact_name
+1952,34,NOC,Ireland,Ireland,False,False,,0,1,0,1,IRL,exact_name
+1952,34,NOC,Mexico,Mexico,False,False,,0,1,0,1,MEX,exact_name
+1952,34,NOC,Spain,Spain,False,False,,0,1,0,1,ESP,exact_name
+1952,37,NOC,South Korea,South Korea,False,False,,0,0,2,2,KOR,exact_name
+1952,37,NOC,Trinidad and Tobago,Trinidad and Tobago,False,False,,0,0,2,2,TTO,exact_name
+1952,37,NOC,Uruguay,Uruguay,False,False,,0,0,2,2,URY,exact_name
+1952,40,NOC,Bulgaria,Bulgaria,False,False,,0,0,1,1,BGR,exact_name
+1952,40,NOC,Egypt,Egypt,False,False,,0,0,1,1,EGY,exact_name
+1952,40,NOC,Portugal,Portugal,False,False,,0,0,1,1,PRT,exact_name
+1952,40,NOC,Venezuela,Venezuela,False,False,,0,0,1,1,VEN,exact_name
+1956,1,Nation,Soviet Union,Soviet Union,False,False,,37,29,32,98,,unmapped_no_current_country
+1956,2,Nation,United States,United States,False,False,,32,25,17,74,USA,exact_name
+1956,3,Nation,Australia*,Australia,True,False,,13,8,14,35,AUS,exact_name
+1956,4,Nation,Hungary,Hungary,False,False,,9,10,7,26,HUN,exact_name
+1956,5,Nation,Italy,Italy,False,False,,8,8,9,25,ITA,exact_name
+1956,6,Nation,Sweden,Sweden,False,False,,8,5,6,19,SWE,exact_name
+1956,7,Nation,United Team of Germany[e],United Team of Germany,False,True,[e],6,13,7,26,,unmapped_no_current_country
+1956,8,Nation,Great Britain,Great Britain,False,False,,6,7,11,24,GBR,manual_verified
+1956,9,Nation,Romania,Romania,False,False,,5,3,5,13,ROU,exact_name
+1956,10,Nation,Japan,Japan,False,False,,4,10,5,19,JPN,exact_name
+1956,11,Nation,France,France,False,False,,4,4,6,14,FRA,exact_name
+1956,12,Nation,Turkey,Turkey,False,False,,3,2,2,7,TUR,exact_name
+1956,13,Nation,Finland,Finland,False,False,,3,1,11,15,FIN,exact_name
+1956,14,Nation,Iran,Iran,False,False,,2,2,1,5,IRN,exact_name
+1956,15,Nation,Canada,Canada,False,False,,2,1,3,6,CAN,exact_name
+1956,16,Nation,New Zealand,New Zealand,False,False,,2,0,0,2,NZL,exact_name
+1956,17,Nation,Poland,Poland,False,False,,1,4,4,9,POL,exact_name
+1956,18,Nation,Czechoslovakia,Czechoslovakia,False,False,,1,4,1,6,,unmapped_no_current_country
+1956,19,Nation,Bulgaria,Bulgaria,False,False,,1,3,1,5,BGR,exact_name
+1956,20,Nation,Denmark,Denmark,False,False,,1,2,1,4,DNK,exact_name
+1956,21,Nation,Ireland,Ireland,False,False,,1,1,3,5,IRL,exact_name
+1956,22,Nation,Norway,Norway,False,False,,1,0,2,3,NOR,exact_name
+1956,23,Nation,Mexico,Mexico,False,False,,1,0,1,2,MEX,exact_name
+1956,24,Nation,Brazil,Brazil,False,False,,1,0,0,1,BRA,exact_name
+1956,24,Nation,India,India,False,False,,1,0,0,1,IND,exact_name
+1956,26,Nation,Yugoslavia,Yugoslavia,False,False,,0,3,0,3,,unmapped_no_current_country
+1956,27,Nation,Chile,Chile,False,False,,0,2,2,4,CHL,exact_name
+1956,28,Nation,Belgium,Belgium,False,False,,0,2,0,2,BEL,exact_name
+1956,29,Nation,Argentina,Argentina,False,False,,0,1,1,2,ARG,exact_name
+1956,29,Nation,South Korea,South Korea,False,False,,0,1,1,2,KOR,exact_name
+1956,31,Nation,Iceland,Iceland,False,False,,0,1,0,1,ISL,exact_name
+1956,31,Nation,Pakistan,Pakistan,False,False,,0,1,0,1,PAK,exact_name
+1956,33,Nation,South Africa,South Africa,False,False,,0,0,4,4,ZAF,exact_name
+1956,34,Nation,Austria,Austria,False,False,,0,0,2,2,AUT,exact_name
+1956,35,Nation,Bahamas,Bahamas,False,False,,0,0,1,1,BHS,exact_name
+1956,35,Nation,Greece,Greece,False,False,,0,0,1,1,GRC,exact_name
+1956,35,Nation,Switzerland,Switzerland,False,False,,0,0,1,1,CHE,exact_name
+1956,35,Nation,Uruguay,Uruguay,False,False,,0,0,1,1,URY,exact_name
+1960,1,NOC,Soviet Union,Soviet Union,False,False,,43,29,31,103,,unmapped_no_current_country
+1960,2,NOC,United States,United States,False,False,,34,21,16,71,USA,exact_name
+1960,3,NOC,Italy*,Italy,True,False,,13,10,13,36,ITA,exact_name
+1960,4,NOC,United Team of Germany,United Team of Germany,False,False,,12,19,11,42,,unmapped_no_current_country
+1960,5,NOC,Australia,Australia,False,False,,8,8,6,22,AUS,exact_name
+1960,6,NOC,Turkey,Turkey,False,False,,7,2,0,9,TUR,exact_name
+1960,7,NOC,Hungary,Hungary,False,False,,6,8,7,21,HUN,exact_name
+1960,8,NOC,Japan,Japan,False,False,,4,7,7,18,JPN,exact_name
+1960,9,NOC,Poland,Poland,False,False,,4,6,11,21,POL,exact_name
+1960,10,NOC,Czechoslovakia,Czechoslovakia,False,False,,3,2,3,8,,unmapped_no_current_country
+1960,11,NOC,Romania,Romania,False,False,,3,1,6,10,ROU,exact_name
+1960,12,NOC,Great Britain,Great Britain,False,False,,2,6,12,20,GBR,manual_verified
+1960,13,NOC,Denmark,Denmark,False,False,,2,3,1,6,DNK,exact_name
+1960,14,NOC,New Zealand,New Zealand,False,False,,2,0,1,3,NZL,exact_name
+1960,15,NOC,Bulgaria,Bulgaria,False,False,,1,3,3,7,BGR,exact_name
+1960,16,NOC,Sweden,Sweden,False,False,,1,2,3,6,SWE,exact_name
+1960,17,NOC,Finland,Finland,False,False,,1,1,3,5,FIN,exact_name
+1960,18,NOC,Austria,Austria,False,False,,1,1,0,2,AUT,exact_name
+1960,18,NOC,Yugoslavia,Yugoslavia,False,False,,1,1,0,2,,unmapped_no_current_country
+1960,20,NOC,Pakistan,Pakistan,False,False,,1,0,1,2,PAK,exact_name
+1960,21,NOC,Ethiopia,Ethiopia,False,False,,1,0,0,1,ETH,exact_name
+1960,21,NOC,Greece,Greece,False,False,,1,0,0,1,GRC,exact_name
+1960,21,NOC,Norway,Norway,False,False,,1,0,0,1,NOR,exact_name
+1960,24,NOC,Switzerland,Switzerland,False,False,,0,3,3,6,CHE,exact_name
+1960,25,NOC,France,France,False,False,,0,2,3,5,FRA,exact_name
+1960,26,NOC,Belgium,Belgium,False,False,,0,2,2,4,BEL,exact_name
+1960,27,NOC,Iran,Iran,False,False,,0,1,3,4,IRN,exact_name
+1960,28,NOC,Netherlands,Netherlands,False,False,,0,1,2,3,NLD,exact_name
+1960,28,NOC,South Africa,South Africa,False,False,,0,1,2,3,ZAF,exact_name
+1960,30,NOC,Argentina,Argentina,False,False,,0,1,1,2,ARG,exact_name
+1960,30,NOC,United Arab Republic,United Arab Republic,False,False,,0,1,1,2,EGY,manual_verified
+1960,32,NOC,Canada,Canada,False,False,,0,1,0,1,CAN,exact_name
+1960,32,NOC,Formosa,Formosa,False,False,,0,1,0,1,TWN,manual_verified
+1960,32,NOC,Ghana,Ghana,False,False,,0,1,0,1,GHA,exact_name
+1960,32,NOC,India,India,False,False,,0,1,0,1,IND,exact_name
+1960,32,NOC,Morocco,Morocco,False,False,,0,1,0,1,MAR,exact_name
+1960,32,NOC,Portugal,Portugal,False,False,,0,1,0,1,PRT,exact_name
+1960,32,NOC,Singapore,Singapore,False,False,,0,1,0,1,SGP,exact_name
+1960,39,NOC,Brazil,Brazil,False,False,,0,0,2,2,BRA,exact_name
+1960,39,NOC,British West Indies,British West Indies,False,False,,0,0,2,2,,unmapped_no_current_country
+1960,41,NOC,Iraq,Iraq,False,False,,0,0,1,1,IRQ,exact_name
+1960,41,NOC,Mexico,Mexico,False,False,,0,0,1,1,MEX,exact_name
+1960,41,NOC,Spain,Spain,False,False,,0,0,1,1,ESP,exact_name
+1960,41,NOC,Venezuela,Venezuela,False,False,,0,0,1,1,VEN,exact_name
+1964,1,NOC,United States,United States,False,False,,36,26,28,90,USA,exact_name
+1964,2,NOC,Soviet Union,Soviet Union,False,False,,30,31,35,96,,unmapped_no_current_country
+1964,3,NOC,Japan*,Japan,True,False,,16,5,8,29,JPN,exact_name
+1964,4,NOC,United Team of Germany[A],United Team of Germany,False,True,[A],10,22,18,50,,unmapped_no_current_country
+1964,5,NOC,Italy,Italy,False,False,,10,10,7,27,ITA,exact_name
+1964,6,NOC,Hungary,Hungary,False,False,,10,7,5,22,HUN,exact_name
+1964,7,NOC,Poland,Poland,False,False,,7,6,10,23,POL,exact_name
+1964,8,NOC,Australia,Australia,False,False,,6,2,10,18,AUS,exact_name
+1964,9,NOC,Czechoslovakia,Czechoslovakia,False,False,,5,6,3,14,,unmapped_no_current_country
+1964,10,NOC,Great Britain,Great Britain,False,False,,4,12,2,18,GBR,manual_verified
+1964,11,NOC,Bulgaria,Bulgaria,False,False,,3,5,2,10,BGR,exact_name
+1964,12,NOC,Finland,Finland,False,False,,3,0,2,5,FIN,exact_name
+1964,12,NOC,New Zealand,New Zealand,False,False,,3,0,2,5,NZL,exact_name
+1964,14,NOC,Romania,Romania,False,False,,2,4,6,12,ROU,exact_name
+1964,15,NOC,Netherlands,Netherlands,False,False,,2,4,4,10,NLD,exact_name
+1964,16,NOC,Turkey,Turkey,False,False,,2,3,1,6,TUR,exact_name
+1964,17,NOC,Sweden,Sweden,False,False,,2,2,4,8,SWE,exact_name
+1964,18,NOC,Denmark,Denmark,False,False,,2,1,3,6,DNK,exact_name
+1964,19,NOC,Yugoslavia,Yugoslavia,False,False,,2,1,2,5,,unmapped_no_current_country
+1964,20,NOC,Belgium,Belgium,False,False,,2,0,1,3,BEL,exact_name
+1964,21,NOC,France,France,False,False,,1,8,6,15,FRA,exact_name
+1964,22,NOC,Canada,Canada,False,False,,1,2,1,4,CAN,exact_name
+1964,22,NOC,Switzerland,Switzerland,False,False,,1,2,1,4,CHE,exact_name
+1964,24,NOC,Bahamas,Bahamas,False,False,,1,0,0,1,BHS,exact_name
+1964,24,NOC,Ethiopia,Ethiopia,False,False,,1,0,0,1,ETH,exact_name
+1964,24,NOC,India,India,False,False,,1,0,0,1,IND,exact_name
+1964,27,NOC,South Korea,South Korea,False,False,,0,2,1,3,KOR,exact_name
+1964,28,NOC,Trinidad and Tobago,Trinidad and Tobago,False,False,,0,1,2,3,TTO,exact_name
+1964,29,NOC,Tunisia,Tunisia,False,False,,0,1,1,2,TUN,exact_name
+1964,30,NOC,Argentina,Argentina,False,False,,0,1,0,1,ARG,exact_name
+1964,30,NOC,Cuba,Cuba,False,False,,0,1,0,1,CUB,exact_name
+1964,30,NOC,Pakistan,Pakistan,False,False,,0,1,0,1,PAK,exact_name
+1964,30,NOC,Philippines,Philippines,False,False,,0,1,0,1,PHL,exact_name
+1964,34,NOC,Iran,Iran,False,False,,0,0,2,2,IRN,exact_name
+1964,35,NOC,Brazil,Brazil,False,False,,0,0,1,1,BRA,exact_name
+1964,35,NOC,Ghana,Ghana,False,False,,0,0,1,1,GHA,exact_name
+1964,35,NOC,Ireland,Ireland,False,False,,0,0,1,1,IRL,exact_name
+1964,35,NOC,Kenya,Kenya,False,False,,0,0,1,1,KEN,exact_name
+1964,35,NOC,Mexico,Mexico,False,False,,0,0,1,1,MEX,exact_name
+1964,35,NOC,Nigeria,Nigeria,False,False,,0,0,1,1,NGA,exact_name
+1964,35,NOC,Uruguay,Uruguay,False,False,,0,0,1,1,URY,exact_name
+1968,1,Nation,United States,United States,False,False,,45,28,34,107,USA,exact_name
+1968,2,Nation,Soviet Union,Soviet Union,False,False,,29,32,30,91,,unmapped_no_current_country
+1968,3,Nation,Japan,Japan,False,False,,11,7,7,25,JPN,exact_name
+1968,4,Nation,Hungary,Hungary,False,False,,10,10,12,32,HUN,exact_name
+1968,5,Nation,East Germany,East Germany,False,False,,9,9,7,25,,unmapped_no_current_country
+1968,6,Nation,France,France,False,False,,7,3,5,15,FRA,exact_name
+1968,7,Nation,Czechoslovakia,Czechoslovakia,False,False,,7,2,4,13,,unmapped_no_current_country
+1968,8,Nation,West Germany,West Germany,False,False,,5,11,10,26,,unmapped_no_current_country
+1968,9,Nation,Australia,Australia,False,False,,5,7,5,17,AUS,exact_name
+1968,10,Nation,Great Britain,Great Britain,False,False,,5,5,3,13,GBR,manual_verified
+1968,11,Nation,Poland,Poland,False,False,,5,2,11,18,POL,exact_name
+1968,12,Nation,Romania,Romania,False,False,,4,6,5,15,ROU,exact_name
+1968,13,Nation,Italy,Italy,False,False,,3,4,9,16,ITA,exact_name
+1968,14,Nation,Kenya,Kenya,False,False,,3,4,2,9,KEN,exact_name
+1968,15,Nation,Mexico*,Mexico,True,False,,3,3,3,9,MEX,exact_name
+1968,16,Nation,Yugoslavia,Yugoslavia,False,False,,3,3,2,8,,unmapped_no_current_country
+1968,17,Nation,Netherlands,Netherlands,False,False,,3,3,1,7,NLD,exact_name
+1968,18,Nation,Bulgaria,Bulgaria,False,False,,2,4,3,9,BGR,exact_name
+1968,19,Nation,Iran,Iran,False,False,,2,1,2,5,IRN,exact_name
+1968,20,Nation,Sweden,Sweden,False,False,,2,1,1,4,SWE,exact_name
+1968,21,Nation,Turkey,Turkey,False,False,,2,0,0,2,TUR,exact_name
+1968,22,Nation,Denmark,Denmark,False,False,,1,4,3,8,DNK,exact_name
+1968,23,Nation,Canada,Canada,False,False,,1,3,1,5,CAN,exact_name
+1968,24,Nation,Finland,Finland,False,False,,1,2,1,4,FIN,exact_name
+1968,25,Nation,Ethiopia,Ethiopia,False,False,,1,1,0,2,ETH,exact_name
+1968,25,Nation,Norway,Norway,False,False,,1,1,0,2,NOR,exact_name
+1968,27,Nation,New Zealand,New Zealand,False,False,,1,0,2,3,NZL,exact_name
+1968,28,Nation,Tunisia,Tunisia,False,False,,1,0,1,2,TUN,exact_name
+1968,29,Nation,Pakistan,Pakistan,False,False,,1,0,0,1,PAK,exact_name
+1968,29,Nation,Venezuela,Venezuela,False,False,,1,0,0,1,VEN,exact_name
+1968,31,Nation,Cuba,Cuba,False,False,,0,4,0,4,CUB,exact_name
+1968,32,Nation,Austria,Austria,False,False,,0,2,2,4,AUT,exact_name
+1968,33,Nation,Switzerland,Switzerland,False,False,,0,1,4,5,CHE,exact_name
+1968,34,Nation,Mongolia,Mongolia,False,False,,0,1,3,4,MNG,exact_name
+1968,35,Nation,Brazil,Brazil,False,False,,0,1,2,3,BRA,exact_name
+1968,36,Nation,Belgium,Belgium,False,False,,0,1,1,2,BEL,exact_name
+1968,36,Nation,South Korea,South Korea,False,False,,0,1,1,2,KOR,exact_name
+1968,36,Nation,Uganda,Uganda,False,False,,0,1,1,2,UGA,exact_name
+1968,39,Nation,Cameroon,Cameroon,False,False,,0,1,0,1,CMR,exact_name
+1968,39,Nation,Jamaica,Jamaica,False,False,,0,1,0,1,JAM,exact_name
+1968,41,Nation,Argentina,Argentina,False,False,,0,0,2,2,ARG,exact_name
+1968,42,Nation,Greece,Greece,False,False,,0,0,1,1,GRC,exact_name
+1968,42,Nation,India,India,False,False,,0,0,1,1,IND,exact_name
+1968,42,Nation,Taiwan,Taiwan,False,False,,0,0,1,1,TWN,exact_name
+1972,1,NOC,Soviet Union,Soviet Union,False,False,,50,27,22,99,,unmapped_no_current_country
+1972,2,NOC,United States‡,United States,False,True,,33,31,30,94,USA,exact_name
+1972,3,NOC,East Germany,East Germany,False,False,,20,23,23,66,,unmapped_no_current_country
+1972,4,NOC,West Germany*,West Germany,True,False,,13,11,16,40,,unmapped_no_current_country
+1972,5,NOC,Japan,Japan,False,False,,13,8,8,29,JPN,exact_name
+1972,6,NOC,Australia‡,Australia,False,True,,8,7,2,17,AUS,exact_name
+1972,7,NOC,Poland,Poland,False,False,,7,5,9,21,POL,exact_name
+1972,8,NOC,Hungary,Hungary,False,False,,6,13,16,35,HUN,exact_name
+1972,9,NOC,Bulgaria,Bulgaria,False,False,,6,10,5,21,BGR,exact_name
+1972,10,NOC,Italy,Italy,False,False,,5,3,10,18,ITA,exact_name
+1972,11,NOC,Sweden,Sweden,False,False,,4,6,6,16,SWE,exact_name
+1972,12,NOC,Great Britain,Great Britain,False,False,,4,5,9,18,GBR,manual_verified
+1972,13,NOC,Romania,Romania,False,False,,3,6,7,16,ROU,exact_name
+1972,14,NOC,Cuba,Cuba,False,False,,3,1,4,8,CUB,exact_name
+1972,14,NOC,Finland,Finland,False,False,,3,1,4,8,FIN,exact_name
+1972,16,NOC,Netherlands‡,Netherlands,False,True,,3,1,1,5,NLD,exact_name
+1972,17,NOC,France,France,False,False,,2,4,7,13,FRA,exact_name
+1972,18,NOC,Czechoslovakia,Czechoslovakia,False,False,,2,4,2,8,,unmapped_no_current_country
+1972,19,NOC,Kenya,Kenya,False,False,,2,3,4,9,KEN,exact_name
+1972,20,NOC,Yugoslavia,Yugoslavia,False,False,,2,1,2,5,,unmapped_no_current_country
+1972,21,NOC,Norway,Norway,False,False,,2,1,1,4,NOR,exact_name
+1972,22,NOC,North Korea,North Korea,False,False,,1,1,3,5,PRK,exact_name
+1972,23,NOC,New Zealand,New Zealand,False,False,,1,1,1,3,NZL,exact_name
+1972,24,NOC,Uganda,Uganda,False,False,,1,1,0,2,UGA,exact_name
+1972,25,NOC,Denmark,Denmark,False,False,,1,0,0,1,DNK,exact_name
+1972,26,NOC,Switzerland,Switzerland,False,False,,0,3,0,3,CHE,exact_name
+1972,27,NOC,Canada,Canada,False,False,,0,2,3,5,CAN,exact_name
+1972,28,NOC,Iran,Iran,False,False,,0,2,1,3,IRN,exact_name
+1972,29,NOC,Belgium,Belgium,False,False,,0,2,0,2,BEL,exact_name
+1972,29,NOC,Greece,Greece,False,False,,0,2,0,2,GRC,exact_name
+1972,31,NOC,Austria,Austria,False,False,,0,1,2,3,AUT,exact_name
+1972,31,NOC,Colombia,Colombia,False,False,,0,1,2,3,COL,exact_name
+1972,33,NOC,Argentina,Argentina,False,False,,0,1,0,1,ARG,exact_name
+1972,33,NOC,Lebanon,Lebanon,False,False,,0,1,0,1,LBN,exact_name
+1972,33,NOC,Mexico,Mexico,False,False,,0,1,0,1,MEX,exact_name
+1972,33,NOC,Mongolia‡,Mongolia,False,True,,0,1,0,1,MNG,exact_name
+1972,33,NOC,Pakistan,Pakistan,False,False,,0,1,0,1,PAK,exact_name
+1972,33,NOC,South Korea,South Korea,False,False,,0,1,0,1,KOR,exact_name
+1972,33,NOC,Tunisia,Tunisia,False,False,,0,1,0,1,TUN,exact_name
+1972,33,NOC,Turkey,Turkey,False,False,,0,1,0,1,TUR,exact_name
+1972,41,NOC,Brazil,Brazil,False,False,,0,0,2,2,BRA,exact_name
+1972,41,NOC,Ethiopia,Ethiopia,False,False,,0,0,2,2,ETH,exact_name
+1972,43,NOC,Ghana,Ghana,False,False,,0,0,1,1,GHA,exact_name
+1972,43,NOC,India,India,False,False,,0,0,1,1,IND,exact_name
+1972,43,NOC,Jamaica,Jamaica,False,False,,0,0,1,1,JAM,exact_name
+1972,43,NOC,Niger,Niger,False,False,,0,0,1,1,NER,exact_name
+1972,43,NOC,Nigeria,Nigeria,False,False,,0,0,1,1,NGA,exact_name
+1972,43,NOC,Spain‡,Spain,False,True,,0,0,1,1,ESP,exact_name
+1976,1,NOC,Soviet Union,Soviet Union,False,False,,49,41,35,125,,unmapped_no_current_country
+1976,2,NOC,East Germany,East Germany,False,False,,40,25,25,90,,unmapped_no_current_country
+1976,3,NOC,United States,United States,False,False,,34,35,25,94,USA,exact_name
+1976,4,NOC,West Germany,West Germany,False,False,,10,12,17,39,,unmapped_no_current_country
+1976,5,NOC,Japan,Japan,False,False,,9,6,10,25,JPN,exact_name
+1976,6,NOC,Poland,Poland,False,False,,7,6,13,26,POL,exact_name
+1976,7,NOC,Bulgaria,Bulgaria,False,False,,6,9,7,22,BGR,exact_name
+1976,8,NOC,Cuba,Cuba,False,False,,6,4,3,13,CUB,exact_name
+1976,9,NOC,Romania,Romania,False,False,,4,9,14,27,ROU,exact_name
+1976,10,NOC,Hungary,Hungary,False,False,,4,5,13,22,HUN,exact_name
+1976,11,NOC,Finland,Finland,False,False,,4,2,0,6,FIN,exact_name
+1976,12,NOC,Sweden,Sweden,False,False,,4,1,0,5,SWE,exact_name
+1976,13,NOC,Great Britain,Great Britain,False,False,,3,5,5,13,GBR,manual_verified
+1976,14,NOC,Italy,Italy,False,False,,2,7,4,13,ITA,exact_name
+1976,15,NOC,France,France,False,False,,2,3,4,9,FRA,exact_name
+1976,16,NOC,Yugoslavia,Yugoslavia,False,False,,2,3,3,8,,unmapped_no_current_country
+1976,17,NOC,Czechoslovakia,Czechoslovakia,False,False,,2,2,4,8,,unmapped_no_current_country
+1976,18,NOC,New Zealand,New Zealand,False,False,,2,1,1,4,NZL,exact_name
+1976,19,NOC,South Korea,South Korea,False,False,,1,1,4,6,KOR,exact_name
+1976,20,NOC,Switzerland,Switzerland,False,False,,1,1,2,4,CHE,exact_name
+1976,21,NOC,Jamaica,Jamaica,False,False,,1,1,0,2,JAM,exact_name
+1976,21,NOC,North Korea,North Korea,False,False,,1,1,0,2,PRK,exact_name
+1976,21,NOC,Norway,Norway,False,False,,1,1,0,2,NOR,exact_name
+1976,24,NOC,Denmark,Denmark,False,False,,1,0,2,3,DNK,exact_name
+1976,25,NOC,Mexico,Mexico,False,False,,1,0,1,2,MEX,exact_name
+1976,26,NOC,Trinidad and Tobago,Trinidad and Tobago,False,False,,1,0,0,1,TTO,exact_name
+1976,27,NOC,Canada*,Canada,True,False,,0,5,6,11,CAN,exact_name
+1976,28,NOC,Belgium,Belgium,False,False,,0,3,3,6,BEL,exact_name
+1976,29,NOC,Netherlands,Netherlands,False,False,,0,2,3,5,NLD,exact_name
+1976,30,NOC,Portugal,Portugal,False,False,,0,2,0,2,PRT,exact_name
+1976,30,NOC,Spain,Spain,False,False,,0,2,0,2,ESP,exact_name
+1976,32,NOC,Australia,Australia,False,False,,0,1,4,5,AUS,exact_name
+1976,33,NOC,Iran,Iran,False,False,,0,1,1,2,IRN,exact_name
+1976,34,NOC,Mongolia,Mongolia,False,False,,0,1,0,1,MNG,exact_name
+1976,34,NOC,Venezuela,Venezuela,False,False,,0,1,0,1,VEN,exact_name
+1976,36,NOC,Brazil,Brazil,False,False,,0,0,2,2,BRA,exact_name
+1976,37,NOC,Austria,Austria,False,False,,0,0,1,1,AUT,exact_name
+1976,37,NOC,Bermuda,Bermuda,False,False,,0,0,1,1,BMU,exact_name
+1976,37,NOC,Pakistan,Pakistan,False,False,,0,0,1,1,PAK,exact_name
+1976,37,NOC,Puerto Rico,Puerto Rico,False,False,,0,0,1,1,PRI,exact_name
+1976,37,NOC,Thailand,Thailand,False,False,,0,0,1,1,THA,exact_name
+1980,1,NOC,Soviet Union*,Soviet Union,True,False,,80,69,46,195,,unmapped_no_current_country
+1980,2,NOC,East Germany,East Germany,False,False,,47,37,42,126,,unmapped_no_current_country
+1980,3,NOC,Bulgaria,Bulgaria,False,False,,8,16,17,41,BGR,exact_name
+1980,4,NOC,Cuba,Cuba,False,False,,8,7,5,20,CUB,exact_name
+1980,5,NOC,Italy,Italy,False,False,,8,3,4,15,ITA,exact_name
+1980,6,NOC,Hungary,Hungary,False,False,,7,10,15,32,HUN,exact_name
+1980,7,NOC,Romania,Romania,False,False,,6,6,13,25,ROU,exact_name
+1980,8,NOC,France,France,False,False,,6,5,3,14,FRA,exact_name
+1980,9,NOC,Great Britain,Great Britain,False,False,,5,7,9,21,GBR,manual_verified
+1980,10,NOC,Poland,Poland,False,False,,3,14,15,32,POL,exact_name
+1980,11,NOC,Sweden,Sweden,False,False,,3,3,6,12,SWE,exact_name
+1980,12,NOC,Finland,Finland,False,False,,3,1,4,8,FIN,exact_name
+1980,13,NOC,Czechoslovakia,Czechoslovakia,False,False,,2,3,9,14,,unmapped_no_current_country
+1980,14,NOC,Yugoslavia,Yugoslavia,False,False,,2,3,4,9,,unmapped_no_current_country
+1980,15,NOC,Australia,Australia,False,False,,2,2,5,9,AUS,exact_name
+1980,16,NOC,Denmark,Denmark,False,False,,2,1,2,5,DNK,exact_name
+1980,17,NOC,Brazil,Brazil,False,False,,2,0,2,4,BRA,exact_name
+1980,17,NOC,Ethiopia,Ethiopia,False,False,,2,0,2,4,ETH,exact_name
+1980,19,NOC,Switzerland,Switzerland,False,False,,2,0,0,2,CHE,exact_name
+1980,20,NOC,Spain,Spain,False,False,,1,3,2,6,ESP,exact_name
+1980,21,NOC,Austria,Austria,False,False,,1,2,1,4,AUT,exact_name
+1980,22,NOC,Greece,Greece,False,False,,1,0,2,3,GRC,exact_name
+1980,23,NOC,Belgium,Belgium,False,False,,1,0,0,1,BEL,exact_name
+1980,23,NOC,India,India,False,False,,1,0,0,1,IND,exact_name
+1980,23,NOC,Zimbabwe,Zimbabwe,False,False,,1,0,0,1,ZWE,exact_name
+1980,26,NOC,North Korea,North Korea,False,False,,0,3,2,5,PRK,exact_name
+1980,27,NOC,Mongolia,Mongolia,False,False,,0,2,2,4,MNG,exact_name
+1980,28,NOC,Tanzania,Tanzania,False,False,,0,2,0,2,TZA,exact_name
+1980,29,NOC,Mexico,Mexico,False,False,,0,1,3,4,MEX,exact_name
+1980,30,NOC,Netherlands,Netherlands,False,False,,0,1,2,3,NLD,exact_name
+1980,31,NOC,Ireland,Ireland,False,False,,0,1,1,2,IRL,exact_name
+1980,32,NOC,Uganda,Uganda,False,False,,0,1,0,1,UGA,exact_name
+1980,32,NOC,Venezuela,Venezuela,False,False,,0,1,0,1,VEN,exact_name
+1980,34,NOC,Jamaica,Jamaica,False,False,,0,0,3,3,JAM,exact_name
+1980,35,NOC,Guyana,Guyana,False,False,,0,0,1,1,GUY,exact_name
+1980,35,NOC,Lebanon,Lebanon,False,False,,0,0,1,1,LBN,exact_name
+1984,1,NOC,United States*,United States,True,False,,83,61,30,174,USA,exact_name
+1984,2,NOC,Romania‡,Romania,False,True,,20,16,17,53,ROU,exact_name
+1984,3,NOC,West Germany,West Germany,False,False,,17,19,23,59,,unmapped_no_current_country
+1984,4,NOC,China,China,False,False,,15,8,9,32,CHN,exact_name
+1984,5,NOC,Italy,Italy,False,False,,14,6,12,32,ITA,exact_name
+1984,6,NOC,Canada,Canada,False,False,,10,18,16,44,CAN,exact_name
+1984,7,NOC,Japan,Japan,False,False,,10,8,14,32,JPN,exact_name
+1984,8,NOC,New Zealand,New Zealand,False,False,,8,1,2,11,NZL,exact_name
+1984,9,NOC,Yugoslavia‡,Yugoslavia,False,True,,7,4,7,18,,unmapped_no_current_country
+1984,10,NOC,South Korea,South Korea,False,False,,6,6,7,19,KOR,exact_name
+1984,11,NOC,Great Britain‡,Great Britain,False,True,,5,11,21,37,GBR,manual_verified
+1984,12,NOC,France,France,False,False,,5,7,16,28,FRA,exact_name
+1984,13,NOC,Netherlands,Netherlands,False,False,,5,2,6,13,NLD,exact_name
+1984,14,NOC,Australia,Australia,False,False,,4,8,12,24,AUS,exact_name
+1984,15,NOC,Finland‡,Finland,False,True,,4,2,6,12,FIN,exact_name
+1984,16,NOC,Sweden‡,Sweden,False,True,,2,11,6,19,SWE,exact_name
+1984,17,NOC,Mexico,Mexico,False,False,,2,3,1,6,MEX,exact_name
+1984,18,NOC,Morocco,Morocco,False,False,,2,0,0,2,MAR,exact_name
+1984,19,NOC,Brazil,Brazil,False,False,,1,5,2,8,BRA,exact_name
+1984,20,NOC,Spain,Spain,False,False,,1,2,2,5,ESP,exact_name
+1984,21,NOC,Belgium,Belgium,False,False,,1,1,2,4,BEL,exact_name
+1984,22,NOC,Austria,Austria,False,False,,1,1,1,3,AUT,exact_name
+1984,23,NOC,Kenya‡,Kenya,False,True,,1,0,2,3,KEN,exact_name
+1984,23,NOC,Portugal,Portugal,False,False,,1,0,2,3,PRT,exact_name
+1984,25,NOC,Pakistan,Pakistan,False,False,,1,0,0,1,PAK,exact_name
+1984,26,NOC,Switzerland,Switzerland,False,False,,0,4,4,8,CHE,exact_name
+1984,27,NOC,Denmark,Denmark,False,False,,0,3,3,6,DNK,exact_name
+1984,28,NOC,Jamaica,Jamaica,False,False,,0,1,2,3,JAM,exact_name
+1984,28,NOC,Norway,Norway,False,False,,0,1,2,3,NOR,exact_name
+1984,30,NOC,Greece,Greece,False,False,,0,1,1,2,GRC,exact_name
+1984,30,NOC,Nigeria,Nigeria,False,False,,0,1,1,2,NGA,exact_name
+1984,30,NOC,Puerto Rico,Puerto Rico,False,False,,0,1,1,2,PRI,exact_name
+1984,33,NOC,Colombia,Colombia,False,False,,0,1,0,1,COL,exact_name
+1984,33,NOC,Egypt,Egypt,False,False,,0,1,0,1,EGY,exact_name
+1984,33,NOC,Ireland,Ireland,False,False,,0,1,0,1,IRL,exact_name
+1984,33,NOC,Ivory Coast,Ivory Coast,False,False,,0,1,0,1,CIV,exact_name
+1984,33,NOC,Peru,Peru,False,False,,0,1,0,1,PER,exact_name
+1984,33,NOC,Syria,Syria,False,False,,0,1,0,1,SYR,exact_name
+1984,33,NOC,Thailand,Thailand,False,False,,0,1,0,1,THA,exact_name
+1984,40,NOC,Turkey,Turkey,False,False,,0,0,3,3,TUR,exact_name
+1984,40,NOC,Venezuela,Venezuela,False,False,,0,0,3,3,VEN,exact_name
+1984,42,NOC,Algeria,Algeria,False,False,,0,0,2,2,DZA,exact_name
+1984,43,NOC,Cameroon,Cameroon,False,False,,0,0,1,1,CMR,exact_name
+1984,43,NOC,Chinese Taipei,Chinese Taipei,False,False,,0,0,1,1,TWN,manual_verified
+1984,43,NOC,Dominican Republic,Dominican Republic,False,False,,0,0,1,1,DOM,exact_name
+1984,43,NOC,Iceland,Iceland,False,False,,0,0,1,1,ISL,exact_name
+1984,43,NOC,Zambia,Zambia,False,False,,0,0,1,1,ZMB,exact_name
+1988,1,NOC,Soviet Union,Soviet Union,False,False,,55,31,46,132,,unmapped_no_current_country
+1988,2,NOC,East Germany,East Germany,False,False,,37,35,30,102,,unmapped_no_current_country
+1988,3,NOC,United States,United States,False,False,,36,31,27,94,USA,exact_name
+1988,4,NOC,South Korea*,South Korea,True,False,,12,10,11,33,KOR,exact_name
+1988,5,NOC,West Germany,West Germany,False,False,,11,14,15,40,,unmapped_no_current_country
+1988,6,NOC,Hungary,Hungary,False,False,,11,6,6,23,HUN,exact_name
+1988,7,NOC,Bulgaria,Bulgaria,False,False,,10,12,13,35,BGR,exact_name
+1988,8,NOC,Romania,Romania,False,False,,7,11,6,24,ROU,exact_name
+1988,9,NOC,France,France,False,False,,6,4,6,16,FRA,exact_name
+1988,10,NOC,Italy,Italy,False,False,,6,4,4,14,ITA,exact_name
+1988,11,NOC,China,China,False,False,,5,11,12,28,CHN,exact_name
+1988,12,NOC,Great Britain,Great Britain,False,False,,5,10,9,24,GBR,manual_verified
+1988,13,NOC,Kenya,Kenya,False,False,,5,2,2,9,KEN,exact_name
+1988,14,NOC,Japan,Japan,False,False,,4,3,7,14,JPN,exact_name
+1988,15,NOC,Australia,Australia,False,False,,3,6,5,14,AUS,exact_name
+1988,16,NOC,Yugoslavia,Yugoslavia,False,False,,3,4,5,12,,unmapped_no_current_country
+1988,17,NOC,Czechoslovakia,Czechoslovakia,False,False,,3,3,2,8,,unmapped_no_current_country
+1988,18,NOC,New Zealand,New Zealand,False,False,,3,2,8,13,NZL,exact_name
+1988,19,NOC,Canada,Canada,False,False,,3,2,5,10,CAN,exact_name
+1988,20,NOC,Poland,Poland,False,False,,2,5,9,16,POL,exact_name
+1988,21,NOC,Norway,Norway,False,False,,2,3,0,5,NOR,exact_name
+1988,22,NOC,Netherlands,Netherlands,False,False,,2,2,5,9,NLD,exact_name
+1988,23,NOC,Denmark,Denmark,False,False,,2,1,1,4,DNK,exact_name
+1988,24,NOC,Brazil,Brazil,False,False,,1,2,3,6,BRA,exact_name
+1988,25,NOC,Finland,Finland,False,False,,1,1,2,4,FIN,exact_name
+1988,25,NOC,Spain,Spain,False,False,,1,1,2,4,ESP,exact_name
+1988,27,NOC,Turkey,Turkey,False,False,,1,1,0,2,TUR,exact_name
+1988,28,NOC,Morocco,Morocco,False,False,,1,0,2,3,MAR,exact_name
+1988,29,NOC,Austria,Austria,False,False,,1,0,0,1,AUT,exact_name
+1988,29,NOC,Portugal,Portugal,False,False,,1,0,0,1,PRT,exact_name
+1988,29,NOC,Suriname,Suriname,False,False,,1,0,0,1,SUR,exact_name
+1988,32,NOC,Sweden,Sweden,False,False,,0,4,7,11,SWE,exact_name
+1988,33,NOC,Switzerland,Switzerland,False,False,,0,2,2,4,CHE,exact_name
+1988,34,NOC,Jamaica,Jamaica,False,False,,0,2,0,2,JAM,exact_name
+1988,35,NOC,Argentina,Argentina,False,False,,0,1,1,2,ARG,exact_name
+1988,36,NOC,Chile,Chile,False,False,,0,1,0,1,CHL,exact_name
+1988,36,NOC,Costa Rica,Costa Rica,False,False,,0,1,0,1,CRI,exact_name
+1988,36,NOC,Indonesia,Indonesia,False,False,,0,1,0,1,IDN,exact_name
+1988,36,NOC,Iran,Iran,False,False,,0,1,0,1,IRN,exact_name
+1988,36,NOC,Netherlands Antilles,Netherlands Antilles,False,False,,0,1,0,1,,unmapped_no_current_country
+1988,36,NOC,Peru,Peru,False,False,,0,1,0,1,PER,exact_name
+1988,36,NOC,Senegal,Senegal,False,False,,0,1,0,1,SEN,exact_name
+1988,36,NOC,Virgin Islands,Virgin Islands,False,False,,0,1,0,1,VIR,manual_verified
+1988,44,NOC,Belgium,Belgium,False,False,,0,0,2,2,BEL,exact_name
+1988,44,NOC,Mexico,Mexico,False,False,,0,0,2,2,MEX,exact_name
+1988,46,NOC,Colombia,Colombia,False,False,,0,0,1,1,COL,exact_name
+1988,46,NOC,Djibouti,Djibouti,False,False,,0,0,1,1,DJI,exact_name
+1988,46,NOC,Greece,Greece,False,False,,0,0,1,1,GRC,exact_name
+1988,46,NOC,Mongolia,Mongolia,False,False,,0,0,1,1,MNG,exact_name
+1988,46,NOC,Pakistan,Pakistan,False,False,,0,0,1,1,PAK,exact_name
+1988,46,NOC,Philippines,Philippines,False,False,,0,0,1,1,PHL,exact_name
+1988,46,NOC,Thailand,Thailand,False,False,,0,0,1,1,THA,exact_name
+1992,1,NOC,Unified Team‡,Unified Team,False,True,,45,38,29,112,,unmapped_no_current_country
+1992,2,NOC,United States,United States,False,False,,37,34,37,108,USA,exact_name
+1992,3,NOC,Germany,Germany,False,False,,33,21,28,82,DEU,exact_name
+1992,4,NOC,China,China,False,False,,16,22,16,54,CHN,exact_name
+1992,5,NOC,Cuba,Cuba,False,False,,14,6,11,31,CUB,exact_name
+1992,6,NOC,Spain*,Spain,True,False,,13,7,2,22,ESP,exact_name
+1992,7,NOC,South Korea,South Korea,False,False,,12,5,12,29,KOR,exact_name
+1992,8,NOC,Hungary,Hungary,False,False,,11,12,7,30,HUN,exact_name
+1992,9,NOC,France,France,False,False,,8,5,16,29,FRA,exact_name
+1992,10,NOC,Australia,Australia,False,False,,7,9,11,27,AUS,exact_name
+1992,11,NOC,Canada,Canada,False,False,,7,4,7,18,CAN,exact_name
+1992,12,NOC,Italy,Italy,False,False,,6,5,8,19,ITA,exact_name
+1992,13,NOC,Great Britain,Great Britain,False,False,,5,3,12,20,GBR,manual_verified
+1992,14,NOC,Romania,Romania,False,False,,4,6,8,18,ROU,exact_name
+1992,15,NOC,Czechoslovakia,Czechoslovakia,False,False,,4,2,1,7,,unmapped_no_current_country
+1992,16,NOC,North Korea,North Korea,False,False,,4,0,5,9,PRK,exact_name
+1992,17,NOC,Japan,Japan,False,False,,3,8,11,22,JPN,exact_name
+1992,18,NOC,Bulgaria,Bulgaria,False,False,,3,7,6,16,BGR,exact_name
+1992,19,NOC,Poland,Poland,False,False,,3,6,10,19,POL,exact_name
+1992,20,NOC,Netherlands,Netherlands,False,False,,2,6,7,15,NLD,exact_name
+1992,21,NOC,Kenya,Kenya,False,False,,2,4,2,8,KEN,exact_name
+1992,22,NOC,Norway,Norway,False,False,,2,4,1,7,NOR,exact_name
+1992,23,NOC,Turkey,Turkey,False,False,,2,2,2,6,TUR,exact_name
+1992,24,NOC,Indonesia,Indonesia,False,False,,2,2,1,5,IDN,exact_name
+1992,25,NOC,Brazil,Brazil,False,False,,2,1,0,3,BRA,exact_name
+1992,26,NOC,Greece,Greece,False,False,,2,0,0,2,GRC,exact_name
+1992,27,NOC,Sweden,Sweden,False,False,,1,7,4,12,SWE,exact_name
+1992,28,NOC,New Zealand,New Zealand,False,False,,1,4,5,10,NZL,exact_name
+1992,29,NOC,Finland,Finland,False,False,,1,2,2,5,FIN,exact_name
+1992,30,NOC,Denmark,Denmark,False,False,,1,1,4,6,DNK,exact_name
+1992,31,NOC,Morocco,Morocco,False,False,,1,1,1,3,MAR,exact_name
+1992,32,NOC,Ireland,Ireland,False,False,,1,1,0,2,IRL,exact_name
+1992,33,NOC,Ethiopia,Ethiopia,False,False,,1,0,2,3,ETH,exact_name
+1992,34,NOC,Algeria,Algeria,False,False,,1,0,1,2,DZA,exact_name
+1992,34,NOC,Estonia,Estonia,False,False,,1,0,1,2,EST,exact_name
+1992,34,NOC,Lithuania,Lithuania,False,False,,1,0,1,2,LTU,exact_name
+1992,37,NOC,Switzerland,Switzerland,False,False,,1,0,0,1,CHE,exact_name
+1992,38,NOC,Jamaica,Jamaica,False,False,,0,3,1,4,JAM,exact_name
+1992,38,NOC,Nigeria,Nigeria,False,False,,0,3,1,4,NGA,exact_name
+1992,40,NOC,Latvia,Latvia,False,False,,0,2,1,3,LVA,exact_name
+1992,41,NOC,Austria,Austria,False,False,,0,2,0,2,AUT,exact_name
+1992,41,NOC,Namibia,Namibia,False,False,,0,2,0,2,NAM,exact_name
+1992,41,NOC,South Africa,South Africa,False,False,,0,2,0,2,ZAF,exact_name
+1992,44,NOC,Belgium,Belgium,False,False,,0,1,2,3,BEL,exact_name
+1992,44,NOC,Croatia,Croatia,False,False,,0,1,2,3,HRV,exact_name
+1992,44,NOC,Independent Olympic Participants,Independent Olympic Participants,False,False,,0,1,2,3,,unmapped_non_country_team
+1992,44,NOC,Iran,Iran,False,False,,0,1,2,3,IRN,exact_name
+1992,48,NOC,Israel,Israel,False,False,,0,1,1,2,ISR,exact_name
+1992,49,NOC,Chinese Taipei,Chinese Taipei,False,False,,0,1,0,1,TWN,manual_verified
+1992,49,NOC,Mexico,Mexico,False,False,,0,1,0,1,MEX,exact_name
+1992,49,NOC,Peru,Peru,False,False,,0,1,0,1,PER,exact_name
+1992,52,NOC,Mongolia,Mongolia,False,False,,0,0,2,2,MNG,exact_name
+1992,52,NOC,Slovenia,Slovenia,False,False,,0,0,2,2,SVN,exact_name
+1992,54,NOC,Argentina,Argentina,False,False,,0,0,1,1,ARG,exact_name
+1992,54,NOC,Bahamas,Bahamas,False,False,,0,0,1,1,BHS,exact_name
+1992,54,NOC,Colombia,Colombia,False,False,,0,0,1,1,COL,exact_name
+1992,54,NOC,Ghana,Ghana,False,False,,0,0,1,1,GHA,exact_name
+1992,54,NOC,Malaysia,Malaysia,False,False,,0,0,1,1,MYS,exact_name
+1992,54,NOC,Pakistan,Pakistan,False,False,,0,0,1,1,PAK,exact_name
+1992,54,NOC,Philippines,Philippines,False,False,,0,0,1,1,PHL,exact_name
+1992,54,NOC,Puerto Rico,Puerto Rico,False,False,,0,0,1,1,PRI,exact_name
+1992,54,NOC,Qatar,Qatar,False,False,,0,0,1,1,QAT,exact_name
+1992,54,NOC,Suriname,Suriname,False,False,,0,0,1,1,SUR,exact_name
+1992,54,NOC,Thailand,Thailand,False,False,,0,0,1,1,THA,exact_name
+1996,1,NOC,United States*,United States,True,False,,44,32,25,101,USA,exact_name
+1996,2,NOC,Russia,Russia,False,False,,26,21,16,63,RUS,exact_name
+1996,3,NOC,Germany,Germany,False,False,,20,18,27,65,DEU,exact_name
+1996,4,NOC,China,China,False,False,,16,22,12,50,CHN,exact_name
+1996,5,NOC,France,France,False,False,,15,7,15,37,FRA,exact_name
+1996,6,NOC,Italy,Italy,False,False,,13,10,12,35,ITA,exact_name
+1996,7,NOC,Australia,Australia,False,False,,9,9,23,41,AUS,exact_name
+1996,8,NOC,Cuba,Cuba,False,False,,9,8,8,25,CUB,exact_name
+1996,9,NOC,Ukraine,Ukraine,False,False,,9,2,12,23,UKR,exact_name
+1996,10,NOC,South Korea,South Korea,False,False,,7,15,5,27,KOR,exact_name
+1996,11,NOC,Poland,Poland,False,False,,7,5,5,17,POL,exact_name
+1996,12,NOC,Hungary,Hungary,False,False,,7,4,10,21,HUN,exact_name
+1996,13,NOC,Spain,Spain,False,False,,5,6,6,17,ESP,exact_name
+1996,14,NOC,Romania,Romania,False,False,,4,7,9,20,ROU,exact_name
+1996,15,NOC,Netherlands,Netherlands,False,False,,4,5,10,19,NLD,exact_name
+1996,16,NOC,Greece,Greece,False,False,,4,4,0,8,GRC,exact_name
+1996,17,NOC,Czech Republic,Czech Republic,False,False,,4,3,4,11,CZE,exact_name
+1996,18,NOC,Switzerland,Switzerland,False,False,,4,3,0,7,CHE,exact_name
+1996,19,NOC,Denmark,Denmark,False,False,,4,1,1,6,DNK,exact_name
+1996,19,NOC,Turkey,Turkey,False,False,,4,1,1,6,TUR,exact_name
+1996,21,NOC,Canada,Canada,False,False,,3,11,8,22,CAN,exact_name
+1996,22,NOC,Bulgaria,Bulgaria,False,False,,3,7,5,15,BGR,exact_name
+1996,23,NOC,Japan,Japan,False,False,,3,6,5,14,JPN,exact_name
+1996,24,NOC,Kazakhstan,Kazakhstan,False,False,,3,4,4,11,KAZ,exact_name
+1996,25,NOC,Brazil,Brazil,False,False,,3,3,9,15,BRA,exact_name
+1996,26,NOC,New Zealand,New Zealand,False,False,,3,2,1,6,NZL,exact_name
+1996,27,NOC,South Africa,South Africa,False,False,,3,1,1,5,ZAF,exact_name
+1996,28,NOC,Ireland,Ireland,False,False,,3,0,1,4,IRL,exact_name
+1996,29,NOC,Sweden,Sweden,False,False,,2,4,2,8,SWE,exact_name
+1996,30,NOC,Norway,Norway,False,False,,2,2,3,7,NOR,exact_name
+1996,31,NOC,Belgium,Belgium,False,False,,2,2,2,6,BEL,exact_name
+1996,32,NOC,Nigeria,Nigeria,False,False,,2,1,3,6,NGA,exact_name
+1996,33,NOC,North Korea,North Korea,False,False,,2,1,2,5,PRK,exact_name
+1996,34,NOC,Algeria,Algeria,False,False,,2,0,1,3,DZA,exact_name
+1996,34,NOC,Ethiopia,Ethiopia,False,False,,2,0,1,3,ETH,exact_name
+1996,36,NOC,Great Britain,Great Britain,False,False,,1,8,6,15,GBR,manual_verified
+1996,37,NOC,Belarus,Belarus,False,False,,1,6,8,15,BLR,exact_name
+1996,38,NOC,Kenya,Kenya,False,False,,1,4,3,8,KEN,exact_name
+1996,39,NOC,Jamaica,Jamaica,False,False,,1,3,2,6,JAM,exact_name
+1996,40,NOC,Finland,Finland,False,False,,1,2,1,4,FIN,exact_name
+1996,41,NOC,FR Yugoslavia,FR Yugoslavia,False,False,,1,1,2,4,,unmapped_no_current_country
+1996,41,NOC,Indonesia,Indonesia,False,False,,1,1,2,4,IDN,exact_name
+1996,43,NOC,Iran,Iran,False,False,,1,1,1,3,IRN,exact_name
+1996,43,NOC,Slovakia,Slovakia,False,False,,1,1,1,3,SVK,exact_name
+1996,45,NOC,Armenia,Armenia,False,False,,1,1,0,2,ARM,exact_name
+1996,45,NOC,Croatia,Croatia,False,False,,1,1,0,2,HRV,exact_name
+1996,47,NOC,Portugal,Portugal,False,False,,1,0,1,2,PRT,exact_name
+1996,47,NOC,Thailand,Thailand,False,False,,1,0,1,2,THA,exact_name
+1996,49,NOC,Burundi,Burundi,False,False,,1,0,0,1,BDI,exact_name
+1996,49,NOC,Costa Rica,Costa Rica,False,False,,1,0,0,1,CRI,exact_name
+1996,49,NOC,Ecuador,Ecuador,False,False,,1,0,0,1,ECU,exact_name
+1996,49,NOC,Hong Kong,Hong Kong,False,False,,1,0,0,1,HKG,exact_name
+1996,49,NOC,Syria,Syria,False,False,,1,0,0,1,SYR,exact_name
+1996,54,NOC,Argentina,Argentina,False,False,,0,2,1,3,ARG,exact_name
+1996,55,NOC,Namibia,Namibia,False,False,,0,2,0,2,NAM,exact_name
+1996,55,NOC,Slovenia,Slovenia,False,False,,0,2,0,2,SVN,exact_name
+1996,57,NOC,Austria,Austria,False,False,,0,1,2,3,AUT,exact_name
+1996,58,NOC,Malaysia,Malaysia,False,False,,0,1,1,2,MYS,exact_name
+1996,58,NOC,Moldova,Moldova,False,False,,0,1,1,2,MDA,exact_name
+1996,58,NOC,Uzbekistan,Uzbekistan,False,False,,0,1,1,2,UZB,exact_name
+1996,61,NOC,Azerbaijan,Azerbaijan,False,False,,0,1,0,1,AZE,exact_name
+1996,61,NOC,Bahamas,Bahamas,False,False,,0,1,0,1,BHS,exact_name
+1996,61,NOC,Chinese Taipei,Chinese Taipei,False,False,,0,1,0,1,TWN,manual_verified
+1996,61,NOC,Latvia,Latvia,False,False,,0,1,0,1,LVA,exact_name
+1996,61,NOC,Philippines,Philippines,False,False,,0,1,0,1,PHL,exact_name
+1996,61,NOC,Tonga,Tonga,False,False,,0,1,0,1,TON,exact_name
+1996,61,NOC,Zambia,Zambia,False,False,,0,1,0,1,ZMB,exact_name
+1996,68,NOC,Georgia,Georgia,False,False,,0,0,2,2,GEO,exact_name
+1996,68,NOC,Morocco,Morocco,False,False,,0,0,2,2,MAR,exact_name
+1996,68,NOC,Trinidad and Tobago,Trinidad and Tobago,False,False,,0,0,2,2,TTO,exact_name
+1996,71,NOC,India,India,False,False,,0,0,1,1,IND,exact_name
+1996,71,NOC,Israel,Israel,False,False,,0,0,1,1,ISR,exact_name
+1996,71,NOC,Lithuania,Lithuania,False,False,,0,0,1,1,LTU,exact_name
+1996,71,NOC,Mexico,Mexico,False,False,,0,0,1,1,MEX,exact_name
+1996,71,NOC,Mongolia,Mongolia,False,False,,0,0,1,1,MNG,exact_name
+1996,71,NOC,Mozambique,Mozambique,False,False,,0,0,1,1,MOZ,exact_name
+1996,71,NOC,Puerto Rico,Puerto Rico,False,False,,0,0,1,1,PRI,exact_name
+1996,71,NOC,Tunisia,Tunisia,False,False,,0,0,1,1,TUN,exact_name
+1996,71,NOC,Uganda,Uganda,False,False,,0,0,1,1,UGA,exact_name
+2000,1,NOC,United States‡,United States,False,True,,37,24,32,93,USA,exact_name
+2000,2,NOC,Russia‡,Russia,False,True,,32,28,29,89,RUS,exact_name
+2000,3,NOC,China,China,False,False,,28,16,14,58,CHN,exact_name
+2000,4,NOC,Australia*,Australia,True,False,,16,25,17,58,AUS,exact_name
+2000,5,NOC,Germany‡,Germany,False,True,,13,17,26,56,DEU,exact_name
+2000,6,NOC,France,France,False,False,,13,14,11,38,FRA,exact_name
+2000,7,NOC,Italy,Italy,False,False,,13,8,13,34,ITA,exact_name
+2000,8,NOC,Netherlands,Netherlands,False,False,,12,9,4,25,NLD,exact_name
+2000,9,NOC,Cuba,Cuba,False,False,,11,11,7,29,CUB,exact_name
+2000,10,NOC,Great Britain,Great Britain,False,False,,11,10,7,28,GBR,manual_verified
+2000,11,NOC,Romania‡,Romania,False,True,,11,6,9,26,ROU,exact_name
+2000,12,NOC,South Korea‡,South Korea,False,True,,8,10,10,28,KOR,exact_name
+2000,13,NOC,Hungary,Hungary,False,False,,8,6,3,17,HUN,exact_name
+2000,14,NOC,Poland,Poland,False,False,,6,5,3,14,POL,exact_name
+2000,15,NOC,Japan,Japan,False,False,,5,8,5,18,JPN,exact_name
+2000,16,NOC,Bulgaria,Bulgaria,False,False,,5,6,2,13,BGR,exact_name
+2000,17,NOC,Greece,Greece,False,False,,4,6,3,13,GRC,exact_name
+2000,18,NOC,Sweden,Sweden,False,False,,4,5,3,12,SWE,exact_name
+2000,19,NOC,Norway,Norway,False,False,,4,3,3,10,NOR,exact_name
+2000,20,NOC,Ethiopia,Ethiopia,False,False,,4,1,3,8,ETH,exact_name
+2000,21,NOC,Ukraine,Ukraine,False,False,,3,10,10,23,UKR,exact_name
+2000,22,NOC,Kazakhstan,Kazakhstan,False,False,,3,4,0,7,KAZ,exact_name
+2000,23,NOC,Belarus,Belarus,False,False,,3,3,11,17,BLR,exact_name
+2000,24,NOC,Canada,Canada,False,False,,3,3,8,14,CAN,exact_name
+2000,25,NOC,Spain,Spain,False,False,,3,3,5,11,ESP,exact_name
+2000,26,NOC,Turkey‡,Turkey,False,True,,3,0,2,5,TUR,exact_name
+2000,27,NOC,Iran,Iran,False,False,,3,0,1,4,IRN,exact_name
+2000,28,NOC,Czech Republic,Czech Republic,False,False,,2,3,3,8,CZE,exact_name
+2000,29,NOC,Kenya,Kenya,False,False,,2,3,2,7,KEN,exact_name
+2000,30,NOC,Denmark,Denmark,False,False,,2,3,1,6,DNK,exact_name
+2000,31,NOC,Finland,Finland,False,False,,2,1,1,4,FIN,exact_name
+2000,32,NOC,Austria,Austria,False,False,,2,1,0,3,AUT,exact_name
+2000,33,NOC,Lithuania,Lithuania,False,False,,2,0,3,5,LTU,exact_name
+2000,34,NOC,Azerbaijan,Azerbaijan,False,False,,2,0,1,3,AZE,exact_name
+2000,34,NOC,Bahamas‡,Bahamas,False,True,,2,0,1,3,BHS,exact_name
+2000,36,NOC,Slovenia,Slovenia,False,False,,2,0,0,2,SVN,exact_name
+2000,37,NOC,Switzerland,Switzerland,False,False,,1,6,2,9,CHE,exact_name
+2000,38,NOC,Indonesia,Indonesia,False,False,,1,3,2,6,IDN,exact_name
+2000,39,NOC,Slovakia,Slovakia,False,False,,1,3,1,5,SVK,exact_name
+2000,40,NOC,Mexico,Mexico,False,False,,1,2,3,6,MEX,exact_name
+2000,41,NOC,Nigeria‡,Nigeria,False,True,,1,2,0,3,NGA,exact_name
+2000,42,NOC,Algeria,Algeria,False,False,,1,1,3,5,DZA,exact_name
+2000,43,NOC,Uzbekistan,Uzbekistan,False,False,,1,1,2,4,UZB,exact_name
+2000,44,NOC,FR Yugoslavia,FR Yugoslavia,False,False,,1,1,1,3,,unmapped_no_current_country
+2000,44,NOC,Latvia,Latvia,False,False,,1,1,1,3,LVA,exact_name
+2000,46,NOC,New Zealand,New Zealand,False,False,,1,0,3,4,NZL,exact_name
+2000,47,NOC,Estonia,Estonia,False,False,,1,0,2,3,EST,exact_name
+2000,47,NOC,Thailand,Thailand,False,False,,1,0,2,3,THA,exact_name
+2000,49,NOC,Croatia,Croatia,False,False,,1,0,1,2,HRV,exact_name
+2000,50,NOC,Cameroon,Cameroon,False,False,,1,0,0,1,CMR,exact_name
+2000,50,NOC,Colombia,Colombia,False,False,,1,0,0,1,COL,exact_name
+2000,50,NOC,Mozambique,Mozambique,False,False,,1,0,0,1,MOZ,exact_name
+2000,53,NOC,Brazil,Brazil,False,False,,0,6,6,12,BRA,exact_name
+2000,54,NOC,Jamaica‡,Jamaica,False,True,,0,6,3,9,JAM,exact_name
+2000,55,NOC,Belgium,Belgium,False,False,,0,2,3,5,BEL,exact_name
+2000,55,NOC,South Africa,South Africa,False,False,,0,2,3,5,ZAF,exact_name
+2000,57,NOC,Argentina,Argentina,False,False,,0,2,2,4,ARG,exact_name
+2000,58,NOC,Chinese Taipei,Chinese Taipei,False,False,,0,1,4,5,TWN,manual_verified
+2000,58,NOC,Morocco,Morocco,False,False,,0,1,4,5,MAR,exact_name
+2000,60,NOC,North Korea,North Korea,False,False,,0,1,3,4,PRK,exact_name
+2000,61,NOC,Moldova,Moldova,False,False,,0,1,1,2,MDA,exact_name
+2000,61,NOC,Saudi Arabia,Saudi Arabia,False,False,,0,1,1,2,SAU,exact_name
+2000,61,NOC,Trinidad and Tobago,Trinidad and Tobago,False,False,,0,1,1,2,TTO,exact_name
+2000,64,NOC,Ireland,Ireland,False,False,,0,1,0,1,IRL,exact_name
+2000,64,NOC,Sri Lanka‡,Sri Lanka,False,True,,0,1,0,1,LKA,exact_name
+2000,64,NOC,Uruguay,Uruguay,False,False,,0,1,0,1,URY,exact_name
+2000,64,NOC,Vietnam,Vietnam,False,False,,0,1,0,1,VNM,exact_name
+2000,68,NOC,Georgia,Georgia,False,False,,0,0,6,6,GEO,exact_name
+2000,69,NOC,Costa Rica,Costa Rica,False,False,,0,0,2,2,CRI,exact_name
+2000,69,NOC,Portugal,Portugal,False,False,,0,0,2,2,PRT,exact_name
+2000,71,NOC,Armenia,Armenia,False,False,,0,0,1,1,ARM,exact_name
+2000,71,NOC,Barbados,Barbados,False,False,,0,0,1,1,BRB,exact_name
+2000,71,NOC,Chile,Chile,False,False,,0,0,1,1,CHL,exact_name
+2000,71,NOC,Iceland,Iceland,False,False,,0,0,1,1,ISL,exact_name
+2000,71,NOC,India,India,False,False,,0,0,1,1,IND,exact_name
+2000,71,NOC,Israel,Israel,False,False,,0,0,1,1,ISR,exact_name
+2000,71,NOC,Kuwait,Kuwait,False,False,,0,0,1,1,KWT,exact_name
+2000,71,NOC,Kyrgyzstan,Kyrgyzstan,False,False,,0,0,1,1,KGZ,exact_name
+2000,71,NOC,Macedonia,Macedonia,False,False,,0,0,1,1,MKD,manual_verified
+2000,71,NOC,Qatar,Qatar,False,False,,0,0,1,1,QAT,exact_name
+2004,1,NOC,United States‡,United States,False,True,,36,39,26,101,USA,exact_name
+2004,2,NOC,China,China,False,False,,32,17,14,63,CHN,exact_name
+2004,3,NOC,Russia‡,Russia,False,True,,28,26,36,90,RUS,exact_name
+2004,4,NOC,Australia‡,Australia,False,True,,17,16,17,50,AUS,exact_name
+2004,5,NOC,Japan‡,Japan,False,True,,16,9,12,37,JPN,exact_name
+2004,6,NOC,Germany‡,Germany,False,True,,13,16,20,49,DEU,exact_name
+2004,7,NOC,France,France,False,False,,11,9,13,33,FRA,exact_name
+2004,8,NOC,Italy,Italy,False,False,,10,11,11,32,ITA,exact_name
+2004,9,NOC,South Korea,South Korea,False,False,,9,12,9,30,KOR,exact_name
+2004,10,NOC,Great Britain,Great Britain,False,False,,9,9,12,30,GBR,manual_verified
+2004,11,NOC,Cuba‡,Cuba,False,True,,9,7,11,27,CUB,exact_name
+2004,12,NOC,Hungary‡,Hungary,False,True,,8,6,3,17,HUN,exact_name
+2004,13,NOC,Ukraine‡,Ukraine,False,True,,8,5,9,22,UKR,exact_name
+2004,14,NOC,Romania,Romania,False,False,,8,5,6,19,ROU,exact_name
+2004,15,NOC,Greece*‡,Greece,True,True,,6,6,4,16,GRC,exact_name
+2004,16,NOC,Brazil‡,Brazil,False,True,,5,2,3,10,BRA,exact_name
+2004,17,NOC,Norway,Norway,False,False,,5,0,1,6,NOR,exact_name
+2004,18,NOC,Netherlands,Netherlands,False,False,,4,9,9,22,NLD,exact_name
+2004,19,NOC,Sweden,Sweden,False,False,,4,2,1,7,SWE,exact_name
+2004,20,NOC,Spain‡,Spain,False,True,,3,11,6,20,ESP,exact_name
+2004,21,NOC,Canada,Canada,False,False,,3,6,3,12,CAN,exact_name
+2004,22,NOC,Turkey‡,Turkey,False,True,,3,3,4,10,TUR,exact_name
+2004,23,NOC,Poland,Poland,False,False,,3,2,5,10,POL,exact_name
+2004,24,NOC,New Zealand,New Zealand,False,False,,3,2,0,5,NZL,exact_name
+2004,25,NOC,Thailand,Thailand,False,False,,3,1,4,8,THA,exact_name
+2004,26,NOC,Belarus‡,Belarus,False,True,,2,5,6,13,BLR,exact_name
+2004,27,NOC,Austria,Austria,False,False,,2,4,1,7,AUT,exact_name
+2004,28,NOC,Ethiopia,Ethiopia,False,False,,2,3,2,7,ETH,exact_name
+2004,29,NOC,Iran,Iran,False,False,,2,2,2,6,IRN,exact_name
+2004,29,NOC,Slovakia,Slovakia,False,False,,2,2,2,6,SVK,exact_name
+2004,31,NOC,Chinese Taipei,Chinese Taipei,False,False,,2,2,1,5,TWN,manual_verified
+2004,32,NOC,Georgia,Georgia,False,False,,2,2,0,4,GEO,exact_name
+2004,33,NOC,Bulgaria,Bulgaria,False,False,,2,1,9,12,BGR,exact_name
+2004,34,NOC,Denmark‡,Denmark,False,True,,2,1,5,8,DNK,exact_name
+2004,35,NOC,Jamaica,Jamaica,False,False,,2,1,2,5,JAM,exact_name
+2004,35,NOC,Uzbekistan,Uzbekistan,False,False,,2,1,2,5,UZB,exact_name
+2004,37,NOC,Morocco,Morocco,False,False,,2,1,0,3,MAR,exact_name
+2004,38,NOC,Argentina,Argentina,False,False,,2,0,4,6,ARG,exact_name
+2004,39,NOC,Chile,Chile,False,False,,2,0,1,3,CHL,exact_name
+2004,40,NOC,Kazakhstan,Kazakhstan,False,False,,1,4,3,8,KAZ,exact_name
+2004,41,NOC,Kenya,Kenya,False,False,,1,4,2,7,KEN,exact_name
+2004,42,NOC,Czech Republic‡,Czech Republic,False,True,,1,3,5,9,CZE,exact_name
+2004,43,NOC,South Africa,South Africa,False,False,,1,3,2,6,ZAF,exact_name
+2004,44,NOC,Croatia,Croatia,False,False,,1,2,2,5,HRV,exact_name
+2004,45,NOC,Lithuania‡,Lithuania,False,True,,1,2,0,3,LTU,exact_name
+2004,46,NOC,Egypt,Egypt,False,False,,1,1,3,5,EGY,exact_name
+2004,46,NOC,Switzerland,Switzerland,False,False,,1,1,3,5,CHE,exact_name
+2004,48,NOC,Indonesia,Indonesia,False,False,,1,1,2,4,IDN,exact_name
+2004,49,NOC,Zimbabwe,Zimbabwe,False,False,,1,1,1,3,ZWE,exact_name
+2004,50,NOC,Azerbaijan,Azerbaijan,False,False,,1,0,4,5,AZE,exact_name
+2004,51,NOC,Belgium,Belgium,False,False,,1,0,2,3,BEL,exact_name
+2004,52,NOC,Bahamas,Bahamas,False,False,,1,0,1,2,BHS,exact_name
+2004,52,NOC,Israel,Israel,False,False,,1,0,1,2,ISR,exact_name
+2004,54,NOC,Cameroon,Cameroon,False,False,,1,0,0,1,CMR,exact_name
+2004,54,NOC,Dominican Republic,Dominican Republic,False,False,,1,0,0,1,DOM,exact_name
+2004,54,NOC,United Arab Emirates,United Arab Emirates,False,False,,1,0,0,1,ARE,exact_name
+2004,57,NOC,North Korea,North Korea,False,False,,0,4,1,5,PRK,exact_name
+2004,58,NOC,Latvia,Latvia,False,False,,0,4,0,4,LVA,exact_name
+2004,59,NOC,Mexico,Mexico,False,False,,0,3,1,4,MEX,exact_name
+2004,60,NOC,Portugal,Portugal,False,False,,0,2,1,3,PRT,exact_name
+2004,61,NOC,Finland,Finland,False,False,,0,2,0,2,FIN,exact_name
+2004,61,NOC,Serbia and Montenegro,Serbia and Montenegro,False,False,,0,2,0,2,,unmapped_no_current_country
+2004,63,NOC,Slovenia,Slovenia,False,False,,0,1,3,4,SVN,exact_name
+2004,64,NOC,Estonia‡,Estonia,False,True,,0,1,2,3,EST,exact_name
+2004,65,NOC,Hong Kong,Hong Kong,False,False,,0,1,0,1,HKG,exact_name
+2004,65,NOC,India,India,False,False,,0,1,0,1,IND,exact_name
+2004,65,NOC,Paraguay,Paraguay,False,False,,0,1,0,1,PRY,exact_name
+2004,68,NOC,Colombia,Colombia,False,False,,0,0,2,2,COL,exact_name
+2004,68,NOC,Nigeria,Nigeria,False,False,,0,0,2,2,NGA,exact_name
+2004,68,NOC,Venezuela‡,Venezuela,False,True,,0,0,2,2,VEN,exact_name
+2004,71,NOC,Eritrea,Eritrea,False,False,,0,0,1,1,ERI,exact_name
+2004,71,NOC,Mongolia,Mongolia,False,False,,0,0,1,1,MNG,exact_name
+2004,71,NOC,Syria,Syria,False,False,,0,0,1,1,SYR,exact_name
+2004,71,NOC,Trinidad and Tobago,Trinidad and Tobago,False,False,,0,0,1,1,TTO,exact_name
+2008,1,NOC,China*‡,China,True,True,,48,22,30,100,CHN,exact_name
+2008,2,NOC,United States‡,United States,False,True,,36,39,37,112,USA,exact_name
+2008,3,NOC,Russia‡,Russia,False,True,,24,13,23,60,RUS,exact_name
+2008,4,NOC,Great Britain‡,Great Britain,False,True,,19,13,19,51,GBR,manual_verified
+2008,5,NOC,Germany‡,Germany,False,True,,16,11,14,41,DEU,exact_name
+2008,6,NOC,Australia,Australia,False,False,,14,15,17,46,AUS,exact_name
+2008,7,NOC,South Korea‡,South Korea,False,True,,13,11,8,32,KOR,exact_name
+2008,8,NOC,Japan‡,Japan,False,True,,9,8,8,25,JPN,exact_name
+2008,9,NOC,Italy‡,Italy,False,True,,8,9,10,27,ITA,exact_name
+2008,10,NOC,France‡,France,False,True,,7,16,20,43,FRA,exact_name
+2008,11,NOC,Netherlands,Netherlands,False,False,,7,5,4,16,NLD,exact_name
+2008,12,NOC,Ukraine‡,Ukraine,False,True,,7,4,11,22,UKR,exact_name
+2008,13,NOC,Kenya‡,Kenya,False,True,,6,4,6,16,KEN,exact_name
+2008,14,NOC,Spain‡,Spain,False,True,,5,11,3,19,ESP,exact_name
+2008,15,NOC,Jamaica‡,Jamaica,False,True,,5,4,2,11,JAM,exact_name
+2008,16,NOC,Poland‡,Poland,False,True,,4,5,2,11,POL,exact_name
+2008,17,NOC,Ethiopia‡,Ethiopia,False,True,,4,2,1,7,ETH,exact_name
+2008,18,NOC,Romania‡,Romania,False,True,,4,1,4,9,ROU,exact_name
+2008,19,NOC,Cuba‡,Cuba,False,True,,3,10,17,30,CUB,exact_name
+2008,20,NOC,Canada‡,Canada,False,True,,3,9,8,20,CAN,exact_name
+2008,21,NOC,Hungary,Hungary,False,False,,3,5,2,10,HUN,exact_name
+2008,22,NOC,Norway‡,Norway,False,True,,3,5,1,9,NOR,exact_name
+2008,23,NOC,Brazil‡,Brazil,False,True,,3,4,10,17,BRA,exact_name
+2008,24,NOC,Belarus‡,Belarus,False,True,,3,4,7,14,BLR,exact_name
+2008,25,NOC,Czech Republic‡,Czech Republic,False,True,,3,3,1,7,CZE,exact_name
+2008,26,NOC,Slovakia‡,Slovakia,False,True,,3,3,0,6,SVK,exact_name
+2008,27,NOC,New Zealand‡,New Zealand,False,True,,3,2,4,9,NZL,exact_name
+2008,28,NOC,Georgia‡,Georgia,False,True,,3,2,2,7,GEO,exact_name
+2008,29,NOC,Kazakhstan‡,Kazakhstan,False,True,,2,3,4,9,KAZ,exact_name
+2008,30,NOC,Denmark,Denmark,False,False,,2,2,3,7,DNK,exact_name
+2008,31,NOC,North Korea‡,North Korea,False,True,,2,2,2,6,PRK,exact_name
+2008,31,NOC,Thailand‡,Thailand,False,True,,2,2,2,6,THA,exact_name
+2008,33,NOC,Mongolia,Mongolia,False,False,,2,2,0,4,MNG,exact_name
+2008,34,NOC,Switzerland‡,Switzerland,False,True,,2,1,4,7,CHE,exact_name
+2008,35,NOC,Argentina,Argentina,False,False,,2,0,4,6,ARG,exact_name
+2008,36,NOC,Mexico,Mexico,False,False,,2,0,2,4,MEX,exact_name
+2008,37,NOC,Belgium‡,Belgium,False,True,,2,0,0,2,BEL,exact_name
+2008,38,NOC,Zimbabwe,Zimbabwe,False,False,,1,3,0,4,ZWE,exact_name
+2008,39,NOC,Slovenia,Slovenia,False,False,,1,2,2,5,SVN,exact_name
+2008,40,NOC,Azerbaijan‡,Azerbaijan,False,True,,1,1,4,6,AZE,exact_name
+2008,40,NOC,Indonesia‡,Indonesia,False,True,,1,1,4,6,IDN,exact_name
+2008,42,NOC,Bulgaria,Bulgaria,False,False,,1,1,3,5,BGR,exact_name
+2008,42,NOC,Turkey‡,Turkey,False,True,,1,1,3,5,TUR,exact_name
+2008,44,NOC,Chinese Taipei‡,Chinese Taipei,False,True,,1,1,2,4,TWN,manual_verified
+2008,44,NOC,Finland,Finland,False,False,,1,1,2,4,FIN,exact_name
+2008,46,NOC,Latvia,Latvia,False,False,,1,1,1,3,LVA,exact_name
+2008,47,NOC,Dominican Republic,Dominican Republic,False,False,,1,1,0,2,DOM,exact_name
+2008,47,NOC,Estonia,Estonia,False,False,,1,1,0,2,EST,exact_name
+2008,47,NOC,Portugal,Portugal,False,False,,1,1,0,2,PRT,exact_name
+2008,47,NOC,Trinidad and Tobago‡,Trinidad and Tobago,False,True,,1,1,0,2,TTO,exact_name
+2008,51,NOC,India,India,False,False,,1,0,2,3,IND,exact_name
+2008,52,NOC,Iran,Iran,False,False,,1,0,1,2,IRN,exact_name
+2008,53,NOC,Cameroon,Cameroon,False,False,,1,0,0,1,CMR,exact_name
+2008,53,NOC,Panama,Panama,False,False,,1,0,0,1,PAN,exact_name
+2008,53,NOC,Tunisia,Tunisia,False,False,,1,0,0,1,TUN,exact_name
+2008,56,NOC,Sweden‡,Sweden,False,True,,0,4,1,5,SWE,exact_name
+2008,57,NOC,Lithuania‡,Lithuania,False,True,,0,3,2,5,LTU,exact_name
+2008,57,NOC,Nigeria‡,Nigeria,False,True,,0,3,2,5,NGA,exact_name
+2008,59,NOC,Croatia,Croatia,False,False,,0,2,3,5,HRV,exact_name
+2008,60,NOC,Colombia‡,Colombia,False,True,,0,2,1,3,COL,exact_name
+2008,60,NOC,Greece‡,Greece,False,True,,0,2,1,3,GRC,exact_name
+2008,62,NOC,Armenia‡,Armenia,False,True,,0,1,4,5,ARM,exact_name
+2008,63,NOC,Uzbekistan‡,Uzbekistan,False,True,,0,1,3,4,UZB,exact_name
+2008,64,NOC,Austria,Austria,False,False,,0,1,2,3,AUT,exact_name
+2008,64,NOC,Ireland,Ireland,False,False,,0,1,2,3,IRL,exact_name
+2008,64,NOC,Kyrgyzstan‡,Kyrgyzstan,False,True,,0,1,2,3,KGZ,exact_name
+2008,64,NOC,Serbia,Serbia,False,False,,0,1,2,3,SRB,exact_name
+2008,68,NOC,Algeria,Algeria,False,False,,0,1,1,2,DZA,exact_name
+2008,68,NOC,Bahamas,Bahamas,False,False,,0,1,1,2,BHS,exact_name
+2008,68,NOC,Morocco,Morocco,False,False,,0,1,1,2,MAR,exact_name
+2008,68,NOC,Tajikistan,Tajikistan,False,False,,0,1,1,2,TJK,exact_name
+2008,72,NOC,Chile,Chile,False,False,,0,1,0,1,CHL,exact_name
+2008,72,NOC,Ecuador,Ecuador,False,False,,0,1,0,1,ECU,exact_name
+2008,72,NOC,Iceland,Iceland,False,False,,0,1,0,1,ISL,exact_name
+2008,72,NOC,Malaysia,Malaysia,False,False,,0,1,0,1,MYS,exact_name
+2008,72,NOC,Samoa‡,Samoa,False,True,,0,1,0,1,WSM,exact_name
+2008,72,NOC,Singapore,Singapore,False,False,,0,1,0,1,SGP,exact_name
+2008,72,NOC,South Africa,South Africa,False,False,,0,1,0,1,ZAF,exact_name
+2008,72,NOC,Sudan,Sudan,False,False,,0,1,0,1,SDN,exact_name
+2008,72,NOC,Vietnam,Vietnam,False,False,,0,1,0,1,VNM,exact_name
+2008,81,NOC,Egypt,Egypt,False,False,,0,0,2,2,EGY,exact_name
+2008,82,NOC,Afghanistan,Afghanistan,False,False,,0,0,1,1,AFG,exact_name
+2008,82,NOC,Israel,Israel,False,False,,0,0,1,1,ISR,exact_name
+2008,82,NOC,Mauritius,Mauritius,False,False,,0,0,1,1,MUS,exact_name
+2008,82,NOC,Moldova,Moldova,False,False,,0,0,1,1,MDA,exact_name
+2008,82,NOC,Togo,Togo,False,False,,0,0,1,1,TGO,exact_name
+2008,82,NOC,Venezuela,Venezuela,False,False,,0,0,1,1,VEN,exact_name
+2012,1,NOC,United States‡,United States,False,True,,48,26,32,106,USA,exact_name
+2012,2,NOC,China‡,China,False,True,,39,31,22,92,CHN,exact_name
+2012,3,NOC,Great Britain*‡,Great Britain,True,True,,29,18,18,65,GBR,manual_verified
+2012,4,NOC,Russia‡,Russia,False,True,,18,19,26,63,RUS,exact_name
+2012,5,NOC,South Korea‡,South Korea,False,True,,13,9,9,31,KOR,exact_name
+2012,6,NOC,Germany‡,Germany,False,True,,11,20,13,44,DEU,exact_name
+2012,7,NOC,France‡,France,False,True,,11,11,13,35,FRA,exact_name
+2012,8,NOC,Australia‡,Australia,False,True,,8,15,12,35,AUS,exact_name
+2012,9,NOC,Italy,Italy,False,False,,8,9,11,28,ITA,exact_name
+2012,10,NOC,Hungary‡,Hungary,False,True,,8,4,6,18,HUN,exact_name
+2012,11,NOC,Japan,Japan,False,False,,7,14,17,38,JPN,exact_name
+2012,12,NOC,Iran‡,Iran,False,True,,7,5,1,13,IRN,exact_name
+2012,13,NOC,Netherlands,Netherlands,False,False,,6,6,8,20,NLD,exact_name
+2012,14,NOC,New Zealand‡,New Zealand,False,True,,6,2,5,13,NZL,exact_name
+2012,15,NOC,Ukraine‡,Ukraine,False,True,,5,4,10,19,UKR,exact_name
+2012,16,NOC,Cuba‡,Cuba,False,True,,5,3,7,15,CUB,exact_name
+2012,17,NOC,Spain‡,Spain,False,True,,4,10,6,20,ESP,exact_name
+2012,18,NOC,Jamaica‡,Jamaica,False,True,,4,5,4,13,JAM,exact_name
+2012,19,NOC,Czech Republic‡,Czech Republic,False,True,,4,4,3,11,CZE,exact_name
+2012,20,NOC,South Africa‡,South Africa,False,True,,4,1,1,6,ZAF,exact_name
+2012,21,NOC,North Korea‡,North Korea,False,True,,4,0,3,7,PRK,exact_name
+2012,22,NOC,Brazil,Brazil,False,False,,3,5,9,17,BRA,exact_name
+2012,23,NOC,Ethiopia‡,Ethiopia,False,True,,3,3,2,8,ETH,exact_name
+2012,24,NOC,Kazakhstan‡,Kazakhstan,False,True,,3,2,6,11,KAZ,exact_name
+2012,24,NOC,Poland‡,Poland,False,True,,3,2,6,11,POL,exact_name
+2012,26,NOC,Croatia,Croatia,False,False,,3,1,2,6,HRV,exact_name
+2012,27,NOC,Canada‡,Canada,False,True,,2,6,10,18,CAN,exact_name
+2012,28,NOC,Kenya‡,Kenya,False,True,,2,5,6,13,KEN,exact_name
+2012,29,NOC,Belarus‡,Belarus,False,True,,2,5,3,10,BLR,exact_name
+2012,30,NOC,Denmark,Denmark,False,False,,2,4,3,9,DNK,exact_name
+2012,31,NOC,Romania‡,Romania,False,True,,2,4,1,7,ROU,exact_name
+2012,32,NOC,Azerbaijan‡,Azerbaijan,False,True,,2,2,5,9,AZE,exact_name
+2012,33,NOC,Switzerland,Switzerland,False,False,,2,2,0,4,CHE,exact_name
+2012,34,NOC,Norway,Norway,False,False,,2,1,1,4,NOR,exact_name
+2012,35,NOC,Lithuania‡,Lithuania,False,True,,2,0,3,5,LTU,exact_name
+2012,36,NOC,Tunisia‡,Tunisia,False,True,,2,0,1,3,TUN,exact_name
+2012,37,NOC,Sweden,Sweden,False,False,,1,4,3,8,SWE,exact_name
+2012,38,NOC,Colombia‡,Colombia,False,True,,1,3,5,9,COL,exact_name
+2012,39,NOC,Mexico‡,Mexico,False,True,,1,3,4,8,MEX,exact_name
+2012,40,NOC,Georgia‡,Georgia,False,True,,1,2,3,6,GEO,exact_name
+2012,41,NOC,Ireland‡,Ireland,False,True,,1,1,4,6,IRL,exact_name
+2012,42,NOC,Argentina,Argentina,False,False,,1,1,2,4,ARG,exact_name
+2012,42,NOC,Serbia,Serbia,False,False,,1,1,2,4,SRB,exact_name
+2012,42,NOC,Slovenia,Slovenia,False,False,,1,1,2,4,SVN,exact_name
+2012,42,NOC,Trinidad and Tobago‡,Trinidad and Tobago,False,True,,1,1,2,4,TTO,exact_name
+2012,46,NOC,Turkey‡,Turkey,False,True,,1,1,1,3,TUR,exact_name
+2012,47,NOC,Dominican Republic,Dominican Republic,False,False,,1,1,0,2,DOM,exact_name
+2012,48,NOC,Chinese Taipei‡,Chinese Taipei,False,True,,1,0,1,2,TWN,manual_verified
+2012,48,NOC,Latvia,Latvia,False,False,,1,0,1,2,LVA,exact_name
+2012,50,NOC,Algeria,Algeria,False,False,,1,0,0,1,DZA,exact_name
+2012,50,NOC,Bahamas,Bahamas,False,False,,1,0,0,1,BHS,exact_name
+2012,50,NOC,Bahrain‡,Bahrain,False,True,,1,0,0,1,BHR,exact_name
+2012,50,NOC,Grenada,Grenada,False,False,,1,0,0,1,GRD,exact_name
+2012,50,NOC,Uganda,Uganda,False,False,,1,0,0,1,UGA,exact_name
+2012,50,NOC,Venezuela,Venezuela,False,False,,1,0,0,1,VEN,exact_name
+2012,56,NOC,Egypt‡,Egypt,False,True,,0,3,1,4,EGY,exact_name
+2012,57,NOC,India,India,False,False,,0,2,4,6,IND,exact_name
+2012,58,NOC,Mongolia,Mongolia,False,False,,0,2,3,5,MNG,exact_name
+2012,59,NOC,Thailand‡,Thailand,False,True,,0,2,2,4,THA,exact_name
+2012,60,NOC,Bulgaria‡,Bulgaria,False,True,,0,2,1,3,BGR,exact_name
+2012,60,NOC,Finland‡,Finland,False,True,,0,2,1,3,FIN,exact_name
+2012,60,NOC,Indonesia‡,Indonesia,False,True,,0,2,1,3,IDN,exact_name
+2012,63,NOC,Slovakia,Slovakia,False,False,,0,1,3,4,SVK,exact_name
+2012,64,NOC,Belgium,Belgium,False,False,,0,1,2,3,BEL,exact_name
+2012,65,NOC,Armenia‡,Armenia,False,True,,0,1,1,2,ARM,exact_name
+2012,65,NOC,Estonia,Estonia,False,False,,0,1,1,2,EST,exact_name
+2012,65,NOC,Malaysia,Malaysia,False,False,,0,1,1,2,MYS,exact_name
+2012,65,NOC,Puerto Rico,Puerto Rico,False,False,,0,1,1,2,PRI,exact_name
+2012,65,NOC,Qatar‡,Qatar,False,True,,0,1,1,2,QAT,exact_name
+2012,70,NOC,Botswana,Botswana,False,False,,0,1,0,1,BWA,exact_name
+2012,70,NOC,Cyprus,Cyprus,False,False,,0,1,0,1,CYP,exact_name
+2012,70,NOC,Gabon,Gabon,False,False,,0,1,0,1,GAB,exact_name
+2012,70,NOC,Guatemala,Guatemala,False,False,,0,1,0,1,GTM,exact_name
+2012,70,NOC,Montenegro,Montenegro,False,False,,0,1,0,1,MNE,exact_name
+2012,70,NOC,Portugal,Portugal,False,False,,0,1,0,1,PRT,exact_name
+2012,76,NOC,Uzbekistan‡,Uzbekistan,False,True,,0,0,3,3,UZB,exact_name
+2012,77,NOC,Greece,Greece,False,False,,0,0,2,2,GRC,exact_name
+2012,77,NOC,Singapore,Singapore,False,False,,0,0,2,2,SGP,exact_name
+2012,79,NOC,Afghanistan,Afghanistan,False,False,,0,0,1,1,AFG,exact_name
+2012,79,NOC,Cameroon‡,Cameroon,False,True,,0,0,1,1,CMR,exact_name
+2012,79,NOC,Hong Kong,Hong Kong,False,False,,0,0,1,1,HKG,exact_name
+2012,79,NOC,Kuwait,Kuwait,False,False,,0,0,1,1,KWT,exact_name
+2012,79,NOC,Morocco,Morocco,False,False,,0,0,1,1,MAR,exact_name
+2012,79,NOC,Saudi Arabia,Saudi Arabia,False,False,,0,0,1,1,SAU,exact_name
+2012,79,NOC,Tajikistan,Tajikistan,False,False,,0,0,1,1,TJK,exact_name
+2012,79,NOC,Vietnam‡,Vietnam,False,True,,0,0,1,1,VNM,exact_name
+2016,1,NOC,United States,United States,False,False,,46,37,38,121,USA,exact_name
+2016,2,NOC,Great Britain,Great Britain,False,False,,27,23,17,67,GBR,manual_verified
+2016,3,NOC,China,China,False,False,,26,18,26,70,CHN,exact_name
+2016,4,NOC,Russia‡,Russia,False,True,,19,17,20,56,RUS,exact_name
+2016,5,NOC,Germany,Germany,False,False,,17,10,15,42,DEU,exact_name
+2016,6,NOC,Japan,Japan,False,False,,12,8,21,41,JPN,exact_name
+2016,7,NOC,France,France,False,False,,10,18,14,42,FRA,exact_name
+2016,8,NOC,South Korea,South Korea,False,False,,9,3,9,21,KOR,exact_name
+2016,9,NOC,Italy,Italy,False,False,,8,12,8,28,ITA,exact_name
+2016,10,NOC,Australia,Australia,False,False,,8,11,10,29,AUS,exact_name
+2016,11,NOC,Netherlands,Netherlands,False,False,,8,7,4,19,NLD,exact_name
+2016,12,NOC,Hungary,Hungary,False,False,,8,3,4,15,HUN,exact_name
+2016,13,NOC,Brazil*,Brazil,True,False,,7,6,6,19,BRA,exact_name
+2016,14,NOC,Spain,Spain,False,False,,7,4,6,17,ESP,exact_name
+2016,15,NOC,Kenya,Kenya,False,False,,6,6,1,13,KEN,exact_name
+2016,16,NOC,Jamaica,Jamaica,False,False,,6,3,2,11,JAM,exact_name
+2016,17,NOC,Croatia,Croatia,False,False,,5,3,2,10,HRV,exact_name
+2016,18,NOC,Cuba,Cuba,False,False,,5,2,4,11,CUB,exact_name
+2016,19,NOC,New Zealand,New Zealand,False,False,,4,9,5,18,NZL,exact_name
+2016,20,NOC,Canada,Canada,False,False,,4,3,15,22,CAN,exact_name
+2016,21,NOC,Uzbekistan,Uzbekistan,False,False,,4,2,7,13,UZB,exact_name
+2016,22,NOC,Colombia‡,Colombia,False,True,,3,2,3,8,COL,exact_name
+2016,23,NOC,Switzerland,Switzerland,False,False,,3,2,2,7,CHE,exact_name
+2016,24,NOC,Iran,Iran,False,False,,3,1,4,8,IRN,exact_name
+2016,25,NOC,Greece,Greece,False,False,,3,1,2,6,GRC,exact_name
+2016,26,NOC,Argentina,Argentina,False,False,,3,1,0,4,ARG,exact_name
+2016,27,NOC,Denmark,Denmark,False,False,,2,6,7,15,DNK,exact_name
+2016,28,NOC,Sweden,Sweden,False,False,,2,6,3,11,SWE,exact_name
+2016,29,NOC,South Africa,South Africa,False,False,,2,6,2,10,ZAF,exact_name
+2016,30,NOC,Kazakhstan‡,Kazakhstan,False,True,,2,5,10,17,KAZ,exact_name
+2016,31,NOC,Ukraine,Ukraine,False,False,,2,5,4,11,UKR,exact_name
+2016,32,NOC,Serbia,Serbia,False,False,,2,4,2,8,SRB,exact_name
+2016,33,NOC,Poland,Poland,False,False,,2,3,6,11,POL,exact_name
+2016,34,NOC,North Korea,North Korea,False,False,,2,3,2,7,PRK,exact_name
+2016,35,NOC,Belgium,Belgium,False,False,,2,2,2,6,BEL,exact_name
+2016,35,NOC,Thailand,Thailand,False,False,,2,2,2,6,THA,exact_name
+2016,37,NOC,Slovakia,Slovakia,False,False,,2,2,0,4,SVK,exact_name
+2016,38,NOC,Georgia,Georgia,False,False,,2,1,4,7,GEO,exact_name
+2016,39,NOC,Azerbaijan,Azerbaijan,False,False,,1,7,10,18,AZE,exact_name
+2016,40,NOC,Belarus,Belarus,False,False,,1,4,4,9,BLR,exact_name
+2016,41,NOC,Turkey,Turkey,False,False,,1,3,4,8,TUR,exact_name
+2016,42,NOC,Armenia,Armenia,False,False,,1,3,0,4,ARM,exact_name
+2016,43,NOC,Czech Republic,Czech Republic,False,False,,1,2,7,10,CZE,exact_name
+2016,44,NOC,Ethiopia,Ethiopia,False,False,,1,2,5,8,ETH,exact_name
+2016,45,NOC,Slovenia,Slovenia,False,False,,1,2,1,4,SVN,exact_name
+2016,46,NOC,Indonesia,Indonesia,False,False,,1,2,0,3,IDN,exact_name
+2016,47,NOC,Romania‡,Romania,False,True,,1,1,2,4,ROU,exact_name
+2016,48,NOC,Bahrain,Bahrain,False,False,,1,1,0,2,BHR,exact_name
+2016,48,NOC,Vietnam,Vietnam,False,False,,1,1,0,2,VNM,exact_name
+2016,50,NOC,Chinese Taipei,Chinese Taipei,False,False,,1,0,2,3,TWN,manual_verified
+2016,51,NOC,Bahamas,Bahamas,False,False,,1,0,1,2,BHS,exact_name
+2016,51,NOC,Independent Olympic Athletes[D],Independent Olympic Athletes,False,True,[D],1,0,1,2,,unmapped_non_country_team
+2016,51,NOC,Ivory Coast,Ivory Coast,False,False,,1,0,1,2,CIV,exact_name
+2016,54,NOC,Fiji,Fiji,False,False,,1,0,0,1,FJI,exact_name
+2016,54,NOC,Jordan,Jordan,False,False,,1,0,0,1,JOR,exact_name
+2016,54,NOC,Kosovo,Kosovo,False,False,,1,0,0,1,XKX,exact_name
+2016,54,NOC,Puerto Rico,Puerto Rico,False,False,,1,0,0,1,PRI,exact_name
+2016,54,NOC,Singapore,Singapore,False,False,,1,0,0,1,SGP,exact_name
+2016,54,NOC,Tajikistan,Tajikistan,False,False,,1,0,0,1,TJK,exact_name
+2016,60,NOC,Malaysia,Malaysia,False,False,,0,4,1,5,MYS,exact_name
+2016,61,NOC,Mexico,Mexico,False,False,,0,3,2,5,MEX,exact_name
+2016,62,NOC,Venezuela‡,Venezuela,False,True,,0,2,1,3,VEN,exact_name
+2016,63,NOC,Algeria,Algeria,False,False,,0,2,0,2,DZA,exact_name
+2016,63,NOC,Ireland,Ireland,False,False,,0,2,0,2,IRL,exact_name
+2016,65,NOC,Lithuania,Lithuania,False,False,,0,1,3,4,LTU,exact_name
+2016,66,NOC,Bulgaria,Bulgaria,False,False,,0,1,2,3,BGR,exact_name
+2016,67,NOC,India,India,False,False,,0,1,1,2,IND,exact_name
+2016,67,NOC,Mongolia,Mongolia,False,False,,0,1,1,2,MNG,exact_name
+2016,69,NOC,Burundi,Burundi,False,False,,0,1,0,1,BDI,exact_name
+2016,69,NOC,Grenada,Grenada,False,False,,0,1,0,1,GRD,exact_name
+2016,69,NOC,Niger,Niger,False,False,,0,1,0,1,NER,exact_name
+2016,69,NOC,Philippines,Philippines,False,False,,0,1,0,1,PHL,exact_name
+2016,69,NOC,Qatar,Qatar,False,False,,0,1,0,1,QAT,exact_name
+2016,74,NOC,Norway,Norway,False,False,,0,0,4,4,NOR,exact_name
+2016,75,NOC,Egypt,Egypt,False,False,,0,0,3,3,EGY,exact_name
+2016,75,NOC,Tunisia,Tunisia,False,False,,0,0,3,3,TUN,exact_name
+2016,77,NOC,Israel,Israel,False,False,,0,0,2,2,ISR,exact_name
+2016,78,NOC,Austria,Austria,False,False,,0,0,1,1,AUT,exact_name
+2016,78,NOC,Dominican Republic,Dominican Republic,False,False,,0,0,1,1,DOM,exact_name
+2016,78,NOC,Estonia,Estonia,False,False,,0,0,1,1,EST,exact_name
+2016,78,NOC,Finland,Finland,False,False,,0,0,1,1,FIN,exact_name
+2016,78,NOC,Morocco,Morocco,False,False,,0,0,1,1,MAR,exact_name
+2016,78,NOC,Nigeria,Nigeria,False,False,,0,0,1,1,NGA,exact_name
+2016,78,NOC,Portugal,Portugal,False,False,,0,0,1,1,PRT,exact_name
+2016,78,NOC,Trinidad and Tobago,Trinidad and Tobago,False,False,,0,0,1,1,TTO,exact_name
+2016,78,NOC,United Arab Emirates,United Arab Emirates,False,False,,0,0,1,1,ARE,exact_name
+2020,1,NOC,United States,United States,False,False,,39,41,33,113,USA,exact_name
+2020,2,NOC,China,China,False,False,,38,32,19,89,CHN,exact_name
+2020,3,NOC,Japan*,Japan,True,False,,27,14,17,58,JPN,exact_name
+2020,4,NOC,Great Britain,Great Britain,False,False,,22,20,22,64,GBR,manual_verified
+2020,5,NOC,ROC,ROC,False,False,,20,28,23,71,RUS,manual_verified
+2020,6,NOC,Australia,Australia,False,False,,17,7,22,46,AUS,exact_name
+2020,7,NOC,Netherlands,Netherlands,False,False,,10,12,14,36,NLD,exact_name
+2020,8,NOC,France,France,False,False,,10,12,11,33,FRA,exact_name
+2020,9,NOC,Germany,Germany,False,False,,10,11,16,37,DEU,exact_name
+2020,10,NOC,Italy,Italy,False,False,,10,10,20,40,ITA,exact_name
+2020,11,NOC,Canada,Canada,False,False,,7,7,10,24,CAN,exact_name
+2020,12,NOC,Brazil,Brazil,False,False,,7,6,8,21,BRA,exact_name
+2020,13,NOC,New Zealand,New Zealand,False,False,,7,6,7,20,NZL,exact_name
+2020,14,NOC,Cuba,Cuba,False,False,,7,3,5,15,CUB,exact_name
+2020,15,NOC,Hungary,Hungary,False,False,,6,7,7,20,HUN,exact_name
+2020,16,NOC,South Korea,South Korea,False,False,,6,4,10,20,KOR,exact_name
+2020,17,NOC,Poland,Poland,False,False,,4,5,5,14,POL,exact_name
+2020,18,NOC,Czech Republic,Czech Republic,False,False,,4,4,3,11,CZE,exact_name
+2020,19,NOC,Kenya,Kenya,False,False,,4,4,2,10,KEN,exact_name
+2020,20,NOC,Norway,Norway,False,False,,4,2,2,8,NOR,exact_name
+2020,21,NOC,Jamaica,Jamaica,False,False,,4,1,4,9,JAM,exact_name
+2020,22,NOC,Spain,Spain,False,False,,3,8,6,17,ESP,exact_name
+2020,23,NOC,Sweden,Sweden,False,False,,3,6,0,9,SWE,exact_name
+2020,24,NOC,Switzerland,Switzerland,False,False,,3,4,6,13,CHE,exact_name
+2020,25,NOC,Denmark,Denmark,False,False,,3,4,4,11,DNK,exact_name
+2020,26,NOC,Croatia,Croatia,False,False,,3,3,3,9,HRV,exact_name
+2020,27,NOC,Iran,Iran,False,False,,3,2,2,7,IRN,exact_name
+2020,28,NOC,Serbia,Serbia,False,False,,3,1,4,8,SRB,exact_name
+2020,29,NOC,Belgium,Belgium,False,False,,3,1,3,7,BEL,exact_name
+2020,30,NOC,Bulgaria,Bulgaria,False,False,,3,1,2,6,BGR,exact_name
+2020,31,NOC,Slovenia,Slovenia,False,False,,3,1,1,5,SVN,exact_name
+2020,32,NOC,Uzbekistan,Uzbekistan,False,False,,3,0,2,5,UZB,exact_name
+2020,33,NOC,Georgia,Georgia,False,False,,2,5,1,8,GEO,exact_name
+2020,34,NOC,Chinese Taipei,Chinese Taipei,False,False,,2,4,6,12,TWN,manual_verified
+2020,35,NOC,Turkey,Turkey,False,False,,2,2,9,13,TUR,exact_name
+2020,36,NOC,Greece,Greece,False,False,,2,1,1,4,GRC,exact_name
+2020,36,NOC,Uganda,Uganda,False,False,,2,1,1,4,UGA,exact_name
+2020,38,NOC,Ecuador,Ecuador,False,False,,2,1,0,3,ECU,exact_name
+2020,39,NOC,Ireland,Ireland,False,False,,2,0,2,4,IRL,exact_name
+2020,39,NOC,Israel,Israel,False,False,,2,0,2,4,ISR,exact_name
+2020,41,NOC,Qatar,Qatar,False,False,,2,0,1,3,QAT,exact_name
+2020,42,NOC,Bahamas,Bahamas,False,False,,2,0,0,2,BHS,exact_name
+2020,42,NOC,Kosovo,Kosovo,False,False,,2,0,0,2,XKX,exact_name
+2020,44,NOC,Ukraine,Ukraine,False,False,,1,6,12,19,UKR,exact_name
+2020,45,NOC,Belarus,Belarus,False,False,,1,3,3,7,BLR,exact_name
+2020,46,NOC,Romania,Romania,False,False,,1,3,0,4,ROU,exact_name
+2020,46,NOC,Venezuela,Venezuela,False,False,,1,3,0,4,VEN,exact_name
+2020,48,NOC,India,India,False,False,,1,2,4,7,IND,exact_name
+2020,49,NOC,Hong Kong,Hong Kong,False,False,,1,2,3,6,HKG,exact_name
+2020,50,NOC,Philippines,Philippines,False,False,,1,2,1,4,PHL,exact_name
+2020,50,NOC,Slovakia,Slovakia,False,False,,1,2,1,4,SVK,exact_name
+2020,52,NOC,South Africa,South Africa,False,False,,1,2,0,3,ZAF,exact_name
+2020,53,NOC,Austria,Austria,False,False,,1,1,5,7,AUT,exact_name
+2020,54,NOC,Egypt,Egypt,False,False,,1,1,4,6,EGY,exact_name
+2020,55,NOC,Indonesia,Indonesia,False,False,,1,1,3,5,IDN,exact_name
+2020,56,NOC,Ethiopia,Ethiopia,False,False,,1,1,2,4,ETH,exact_name
+2020,56,NOC,Portugal,Portugal,False,False,,1,1,2,4,PRT,exact_name
+2020,58,NOC,Tunisia,Tunisia,False,False,,1,1,0,2,TUN,exact_name
+2020,59,NOC,Estonia,Estonia,False,False,,1,0,1,2,EST,exact_name
+2020,59,NOC,Fiji,Fiji,False,False,,1,0,1,2,FJI,exact_name
+2020,59,NOC,Latvia,Latvia,False,False,,1,0,1,2,LVA,exact_name
+2020,59,NOC,Thailand,Thailand,False,False,,1,0,1,2,THA,exact_name
+2020,63,NOC,Bermuda,Bermuda,False,False,,1,0,0,1,BMU,exact_name
+2020,63,NOC,Morocco,Morocco,False,False,,1,0,0,1,MAR,exact_name
+2020,63,NOC,Puerto Rico,Puerto Rico,False,False,,1,0,0,1,PRI,exact_name
+2020,66,NOC,Colombia,Colombia,False,False,,0,4,1,5,COL,exact_name
+2020,67,NOC,Azerbaijan,Azerbaijan,False,False,,0,3,4,7,AZE,exact_name
+2020,68,NOC,Dominican Republic,Dominican Republic,False,False,,0,3,2,5,DOM,exact_name
+2020,69,NOC,Armenia,Armenia,False,False,,0,2,2,4,ARM,exact_name
+2020,70,NOC,Kyrgyzstan,Kyrgyzstan,False,False,,0,2,1,3,KGZ,exact_name
+2020,71,NOC,Mongolia,Mongolia,False,False,,0,1,3,4,MNG,exact_name
+2020,72,NOC,Argentina,Argentina,False,False,,0,1,2,3,ARG,exact_name
+2020,72,NOC,San Marino,San Marino,False,False,,0,1,2,3,SMR,exact_name
+2020,74,NOC,Jordan,Jordan,False,False,,0,1,1,2,JOR,exact_name
+2020,74,NOC,Malaysia,Malaysia,False,False,,0,1,1,2,MYS,exact_name
+2020,74,NOC,Nigeria,Nigeria,False,False,,0,1,1,2,NGA,exact_name
+2020,77,NOC,Bahrain,Bahrain,False,False,,0,1,0,1,BHR,exact_name
+2020,77,NOC,Lithuania,Lithuania,False,False,,0,1,0,1,LTU,exact_name
+2020,77,NOC,Namibia,Namibia,False,False,,0,1,0,1,NAM,exact_name
+2020,77,NOC,North Macedonia,North Macedonia,False,False,,0,1,0,1,MKD,exact_name
+2020,77,NOC,Saudi Arabia,Saudi Arabia,False,False,,0,1,0,1,SAU,exact_name
+2020,77,NOC,Turkmenistan,Turkmenistan,False,False,,0,1,0,1,TKM,exact_name
+2020,83,NOC,Kazakhstan,Kazakhstan,False,False,,0,0,8,8,KAZ,exact_name
+2020,84,NOC,Mexico,Mexico,False,False,,0,0,4,4,MEX,exact_name
+2020,85,NOC,Finland,Finland,False,False,,0,0,2,2,FIN,exact_name
+2020,86,NOC,Botswana,Botswana,False,False,,0,0,1,1,BWA,exact_name
+2020,86,NOC,Burkina Faso,Burkina Faso,False,False,,0,0,1,1,BFA,exact_name
+2020,86,NOC,Ghana,Ghana,False,False,,0,0,1,1,GHA,exact_name
+2020,86,NOC,Grenada,Grenada,False,False,,0,0,1,1,GRD,exact_name
+2020,86,NOC,Ivory Coast,Ivory Coast,False,False,,0,0,1,1,CIV,exact_name
+2020,86,NOC,Kuwait,Kuwait,False,False,,0,0,1,1,KWT,exact_name
+2020,86,NOC,Moldova,Moldova,False,False,,0,0,1,1,MDA,exact_name
+2020,86,NOC,Syria,Syria,False,False,,0,0,1,1,SYR,exact_name
+2024,1,NOC,United States‡,United States,False,True,,40,44,42,126,USA,exact_name
+2024,2,NOC,China,China,False,False,,40,27,24,91,CHN,exact_name
+2024,3,NOC,Japan,Japan,False,False,,20,12,13,45,JPN,exact_name
+2024,4,NOC,Australia,Australia,False,False,,18,19,16,53,AUS,exact_name
+2024,5,NOC,France*,France,True,False,,16,26,22,64,FRA,exact_name
+2024,6,NOC,Netherlands,Netherlands,False,False,,15,7,12,34,NLD,exact_name
+2024,7,NOC,Great Britain,Great Britain,False,False,,14,22,29,65,GBR,manual_verified
+2024,8,NOC,South Korea,South Korea,False,False,,13,9,10,32,KOR,exact_name
+2024,9,NOC,Italy,Italy,False,False,,12,13,15,40,ITA,exact_name
+2024,10,NOC,Germany,Germany,False,False,,12,13,8,33,DEU,exact_name
+2024,11,NOC,New Zealand,New Zealand,False,False,,10,7,3,20,NZL,exact_name
+2024,12,NOC,Canada,Canada,False,False,,9,7,11,27,CAN,exact_name
+2024,13,NOC,Uzbekistan,Uzbekistan,False,False,,8,2,3,13,UZB,exact_name
+2024,14,NOC,Hungary,Hungary,False,False,,6,7,6,19,HUN,exact_name
+2024,15,NOC,Spain,Spain,False,False,,5,4,9,18,ESP,exact_name
+2024,16,NOC,Sweden,Sweden,False,False,,4,4,3,11,SWE,exact_name
+2024,17,NOC,Kenya,Kenya,False,False,,4,2,5,11,KEN,exact_name
+2024,18,NOC,Norway,Norway,False,False,,4,1,3,8,NOR,exact_name
+2024,19,NOC,Ireland,Ireland,False,False,,4,0,3,7,IRL,exact_name
+2024,20,NOC,Brazil,Brazil,False,False,,3,7,10,20,BRA,exact_name
+2024,21,NOC,Iran,Iran,False,False,,3,6,3,12,IRN,exact_name
+2024,22,NOC,Ukraine,Ukraine,False,False,,3,5,4,12,UKR,exact_name
+2024,23,NOC,Romania‡,Romania,False,True,,3,4,2,9,ROU,exact_name
+2024,24,NOC,Georgia,Georgia,False,False,,3,3,1,7,GEO,exact_name
+2024,25,NOC,Belgium,Belgium,False,False,,3,1,6,10,BEL,exact_name
+2024,26,NOC,Bulgaria,Bulgaria,False,False,,3,1,3,7,BGR,exact_name
+2024,27,NOC,Serbia,Serbia,False,False,,3,1,1,5,SRB,exact_name
+2024,28,NOC,Czech Republic,Czech Republic,False,False,,3,0,2,5,CZE,exact_name
+2024,29,NOC,Denmark,Denmark,False,False,,2,2,5,9,DNK,exact_name
+2024,30,NOC,Azerbaijan,Azerbaijan,False,False,,2,2,3,7,AZE,exact_name
+2024,30,NOC,Croatia,Croatia,False,False,,2,2,3,7,HRV,exact_name
+2024,32,NOC,Cuba,Cuba,False,False,,2,1,6,9,CUB,exact_name
+2024,33,NOC,Bahrain,Bahrain,False,False,,2,1,1,4,BHR,exact_name
+2024,34,NOC,Slovenia,Slovenia,False,False,,2,1,0,3,SVN,exact_name
+2024,35,NOC,Chinese Taipei,Chinese Taipei,False,False,,2,0,5,7,TWN,manual_verified
+2024,36,NOC,Austria,Austria,False,False,,2,0,3,5,AUT,exact_name
+2024,37,NOC,Hong Kong,Hong Kong,False,False,,2,0,2,4,HKG,exact_name
+2024,37,NOC,Philippines,Philippines,False,False,,2,0,2,4,PHL,exact_name
+2024,39,NOC,Algeria,Algeria,False,False,,2,0,1,3,DZA,exact_name
+2024,39,NOC,Indonesia,Indonesia,False,False,,2,0,1,3,IDN,exact_name
+2024,41,NOC,Israel,Israel,False,False,,1,5,1,7,ISR,exact_name
+2024,42,NOC,Poland,Poland,False,False,,1,4,5,10,POL,exact_name
+2024,43,NOC,Kazakhstan,Kazakhstan,False,False,,1,3,3,7,KAZ,exact_name
+2024,44,NOC,Jamaica,Jamaica,False,False,,1,3,2,6,JAM,exact_name
+2024,44,NOC,South Africa,South Africa,False,False,,1,3,2,6,ZAF,exact_name
+2024,44,NOC,Thailand,Thailand,False,False,,1,3,2,6,THA,exact_name
+2024,–,NOC,Individual Neutral Athletes[A][B],Individual Neutral Athletes,False,True,[A];[B],1,3,1,5,,unmapped_non_country_team
+2024,47,NOC,Ethiopia,Ethiopia,False,False,,1,3,0,4,ETH,exact_name
+2024,48,NOC,Switzerland,Switzerland,False,False,,1,2,5,8,CHE,exact_name
+2024,49,NOC,Ecuador,Ecuador,False,False,,1,2,2,5,ECU,exact_name
+2024,50,NOC,Portugal,Portugal,False,False,,1,2,1,4,PRT,exact_name
+2024,51,NOC,Greece,Greece,False,False,,1,1,6,8,GRC,exact_name
+2024,52,NOC,Argentina,Argentina,False,False,,1,1,1,3,ARG,exact_name
+2024,52,NOC,Egypt,Egypt,False,False,,1,1,1,3,EGY,exact_name
+2024,52,NOC,Tunisia,Tunisia,False,False,,1,1,1,3,TUN,exact_name
+2024,55,NOC,Botswana,Botswana,False,False,,1,1,0,2,BWA,exact_name
+2024,55,NOC,Chile,Chile,False,False,,1,1,0,2,CHL,exact_name
+2024,55,NOC,Saint Lucia,Saint Lucia,False,False,,1,1,0,2,LCA,exact_name
+2024,55,NOC,Uganda,Uganda,False,False,,1,1,0,2,UGA,exact_name
+2024,59,NOC,Dominican Republic,Dominican Republic,False,False,,1,0,2,3,DOM,exact_name
+2024,60,NOC,Guatemala,Guatemala,False,False,,1,0,1,2,GTM,exact_name
+2024,60,NOC,Morocco,Morocco,False,False,,1,0,1,2,MAR,exact_name
+2024,62,NOC,Dominica,Dominica,False,False,,1,0,0,1,DMA,exact_name
+2024,62,NOC,Pakistan,Pakistan,False,False,,1,0,0,1,PAK,exact_name
+2024,64,NOC,Turkey,Turkey,False,False,,0,3,5,8,TUR,exact_name
+2024,65,NOC,Mexico,Mexico,False,False,,0,3,2,5,MEX,exact_name
+2024,66,NOC,Armenia,Armenia,False,False,,0,3,1,4,ARM,exact_name
+2024,66,NOC,Colombia,Colombia,False,False,,0,3,1,4,COL,exact_name
+2024,68,NOC,Kyrgyzstan,Kyrgyzstan,False,False,,0,2,4,6,KGZ,exact_name
+2024,68,NOC,North Korea,North Korea,False,False,,0,2,4,6,PRK,exact_name
+2024,70,NOC,Lithuania,Lithuania,False,False,,0,2,2,4,LTU,exact_name
+2024,71,NOC,India,India,False,False,,0,1,5,6,IND,exact_name
+2024,72,NOC,Moldova,Moldova,False,False,,0,1,3,4,MDA,exact_name
+2024,73,NOC,Kosovo,Kosovo,False,False,,0,1,1,2,XKX,exact_name
+2024,74,NOC,Cyprus,Cyprus,False,False,,0,1,0,1,CYP,exact_name
+2024,74,NOC,Fiji,Fiji,False,False,,0,1,0,1,FJI,exact_name
+2024,74,NOC,Jordan,Jordan,False,False,,0,1,0,1,JOR,exact_name
+2024,74,NOC,Mongolia,Mongolia,False,False,,0,1,0,1,MNG,exact_name
+2024,74,NOC,Panama,Panama,False,False,,0,1,0,1,PAN,exact_name
+2024,79,NOC,Tajikistan,Tajikistan,False,False,,0,0,3,3,TJK,exact_name
+2024,80,NOC,Albania,Albania,False,False,,0,0,2,2,ALB,exact_name
+2024,80,NOC,Grenada,Grenada,False,False,,0,0,2,2,GRD,exact_name
+2024,80,NOC,Malaysia,Malaysia,False,False,,0,0,2,2,MYS,exact_name
+2024,80,NOC,Puerto Rico,Puerto Rico,False,False,,0,0,2,2,PRI,exact_name
+2024,84,NOC,Cape Verde,Cape Verde,False,False,,0,0,1,1,CPV,manual_verified
+2024,84,NOC,Ivory Coast,Ivory Coast,False,False,,0,0,1,1,CIV,exact_name
+2024,84,NOC,Peru,Peru,False,False,,0,0,1,1,PER,exact_name
+2024,84,NOC,Qatar,Qatar,False,False,,0,0,1,1,QAT,exact_name
+2024,84,NOC,Refugee Olympic Team,Refugee Olympic Team,False,False,,0,0,1,1,,unmapped_non_country_team
+2024,84,NOC,Singapore,Singapore,False,False,,0,0,1,1,SGP,exact_name
+2024,84,NOC,Slovakia,Slovakia,False,False,,0,0,1,1,SVK,exact_name
+2024,84,NOC,Zambia,Zambia,False,False,,0,0,1,1,ZMB,exact_name

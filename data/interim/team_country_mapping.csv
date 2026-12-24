@@ -1,0 +1,167 @@
+team_clean,first_year,last_year,games_count,total_medals,fuzzy_top_candidate,fuzzy_score,iso3,matched_country_name,match_type,notes
+Afghanistan,2008,2012,2,2,Afghanistan,1.0,AFG,Afghanistan,exact_name,Exact match to REST Countries common/official name
+Albania,2024,2024,1,2,Albania,1.0,ALB,Albania,exact_name,Exact match to REST Countries common/official name
+Algeria,1984,2024,8,20,Algeria,1.0,DZA,Algeria,exact_name,Exact match to REST Countries common/official name
+Argentina,1924,2024,21,80,Argentina,1.0,ARG,Argentina,exact_name,Exact match to REST Countries common/official name
+Armenia,1996,2024,7,22,Armenia,1.0,ARM,Armenia,exact_name,Exact match to REST Countries common/official name
+Australasia,1908,1912,2,12,Australia,0.9,,,unmapped_no_current_country,Combined team of Australia and New Zealand (1908-1912)
+Australia,1896,2024,27,594,Australia,1.0,AUS,Australia,exact_name,Exact match to REST Countries common/official name
+Austria,1896,2024,26,102,Austria,1.0,AUT,Austria,exact_name,Exact match to REST Countries common/official name
+Azerbaijan,1996,2024,8,56,Azerbaijan,1.0,AZE,Azerbaijan,exact_name,Exact match to REST Countries common/official name
+Bahamas,1956,2020,10,16,Bahamas,1.0,BHS,Bahamas,exact_name,Exact match to REST Countries common/official name
+Bahrain,2012,2024,4,8,Bahrain,1.0,BHR,Bahrain,exact_name,Exact match to REST Countries common/official name
+Barbados,2000,2000,1,1,Barbados,1.0,BRB,Barbados,exact_name,Exact match to REST Countries common/official name
+Belarus,1996,2020,7,85,Belarus,1.0,BLR,Belarus,exact_name,Exact match to REST Countries common/official name
+Belgium,1900,2024,28,170,Belgium,1.0,BEL,Belgium,exact_name,Exact match to REST Countries common/official name
+Bermuda,1976,2020,2,2,Bermuda,1.0,BMU,Bermuda,exact_name,Exact match to REST Countries common/official name
+Bohemia,1900,1908,2,4,Somalia,0.571,,,unmapped_no_current_country,Historic kingdom within Austria-Hungary (1900-1908)
+Botswana,2012,2024,3,4,Botswana,1.0,BWA,Botswana,exact_name,Exact match to REST Countries common/official name
+Brazil,1920,2024,21,170,Brazil,1.0,BRA,Brazil,exact_name,Exact match to REST Countries common/official name
+British West Indies,1960,1960,1,2,British Virgin Islands,0.634,,,unmapped_no_current_country,Combined Caribbean territories (1960 Games)
+Bulgaria,1952,2024,18,231,Bulgaria,1.0,BGR,Bulgaria,exact_name,Exact match to REST Countries common/official name
+Burkina Faso,2020,2020,1,1,Burkina Faso,1.0,BFA,Burkina Faso,exact_name,Exact match to REST Countries common/official name
+Burundi,1996,2016,2,2,Burundi,1.0,BDI,Burundi,exact_name,Exact match to REST Countries common/official name
+Cameroon,1968,2012,6,6,Cameroon,1.0,CMR,Cameroon,exact_name,Exact match to REST Countries common/official name
+Canada,1904,2024,27,353,Canada,1.0,CAN,Canada,exact_name,Exact match to REST Countries common/official name
+Cape Verde,2024,2024,1,1,Cabo Verde,0.8,CPV,Cabo Verde,manual_verified,English name for Cabo Verde
+Ceylon,1948,1948,1,1,Cameroon,0.571,LKA,Sri Lanka,manual_verified,Historical name for Sri Lanka (1948)
+Chile,1928,2024,8,15,Chile,1.0,CHL,Chile,exact_name,Exact match to REST Countries common/official name
+China,1984,2024,11,727,China,1.0,CHN,China,exact_name,Exact match to REST Countries common/official name
+Chinese Taipei,1984,2024,10,41,China,0.526,TWN,Taiwan,manual_verified,IOC designation for Taiwan; no World Bank indicator rows available
+Colombia,1972,2024,11,38,Colombia,1.0,COL,Colombia,exact_name,Exact match to REST Countries common/official name
+Costa Rica,1988,2000,3,4,Costa Rica,1.0,CRI,Costa Rica,exact_name,Exact match to REST Countries common/official name
+Croatia,1992,2024,9,49,Croatia,1.0,HRV,Croatia,exact_name,Exact match to REST Countries common/official name
+Cuba,1900,2024,17,244,Cuba,1.0,CUB,Cuba,exact_name,Exact match to REST Countries common/official name
+Cyprus,2012,2024,2,2,Cyprus,1.0,CYP,Cyprus,exact_name,Exact match to REST Countries common/official name
+Czech Republic,1996,2024,8,72,Czechia,1.0,CZE,Czechia,exact_name,Exact match to REST Countries common/official name
+Czechoslovakia,1920,1992,16,146,Czechia,0.667,,,unmapped_no_current_country,Dissolved into Czechia and Slovakia (1920-1992)
+Denmark,1896,2024,29,218,Denmark,1.0,DNK,Denmark,exact_name,Exact match to REST Countries common/official name
+Djibouti,1988,1988,1,1,Djibouti,1.0,DJI,Djibouti,exact_name,Exact match to REST Countries common/official name
+Dominica,2024,2024,1,1,Dominica,1.0,DMA,Dominica,exact_name,Exact match to REST Countries common/official name
+Dominican Republic,1984,2024,7,15,Dominican Republic,1.0,DOM,Dominican Republic,exact_name,Exact match to REST Countries common/official name
+East Germany,1968,1988,5,409,Germany,0.737,,,unmapped_no_current_country,Former German Democratic Republic (1968-1988)
+Ecuador,1996,2024,4,10,Ecuador,1.0,ECU,Ecuador,exact_name,Exact match to REST Countries common/official name
+Egypt,1928,2024,11,39,Egypt,1.0,EGY,Egypt,exact_name,Exact match to REST Countries common/official name
+Eritrea,2004,2004,1,1,Eritrea,1.0,ERI,Eritrea,exact_name,Exact match to REST Countries common/official name
+Estonia,1920,2020,11,36,Estonia,1.0,EST,Estonia,exact_name,Exact match to REST Countries common/official name
+Ethiopia,1960,2024,14,62,Ethiopia,1.0,ETH,Ethiopia,exact_name,Exact match to REST Countries common/official name
+FR Yugoslavia,1996,2000,2,7,Russia,0.526,,,unmapped_no_current_country,Federal Republic of Yugoslavia (1996-2000)
+Fiji,2016,2024,3,4,Fiji,1.0,FJI,Fiji,exact_name,Exact match to REST Countries common/official name
+Finland,1908,2020,26,310,Finland,1.0,FIN,Finland,exact_name,Exact match to REST Countries common/official name
+Formosa,1960,1960,1,1,Comoros,0.571,TWN,Taiwan,manual_verified,Historical name used for Taiwan in 1960; no World Bank indicator rows available
+France,1896,2024,29,829,France,1.0,FRA,France,exact_name,Exact match to REST Countries common/official name
+Gabon,2012,2012,1,1,Gabon,1.0,GAB,Gabon,exact_name,Exact match to REST Countries common/official name
+Georgia,1996,2024,8,47,Georgia,1.0,GEO,Georgia,exact_name,Exact match to REST Countries common/official name
+Germany,1896,2024,18,704,Germany,1.0,DEU,Germany,exact_name,Exact match to REST Countries common/official name
+Ghana,1960,2020,5,5,Ghana,1.0,GHA,Ghana,exact_name,Exact match to REST Countries common/official name
+Great Britain,1896,2024,30,991,Mauritania,0.522,GBR,United Kingdom,manual_verified,IOC name for United Kingdom
+Greece,1896,2024,21,129,Greece,1.0,GRC,Greece,exact_name,Exact match to REST Countries common/official name
+Grenada,2012,2024,4,5,Grenada,1.0,GRD,Grenada,exact_name,Exact match to REST Countries common/official name
+Guatemala,2012,2024,2,3,Guatemala,1.0,GTM,Guatemala,exact_name,Exact match to REST Countries common/official name
+Guyana,1980,1980,1,1,Guyana,1.0,GUY,Guyana,exact_name,Exact match to REST Countries common/official name
+Haiti,1924,1928,2,2,Haiti,1.0,HTI,Haiti,exact_name,Exact match to REST Countries common/official name
+Hong Kong,1996,2024,5,13,Hong Kong,1.0,HKG,Hong Kong,exact_name,Exact match to REST Countries common/official name
+Hungary,1896,2024,28,532,Hungary,1.0,HUN,Hungary,exact_name,Exact match to REST Countries common/official name
+Iceland,1956,2008,4,4,Iceland,1.0,ISL,Iceland,exact_name,Exact match to REST Countries common/official name
+Independent Olympic Athletes,2016,2016,1,2,Saint Vincent and the Grenadines,0.433,,,unmapped_non_country_team,Neutral/independent athletes delegation (2016 Games)
+Independent Olympic Participants,1992,1992,1,3,French Southern and Antarctic Lands,0.299,,,unmapped_non_country_team,Neutral/independent athletes delegation (1992 Games)
+India,1900,2024,20,41,India,1.0,IND,India,exact_name,Exact match to REST Countries common/official name
+Individual Neutral Athletes,2024,2024,1,5,British Indian Ocean Territory,0.351,,,unmapped_non_country_team,Neutral athletes delegation (2024 Games)
+Indonesia,1988,2024,10,40,Indonesia,1.0,IDN,Indonesia,exact_name,Exact match to REST Countries common/official name
+Iran,1948,2024,18,88,Iran,1.0,IRN,Iran,exact_name,Exact match to REST Countries common/official name
+Iraq,1960,1960,1,1,Iraq,1.0,IRQ,Iraq,exact_name,Exact match to REST Countries common/official name
+Ireland,1928,2024,16,43,Ireland,1.0,IRL,Ireland,exact_name,Exact match to REST Countries common/official name
+Israel,1992,2024,8,20,Israel,1.0,ISR,Israel,exact_name,Exact match to REST Countries common/official name
+Italy,1900,2024,28,667,Italy,1.0,ITA,Italy,exact_name,Exact match to REST Countries common/official name
+Ivory Coast,1984,2024,4,5,Ivory Coast,1.0,CIV,Ivory Coast,exact_name,Exact match to REST Countries common/official name
+Jamaica,1948,2024,17,94,Jamaica,1.0,JAM,Jamaica,exact_name,Exact match to REST Countries common/official name
+Japan,1920,2024,23,544,Japan,1.0,JPN,Japan,exact_name,Exact match to REST Countries common/official name
+Jordan,2016,2024,3,4,Jordan,1.0,JOR,Jordan,exact_name,Exact match to REST Countries common/official name
+Kazakhstan,1996,2024,8,78,Kazakhstan,1.0,KAZ,Kazakhstan,exact_name,Exact match to REST Countries common/official name
+Kenya,1964,2024,14,124,Kenya,1.0,KEN,Kenya,exact_name,Exact match to REST Countries common/official name
+Kosovo,2016,2024,3,5,Kosovo,1.0,XKX,Kosovo,exact_name,Exact match to REST Countries common/official name
+Kuwait,2000,2020,3,3,Kuwait,1.0,KWT,Kuwait,exact_name,Exact match to REST Countries common/official name
+Kyrgyzstan,2000,2024,4,13,Kyrgyzstan,1.0,KGZ,Kyrgyzstan,exact_name,Exact match to REST Countries common/official name
+Latvia,1932,2020,9,21,Latvia,1.0,LVA,Latvia,exact_name,Exact match to REST Countries common/official name
+Lebanon,1952,1980,3,4,Lebanon,1.0,LBN,Lebanon,exact_name,Exact match to REST Countries common/official name
+Lithuania,1992,2024,9,30,Lithuania,1.0,LTU,Lithuania,exact_name,Exact match to REST Countries common/official name
+Luxembourg,1920,1952,2,2,Luxembourg,1.0,LUX,Luxembourg,exact_name,Exact match to REST Countries common/official name
+Macedonia,2000,2000,1,1,North Macedonia,0.75,MKD,North Macedonia,manual_verified,Former name for North Macedonia
+Malaysia,1992,2024,7,15,Malaysia,1.0,MYS,Malaysia,exact_name,Exact match to REST Countries common/official name
+Mauritius,2008,2008,1,1,Mauritius,1.0,MUS,Mauritius,exact_name,Exact match to REST Countries common/official name
+Mexico,1932,2024,22,77,Mexico,1.0,MEX,Mexico,exact_name,Exact match to REST Countries common/official name
+Mixed team,1896,1904,3,9,Vietnam,0.588,,,unmapped_non_country_team,Early Olympics multinational mixed teams (1896-1904)
+Moldova,1996,2024,5,10,Moldova,1.0,MDA,Moldova,exact_name,Exact match to REST Countries common/official name
+Mongolia,1968,2024,13,31,Mongolia,1.0,MNG,Mongolia,exact_name,Exact match to REST Countries common/official name
+Montenegro,2012,2012,1,1,Montenegro,1.0,MNE,Montenegro,exact_name,Exact match to REST Countries common/official name
+Morocco,1960,2024,12,26,Morocco,1.0,MAR,Morocco,exact_name,Exact match to REST Countries common/official name
+Mozambique,1996,2000,2,2,Mozambique,1.0,MOZ,Mozambique,exact_name,Exact match to REST Countries common/official name
+Namibia,1992,2020,3,5,Namibia,1.0,NAM,Namibia,exact_name,Exact match to REST Countries common/official name
+Netherlands,1900,2024,27,358,Netherlands,1.0,NLD,Netherlands,exact_name,Exact match to REST Countries common/official name
+Netherlands Antilles,1988,1988,1,1,Netherlands,0.71,,,unmapped_no_current_country,Dissolved territory of the Kingdom of the Netherlands (1988 Games)
+New Zealand,1920,2024,23,157,New Zealand,1.0,NZL,New Zealand,exact_name,Exact match to REST Countries common/official name
+Niger,1972,2016,2,2,Niger,1.0,NER,Niger,exact_name,Exact match to REST Countries common/official name
+Nigeria,1964,2020,10,27,Nigeria,1.0,NGA,Nigeria,exact_name,Exact match to REST Countries common/official name
+North Korea,1972,2024,11,61,North Korea,1.0,PRK,North Korea,exact_name,Exact match to REST Countries common/official name
+North Macedonia,2020,2020,1,1,North Macedonia,1.0,MKD,North Macedonia,exact_name,Exact match to REST Countries common/official name
+Norway,1900,2024,25,169,Norway,1.0,NOR,Norway,exact_name,Exact match to REST Countries common/official name
+Pakistan,1956,2024,10,11,Pakistan,1.0,PAK,Pakistan,exact_name,Exact match to REST Countries common/official name
+Panama,1948,2024,3,4,Panama,1.0,PAN,Panama,exact_name,Exact match to REST Countries common/official name
+Paraguay,2004,2004,1,1,Paraguay,1.0,PRY,Paraguay,exact_name,Exact match to REST Countries common/official name
+Peru,1948,2024,5,5,Peru,1.0,PER,Peru,exact_name,Exact match to REST Countries common/official name
+Philippines,1928,2024,10,18,Philippines,1.0,PHL,Philippines,exact_name,Exact match to REST Countries common/official name
+Poland,1924,2024,23,314,Poland,1.0,POL,Poland,exact_name,Exact match to REST Countries common/official name
+Portugal,1924,2024,17,32,Portugal,1.0,PRT,Portugal,exact_name,Exact match to REST Countries common/official name
+Puerto Rico,1948,2024,9,12,Puerto Rico,1.0,PRI,Puerto Rico,exact_name,Exact match to REST Countries common/official name
+Qatar,1992,2024,6,9,Qatar,1.0,QAT,Qatar,exact_name,Exact match to REST Countries common/official name
+ROC,2020,2020,1,71,DRC,0.667,RUS,Russia,manual_verified,"Russian Olympic Committee (2020 Games); Russian athletes under sanctions, mapped to RUS"
+Refugee Olympic Team,2024,2024,1,1,American Samoa,0.353,,,unmapped_non_country_team,IOC Refugee Olympic Team (2024 Games)
+Romania,1924,2024,21,317,Romania,1.0,ROU,Romania,exact_name,Exact match to REST Countries common/official name
+Russia,1996,2016,6,421,Russia,1.0,RUS,Russia,exact_name,Exact match to REST Countries common/official name
+Russian Empire,1908,1912,2,8,Russia,0.6,,,unmapped_no_current_country,Historic empire (1908-1912); no single modern equivalent
+Saint Lucia,2024,2024,1,2,Saint Lucia,1.0,LCA,Saint Lucia,exact_name,Exact match to REST Countries common/official name
+Samoa,2008,2008,1,1,Samoa,1.0,WSM,Samoa,exact_name,Exact match to REST Countries common/official name
+San Marino,2020,2020,1,3,San Marino,1.0,SMR,San Marino,exact_name,Exact match to REST Countries common/official name
+Saudi Arabia,2000,2020,3,4,Saudi Arabia,1.0,SAU,Saudi Arabia,exact_name,Exact match to REST Countries common/official name
+Senegal,1988,1988,1,1,Senegal,1.0,SEN,Senegal,exact_name,Exact match to REST Countries common/official name
+Serbia,2008,2024,5,28,Serbia,1.0,SRB,Serbia,exact_name,Exact match to REST Countries common/official name
+Serbia and Montenegro,2004,2004,1,2,Montenegro,0.645,,,unmapped_no_current_country,State union dissolved in 2006 (2004 Games)
+Singapore,1960,2024,5,6,Singapore,1.0,SGP,Singapore,exact_name,Exact match to REST Countries common/official name
+Slovakia,1996,2024,8,33,Slovakia,1.0,SVK,Slovakia,exact_name,Exact match to REST Countries common/official name
+Slovenia,1992,2024,9,31,Slovenia,1.0,SVN,Slovenia,exact_name,Exact match to REST Countries common/official name
+South Africa,1908,2024,20,97,South Africa,1.0,ZAF,South Africa,exact_name,Exact match to REST Countries common/official name
+South Korea,1948,2024,18,320,South Korea,1.0,KOR,South Korea,exact_name,Exact match to REST Countries common/official name
+Soviet Union,1952,1988,9,1010,Slovenia,0.6,,,unmapped_no_current_country,Dissolved historic state (1952-1988); intentionally NOT mapped to Russia
+Spain,1900,2024,21,187,Spain,1.0,ESP,Spain,exact_name,Exact match to REST Countries common/official name
+Sri Lanka,2000,2000,1,1,Sri Lanka,1.0,LKA,Sri Lanka,exact_name,Exact match to REST Countries common/official name
+Sudan,2008,2008,1,1,Sudan,1.0,SDN,Sudan,exact_name,Exact match to REST Countries common/official name
+Suriname,1988,1992,2,2,Suriname,1.0,SUR,Suriname,exact_name,Exact match to REST Countries common/official name
+Sweden,1900,2024,28,518,Sweden,1.0,SWE,Sweden,exact_name,Exact match to REST Countries common/official name
+Switzerland,1896,2024,28,219,Switzerland,1.0,CHE,Switzerland,exact_name,Exact match to REST Countries common/official name
+Syria,1984,2020,4,4,Syria,1.0,SYR,Syria,exact_name,Exact match to REST Countries common/official name
+Taiwan,1968,1968,1,1,Taiwan,1.0,TWN,Taiwan,exact_name,Exact match to REST Countries common/official name
+Tajikistan,2008,2024,4,7,Tajikistan,1.0,TJK,Tajikistan,exact_name,Exact match to REST Countries common/official name
+Tanzania,1980,1980,1,2,Tanzania,1.0,TZA,Tanzania,exact_name,Exact match to REST Countries common/official name
+Thailand,1976,2024,12,41,Thailand,1.0,THA,Thailand,exact_name,Exact match to REST Countries common/official name
+Togo,2008,2008,1,1,Togo,1.0,TGO,Togo,exact_name,Exact match to REST Countries common/official name
+Tonga,1996,1996,1,1,Tonga,1.0,TON,Tonga,exact_name,Exact match to REST Countries common/official name
+Trinidad and Tobago,1948,2016,10,19,Trinidad and Tobago,1.0,TTO,Trinidad and Tobago,exact_name,Exact match to REST Countries common/official name
+Tunisia,1964,2024,9,18,Tunisia,1.0,TUN,Tunisia,exact_name,Exact match to REST Countries common/official name
+Turkey,1936,2024,19,111,Turkey,1.0,TUR,Turkey,exact_name,Exact match to REST Countries common/official name
+Turkmenistan,2020,2020,1,1,Turkmenistan,1.0,TKM,Turkmenistan,exact_name,Exact match to REST Countries common/official name
+Uganda,1968,2024,7,13,Uganda,1.0,UGA,Uganda,exact_name,Exact match to REST Countries common/official name
+Ukraine,1996,2024,8,151,Ukraine,1.0,UKR,Ukraine,exact_name,Exact match to REST Countries common/official name
+Unified Team,1992,1992,1,112,United States,0.64,,,unmapped_no_current_country,Combined team of former Soviet republics (1992)
+United Arab Emirates,2004,2016,2,2,United Arab Emirates,1.0,ARE,United Arab Emirates,exact_name,Exact match to REST Countries common/official name
+United Arab Republic,1960,1960,1,2,United Arab Emirates,0.7,EGY,Egypt,manual_verified,Political union of Egypt and Syria (1960 Games); mapped to EGY per team decision (union included Syria)
+United States,1896,2024,29,2783,United States,1.0,USA,United States,exact_name,Exact match to REST Countries common/official name
+United Team of Germany,1956,1964,3,118,United States,0.514,,,unmapped_no_current_country,Joint East/West German team (1956-1964)
+Uruguay,1924,2000,8,10,Uruguay,1.0,URY,Uruguay,exact_name,Exact match to REST Countries common/official name
+Uzbekistan,1996,2024,8,49,Uzbekistan,1.0,UZB,Uzbekistan,exact_name,Exact match to REST Countries common/official name
+Venezuela,1952,2020,11,19,Venezuela,1.0,VEN,Venezuela,exact_name,Exact match to REST Countries common/official name
+Vietnam,2000,2016,4,5,Vietnam,1.0,VNM,Vietnam,exact_name,Exact match to REST Countries common/official name
+Virgin Islands,1988,1988,1,1,British Virgin Islands,0.778,VIR,United States Virgin Islands,manual_verified,US Virgin Islands (1988 Games); override prevents wrong match to British Virgin Islands (VGB)
+West Germany,1968,1988,5,204,Germany,0.737,,,unmapped_no_current_country,Former Federal Republic of Germany prior to reunification (1968-1988)
+Yugoslavia,1924,1988,14,83,Bolivia,0.588,,,unmapped_no_current_country,Dissolved into multiple successor states (1924-1988)
+Zambia,1984,2024,3,3,Zambia,1.0,ZMB,Zambia,exact_name,Exact match to REST Countries common/official name
+Zimbabwe,1980,2008,3,8,Zimbabwe,1.0,ZWE,Zimbabwe,exact_name,Exact match to REST Countries common/official name

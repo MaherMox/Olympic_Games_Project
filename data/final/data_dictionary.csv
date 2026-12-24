@@ -1,0 +1,26 @@
+column_name,data_type,source,non_null_rows,missing_pct,description
+games_year,int64,Wikipedia (derived),1431,0.0,Year of Summer Olympic Games (1896-2024; 30 editions)
+rank_raw,string,Wikipedia,1431,0.0,Original rank string from medal table (preserves ties)
+source_team_col,string,Pipeline,1431,0.0,Original header name in source table ('NOC' or 'Nation')
+team_raw,string,Wikipedia,1431,0.0,"Original uncleaned team string incl. *, ‡, footnotes"
+team_clean,string,Pipeline,1431,0.0,Team name after stripping host/footnote markers
+is_host,bool,Pipeline,1431,0.0,True if original team name carried host marker '*'
+has_footnote,bool,Pipeline,1431,0.0,True if original team name had footnote markers
+footnote_tags,string,Pipeline,5,99.65,"Extracted bracket tags such as [a], [b]"
+gold,int64,Wikipedia,1431,0.0,Gold medals won by the team in that Games
+silver,int64,Wikipedia,1431,0.0,Silver medals won by the team in that Games
+bronze,int64,Wikipedia,1431,0.0,Bronze medals won by the team in that Games
+total,int64,Wikipedia,1431,0.0,Total medals (verified gold + silver + bronze)
+iso3,string,Mapping / REST Countries,1360,4.96,ISO 3166-1 alpha-3 code (Kosovo aligned to XKX; empty if unmapped)
+iso2,string,REST Countries,1360,4.96,ISO 3166-1 alpha-2 code (Namibia preserved as 'NA')
+match_type,string,Pipeline,1431,0.0,"exact_name, manual_verified, unmapped_no_current_country, or unmapped_non_country_team"
+country_name_rc,string,REST Countries,1360,4.96,Common country name from REST Countries v5
+region_rc,string,REST Countries,1360,4.96,Geographic region from REST Countries v5
+subregion_rc,string,REST Countries,1360,4.96,Geographic subregion from REST Countries v5
+capital_rc,string,REST Countries,1360,4.96,Primary capital city from REST Countries v5
+country_name_wb,string,World Bank,1037,27.53,Economy name from World Bank bulk CSV
+population,float64,World Bank (SP.POP.TOTL),1037,27.53,Total population in Games year (blank if unavailable)
+gdp_usd,float64,World Bank (NY.GDP.MKTP.CD),992,30.68,GDP in current US$ in Games year (blank if unavailable)
+medals_per_million,float64,Derived,1037,27.53,total / (population / 1e6); blank if population missing
+medals_per_billion_gdp,float64,Derived,992,30.68,total / (gdp_usd / 1e9); blank if GDP missing
+wb_match_status,string,Pipeline,1431,0.0,"complete, pre_1960_no_wb_coverage, unmapped_team, missing_gdp_only, or missing_both_wb"

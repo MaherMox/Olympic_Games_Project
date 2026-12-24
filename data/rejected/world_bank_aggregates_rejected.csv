@@ -1,0 +1,99 @@
+Country Code,Country Name,Indicator Code,source_indicator,reject_reason
+AFE,Africa Eastern and Southern,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+AFW,Africa Western and Central,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+ARB,Arab World,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+CEB,Central Europe and the Baltics,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+CSS,Caribbean small states,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+EAP,East Asia & Pacific (excluding high income),SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+EAR,Early-demographic dividend,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+EAS,East Asia & Pacific,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+ECA,Europe & Central Asia (excluding high income),SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+ECS,Europe & Central Asia,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+EMU,Euro area,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+EUU,European Union,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+FCV,"Fragility, Conflict, and Violence (FCV) situations",SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+HIC,High income,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+HPC,Heavily indebted poor countries (HIPC),SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+IBD,IBRD only,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+IBT,IDA & IBRD total,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+IDA,IDA total,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+IDB,IDA blend,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+IDX,IDA only,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+INX,Not classified,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+LAC,Latin America & Caribbean (excluding high income),SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+LCN,Latin America & Caribbean,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+LDC,Least developed countries: UN classification,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+LIC,Low income,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+LMC,Lower middle income,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+LMY,Low & middle income,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+LTE,Late-demographic dividend,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+MIC,Middle income,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+NAC,North America,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+OED,OECD members,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+OSS,Other small states,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+PRE,Pre-demographic dividend,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+PSS,Pacific island small states,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+PST,Post-demographic dividend,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+SAS,South Asia,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+SSA,Sub-Saharan Africa (excluding high income),SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+SSF,Sub-Saharan Africa,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+SST,Small states,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+TEA,East Asia & Pacific (IDA & IBRD countries),SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+TEC,Europe & Central Asia (IDA & IBRD countries),SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+TLA,Latin America & the Caribbean (IDA & IBRD countries),SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+TSA,South Asia (IDA & IBRD),SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+TSS,Sub-Saharan Africa (IDA & IBRD countries),SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+UMC,Upper middle income,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+WLD,World,SP.POP.TOTL,WB_SP.POP.TOTL,regional_or_income_aggregate
+AFE,Africa Eastern and Southern,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+AFW,Africa Western and Central,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+ARB,Arab World,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+CEB,Central Europe and the Baltics,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+CSS,Caribbean small states,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+EAP,East Asia & Pacific (excluding high income),NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+EAR,Early-demographic dividend,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+EAS,East Asia & Pacific,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+ECA,Europe & Central Asia (excluding high income),NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+ECS,Europe & Central Asia,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+EMU,Euro area,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+EUU,European Union,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+FCV,"Fragility, Conflict, and Violence (FCV) situations",NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+HIC,High income,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+HPC,Heavily indebted poor countries (HIPC),NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+IBD,IBRD only,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+IBT,IDA & IBRD total,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+IDA,IDA total,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+IDB,IDA blend,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+IDX,IDA only,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+INX,Not classified,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+LAC,Latin America & Caribbean (excluding high income),NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+LCN,Latin America & Caribbean,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+LDC,Least developed countries: UN classification,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+LIC,Low income,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+LMC,Lower middle income,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+LMY,Low & middle income,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+LTE,Late-demographic dividend,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+MIC,Middle income,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+NAC,North America,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+OED,OECD members,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+OSS,Other small states,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+PRE,Pre-demographic dividend,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+PSS,Pacific island small states,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+PST,Post-demographic dividend,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+SAS,South Asia,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+SSA,Sub-Saharan Africa (excluding high income),NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+SSF,Sub-Saharan Africa,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+SST,Small states,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+TEA,East Asia & Pacific (IDA & IBRD countries),NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+TEC,Europe & Central Asia (IDA & IBRD countries),NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+TLA,Latin America & the Caribbean (IDA & IBRD countries),NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+TSA,South Asia (IDA & IBRD),NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+TSS,Sub-Saharan Africa (IDA & IBRD countries),NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+UMC,Upper middle income,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate
+WLD,World,NY.GDP.MKTP.CD,WB_NY.GDP.MKTP.CD,regional_or_income_aggregate

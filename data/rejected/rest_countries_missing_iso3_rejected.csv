@@ -1,0 +1,5 @@
+country_name_rc,official_name_rc,iso2,iso3,ioc_code,region_rc,subregion_rc,capital_rc,flag,reject_reason
+Abkhazia,Republic of Abkhazia,,,,Asia,Western Asia,Sukhumi,,missing_iso3_territory
+Northern Cyprus,Turkish Republic of Northern Cyprus,,,,Europe,Southern Europe,North Nicosia,,missing_iso3_territory
+Somaliland,Republic of Somaliland,,,,Africa,Eastern Africa,Hargeisa,,missing_iso3_territory
+South Ossetia,Republic of South Ossetia,,,,Asia,Western Asia,Tskhinvali,,missing_iso3_territory
